@@ -60,6 +60,7 @@ class BenQProjectorConfigFlow(ConfigFlow, domain=DOMAIN):
             unique_id = None
 
             # Test if we can connect to the device
+            projector: BenQProjectorSerial | None = None
             try:
                 projector = BenQProjectorSerial(serial_port, baud_rate)
                 if not await projector.connect():
@@ -77,8 +78,14 @@ class BenQProjectorConfigFlow(ConfigFlow, domain=DOMAIN):
                         errors["base"] = "cannot_detect_model_when_off"
 
                     unique_id = projector.unique_id
+            except Exception:
+                _LOGGER.exception(
+                    "Unexpected error while connecting to %s", serial_port
+                )
+                errors["base"] = "unknown"
             finally:
-                await projector.disconnect()
+                if projector is not None:
+                    await projector.disconnect()
 
             if not errors:
                 await self.async_set_unique_id(unique_id)
