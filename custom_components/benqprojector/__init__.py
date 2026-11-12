@@ -6,7 +6,7 @@ from typing import Any
 import probatio
 
 from benqprojector import BenQProjectorSerial
-from homeassistant.config_entries import ConfigEntry
+from homeassistant.config_entries import ConfigEntry, ConfigEntryState
 from homeassistant.const import (
     CONF_DEVICE_ID,
     CONF_HOST,
@@ -15,9 +15,10 @@ from homeassistant.const import (
     Platform,
 )
 from homeassistant.core import HomeAssistant, ServiceCall, SupportsResponse, callback
-from homeassistant.exceptions import ConfigEntryNotReady
-from homeassistant.helpers import entity_registry as er
+from homeassistant.exceptions import ConfigEntryNotReady, ServiceValidationError
+from homeassistant.helpers import device_registry as dr, entity_registry as er
 import homeassistant.helpers.config_validation as cv
+from homeassistant.helpers.typing import ConfigType
 
 from .const import (
     CONF_BAUD_RATE,
@@ -40,6 +41,8 @@ PLATFORMS: list[Platform] = [
     Platform.SWITCH,
 ]
 
+CONFIG_SCHEMA = cv.config_entry_only_config_schema(DOMAIN)
+
 CONF_SERVICE_COMMAND = "command"
 CONF_SERVICE_ACTION = "action"
 
@@ -56,6 +59,71 @@ SERVICE_SEND_RAW_SCHEMA = probatio.Schema(
         probatio.Required(CONF_SERVICE_COMMAND): cv.string,
     }
 )
+
+
+@callback
+def _async_get_coordinator(
+    hass: HomeAssistant, device_id: str
+) -> BenQProjectorCoordinator:
+    """Return the coordinator of the loaded config entry for the given device."""
+    device = dr.async_get(hass).async_get(device_id)
+    if device is None:
+        raise ServiceValidationError(f"Unknown device {device_id}")
+
+    for entry_id in device.config_entries:
+        entry = hass.config_entries.async_get_entry(entry_id)
+        if (
+            entry is not None
+            and entry.domain == DOMAIN
+            and entry.state is ConfigEntryState.LOADED
+        ):
+            coordinator: BenQProjectorCoordinator = entry.runtime_data
+            return coordinator
+
+    raise ServiceValidationError(f"Device {device_id} is not a loaded BenQ projector")
+
+
+async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
+    """Set up the BenQ Projector services."""
+
+    async def async_handle_send(call: ServiceCall) -> dict[str, Any]:
+        """Handle the send service call."""
+        coordinator = _async_get_coordinator(hass, call.data[CONF_DEVICE_ID])
+        command: str = call.data[CONF_SERVICE_COMMAND]
+        action: str | None = call.data.get(CONF_SERVICE_ACTION)
+
+        # A missing action sends a state-only command ("*cmd#"). The library supports
+        # this at runtime but declares action as str in send_command's signature.
+        response = await coordinator.projector.send_command(command, action, False)  # type: ignore[arg-type]
+
+        return {"response": response}
+
+    async def async_handle_send_raw(call: ServiceCall) -> dict[str, Any]:
+        """Handle the send_raw service call."""
+        coordinator = _async_get_coordinator(hass, call.data[CONF_DEVICE_ID])
+        command: str = call.data[CONF_SERVICE_COMMAND]
+
+        response = await coordinator.async_send_raw_command(command)
+
+        return {"response": response}
+
+    hass.services.async_register(
+        DOMAIN,
+        "send",
+        async_handle_send,
+        schema=SERVICE_SEND_SCHEMA,
+        supports_response=SupportsResponse.ONLY,
+    )
+
+    hass.services.async_register(
+        DOMAIN,
+        "send_raw",
+        async_handle_send_raw,
+        schema=SERVICE_SEND_RAW_SCHEMA,
+        supports_response=SupportsResponse.ONLY,
+    )
+
+    return True
 
 
 async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
@@ -109,41 +177,6 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)
 
     entry.async_on_unload(entry.add_update_listener(update_listener))
-
-    async def async_handle_send(call: ServiceCall) -> dict[str, Any]:
-        """Handle the send service call."""
-        command: str = call.data[CONF_SERVICE_COMMAND]
-        action: str | None = call.data.get(CONF_SERVICE_ACTION)
-
-        # A missing action sends a state-only command ("*cmd#"). The library supports
-        # this at runtime but declares action as str in send_command's signature.
-        response = await coordinator.projector.send_command(command, action, False)  # type: ignore[arg-type]
-
-        return {"response": response}
-
-    async def async_handle_send_raw(call: ServiceCall) -> dict[str, Any]:
-        """Handle the send_raw service call."""
-        command: str = call.data[CONF_SERVICE_COMMAND]
-
-        response = await coordinator.async_send_raw_command(command)
-
-        return {"response": response}
-
-    hass.services.async_register(
-        DOMAIN,
-        "send",
-        async_handle_send,
-        schema=SERVICE_SEND_SCHEMA,
-        supports_response=SupportsResponse.ONLY,
-    )
-
-    hass.services.async_register(
-        DOMAIN,
-        "send_raw",
-        async_handle_send_raw,
-        schema=SERVICE_SEND_RAW_SCHEMA,
-        supports_response=SupportsResponse.ONLY,
-    )
 
     return True
 
