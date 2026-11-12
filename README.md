@@ -3,9 +3,9 @@
 ![Python][python-shield]
 [![GitHub Release][releases-shield]][releases]
 [![Licence][license-shield]][license]
-[![Maintainer][maintainer-shield]][maintainer]
+[![Maintainer][maintainer-shield]][maintainer]  
 [![Home Assistant][homeassistant-shield]][homeassistant]
-[![HACS][hacs-shield]][hacs]  
+[![Marketplace][marketplace-shield]][marketplace]  
 [![GitHub Sponsors][github-shield]][github]
 [![BuyMeCoffee][buymecoffee-shield]][buymecoffee]
 
@@ -112,19 +112,17 @@ improve the overview of supported projectors.
 
 ## Installation
 
-### HACS
+### Marketplace
 
-The recommended way to install this Home Assistant integration is by using [HACS][hacs].
-Click the following button to open the integration directly on the HACS integration page.
+The recommended way to install this Home Assistant integration is by using [Marketplace][marketplace].
+Click the following button to open the integration directly on the Marketplace page.
 
-[![Install BenQ Projector from HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=rrooggiieerr&repository=homeassistant-benqprojector&category=integration)
+[![Install BenQ Projector from Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=rrooggiieerr&repository=homeassistant-benqprojector&category=integration)
 
 Or follow these instructions:
 
-- Go to your **HACS** view in Home Assistant and then to **Integrations**
-- Select **+ Explore & download repositories** and search for *BenQ Projector*
-- Select **Download**
-- Restart Home Assistant
+- Go to **Settings > Marketplace** in Home Assistant and search for *BenQ Projector*
+- Select **Install** and confirm the installation
 
 ### Manually
 
@@ -239,8 +237,8 @@ on [my GitHub profile](https://github.com/rrooggiieerr).
 [maintainer-shield]: https://img.shields.io/badge/MAINTAINER-%40rrooggiieerr-41BDF5?style=for-the-badge
 [homeassistant]: https://www.home-assistant.io/
 [homeassistant-shield]: https://img.shields.io/badge/home%20assistant-%2341BDF5.svg?style=for-the-badge&logo=home-assistant&logoColor=white
-[hacs]: https://hacs.xyz/
-[hacs-shield]: https://img.shields.io/badge/HACS-Default-41BDF5.svg?style=for-the-badge
+[marketplace]: https://www.home-assistant.io/integrations/marketplace/
+[marketplace-shield]: https://img.shields.io/badge/Marketplace-Default-41BDF5.svg?style=for-the-badge
 [buymecoffee]: https://www.buymeacoffee.com/rrooggiieerr
 [buymecoffee-shield]: https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black
 [github]: https://github.com/sponsors/rrooggiieerr
