@@ -1,0 +1,162 @@
+"""Data update coordinator for the BenQ Projector integration."""
+
+from collections.abc import Callable
+import logging
+from typing import Any
+
+from benqprojector import BenQProjector
+from homeassistant.core import CALLBACK_TYPE, HomeAssistant, callback
+from homeassistant.helpers.device_registry import DeviceInfo
+from homeassistant.helpers.update_coordinator import DataUpdateCoordinator
+
+from .const import DOMAIN
+
+_LOGGER = logging.getLogger(__name__)
+
+
+class BenQProjectorCoordinator(DataUpdateCoordinator[dict[str, Any]]):
+    """BenQ Projector Data Update Coordinator."""
+
+    unique_id = None
+    model = None
+    device_info: DeviceInfo | None = None
+
+    def __init__(self, hass: HomeAssistant, projector: BenQProjector) -> None:
+        """Initialize BenQ Projector Data Update Coordinator."""
+        super().__init__(
+            hass,
+            _LOGGER,
+            # Name of the data. For logging purposes.
+            name=__name__,
+        )
+
+        self.projector = projector
+        self.projector.add_listener(self._listener)
+
+        self.unique_id = self.projector.unique_id
+        model = self.projector.model
+        if model is not None:
+            self.model = model
+
+        self.device_info = None
+        if self.unique_id is not None:
+            self.device_info = DeviceInfo(
+                identifiers={(DOMAIN, self.unique_id)},
+                name=f"BenQ {model}",
+                model=model,
+                manufacturer="BenQ",
+            )
+
+    @property
+    def power_status(self) -> Any:
+        """Return the power status of the projector."""
+        return self.projector.power_status
+
+    @property
+    def volume(self) -> Any:
+        """Return the current volume level."""
+        return self.projector.volume
+
+    @property
+    def muted(self) -> Any:
+        """Return whether the projector is muted."""
+        return self.projector.muted
+
+    @property
+    def video_source(self) -> Any:
+        """Return the current video source."""
+        return self.projector.video_source
+
+    @property
+    def video_sources(self) -> Any:
+        """Return the available video sources."""
+        return self.projector.video_sources
+
+    @callback
+    def _listener(self, command: str, data: Any) -> None:
+        self.async_set_updated_data({command: data})
+
+    # async def async_connect(self):
+    #     try:
+    #         if not await self.projector.connect():
+    #             raise ConfigEntryNotReady(
+    #                 f"Unable to connect to BenQ projector on {self.projector.connection}"
+    #             )
+    #     except TimeoutError as ex:
+    #         raise ConfigEntryNotReady(
+    #             f"Unable to connect to BenQ projector on {self.projector.connection}", ex
+    #         )
+    #
+    #     _LOGGER.debug("Connected to BenQ projector on %s", self.projector.connection)
+    #
+    #     self.unique_id = self.projector.unique_id
+    #     model = self.projector.model
+    #
+    #     self.device_info = DeviceInfo(
+    #         identifiers={(DOMAIN, self.unique_id)},
+    #         name=f"BenQ {model}",
+    #         model=model,
+    #         manufacturer="BenQ",
+    #     )
+
+    async def async_disconnect(self) -> None:
+        """Disconnect from the projector."""
+        await self.projector.disconnect()
+        _LOGGER.debug(
+            "Disconnected from BenQ projector on %s", self.projector.connection
+        )
+
+    @callback
+    def async_add_listener(
+        self, update_callback: CALLBACK_TYPE, context: Any = None
+    ) -> Callable[[], None]:
+        """Register a listener for a projector command."""
+        self.projector.add_listener(command=context)
+
+        return super().async_add_listener(update_callback, context)
+
+    def supports_command(self, command: str) -> Any:
+        """Return whether the projector supports a command."""
+        return self.projector.supports_command(command)
+
+    async def async_send_command(self, command: str, action: str | None = None) -> Any:
+        """Send a command to the projector."""
+        if action:
+            return await self.projector.send_command(command, action)
+        return await self.projector.send_command(command)
+
+    async def async_send_raw_command(self, command: str) -> Any:
+        """Send a raw command to the projector."""
+        return await self.projector.send_raw_command(command)
+
+    async def async_turn_on(self) -> bool:
+        """Turn the projector on."""
+        return await self.projector.turn_on()
+
+    async def async_turn_off(self) -> bool:
+        """Turn the projector off."""
+        return await self.projector.turn_off()
+
+    async def async_mute(self) -> bool:
+        """Mute the projector."""
+        return bool(await self.projector.mute())
+
+    async def async_unmute(self) -> bool:
+        """Unmute the projector."""
+        return bool(await self.projector.unmute())
+
+    async def async_volume_level(self, volume: int) -> Any:
+        """Set the projector volume level."""
+        return await self.projector.volume_level(volume)
+
+    async def async_volume_up(self) -> Any:
+        """Increase the projector volume."""
+        return await self.projector.volume_up()
+
+    async def async_volume_down(self) -> Any:
+        """Decrease the projector volume."""
+        return await self.projector.volume_down()
+
+    async def async_select_video_source(self, source: str) -> Any:
+        """Select the projector video source."""
+        return await self.projector.select_video_source(source)

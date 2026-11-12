@@ -14,7 +14,7 @@ from homeassistant.core import HomeAssistant, callback
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
-from . import BenQProjectorCoordinator
+from .coordinator import BenQProjectorCoordinator
 
 _LOGGER = logging.getLogger(__name__)
 
