@@ -1,6 +1,7 @@
 {
   "domain": "benqprojector",
   "name": "BenQ Projector",
+  "categories": ["media_entertainment.tv_streaming"],
   "codeowners": [
     "@rrooggiieerr"
   ],
