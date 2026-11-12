@@ -168,22 +168,10 @@ data:
   command: "*pow=?#"
 ```
 
-## Contribution and appreciation
+## Contributing and supporting this project
 
-Do you enjoy using this Home Assistant integration? You can contribute or show your appreciation,
-in the following ways.
-
-### Contribute your language
-
-This integration comes with language support for most languages supported by Home Assistant. The
-language files are generated using Google Translate and may contain errors. If you spot a
-translation error you are welcome to suggest improvements.
-
-You can find the translation files in the `custom_components/benqprojector/translations` directory. Create a
-pull request (preferred) or issue with your improvements.
-
-More on translating custom integrations can be found
-[here](https://developers.home-assistant.io/docs/internationalization/custom_integration/).
+Are you enjoying this Home Assistant integration? There are several ways you can contribute to the
+project, help other users, or support my work.
 
 ### Contribute your projector model configuration
 
@@ -193,40 +181,54 @@ your projector to the underlying [BenQ projector library](https://github.com/rro
 Follow [these instruction](https://github.com/rrooggiieerr/benqprojector.py#detecting-your-projector-capabilities)
 on how to do so.
 
+### Contribute a translation
+
+Would you like to use this integration in your own language? You can help by adding a translation file
+to the `custom_components/benqprojector/translations` directory and submitting it in a pull request.
+
+More information about translating Home Assistant custom integrations can be found
+[here](https://contributors.home-assistant.io/core/integrations/translations/).
+
 ### Star this integration
 
-Help other Home Assistant and BenQ Projector users find this integration by starring this GitHub
-page. Click **⭐ Star** on the top right of the GitHub page.
+Help other Home Assistant and BenQ projector users discover this integration by starring the GitHub
+repository. Just click **⭐ Star** at the top right of [this page](https://github.com/rrooggiieerr/homeassistant-benqprojector).
 
 ### Support my work
 
-Please consider supporting my work through one of the following platforms, your contribution is
-greatly appreciated and keeps me motivated:
+I’ve put a lot of time and effort into developing and maintaining this integration. If you find it
+useful, please consider supporting its continued development by [sponsoring me on GitHub][github]
+or [buying me a coffee ☕️][buymecoffee].
+
+Your support is greatly appreciated and helps keep me motivated to continue developing and
+maintaining this integration!
 
 [![GitHub Sponsors][github-shield]][github]
 [![BuyMeCoffee][buymecoffee-shield]][buymecoffee]
 
 ### Home Assistant support
 
-[Let me answer your Home Assistant questions](https://buymeacoffee.com/rrooggiieerr/e/447353). During
-a 1 hour Q&A session I help you solve your Home Assistant related issues.
+Need some hands-on help with Home Assistant? [Book a one-hour Q&A session](https://buymeacoffee.com/rrooggiieerr/e/447353)
+and I'll help you solve your Home Assistant-related questions.
 
-What can be done in one hour:
-- Home Assistant walktrough, I explain you where is what in the Home Assistant UI
-- Install and configure a Home Assistant integration
-- Explain and create scenes
-- Explain and create a simple automations
-- Install a ZHA quirk, to make your unsupported Zigbee device work in Home Assistant
+Examples of what we can cover in one hour:
+- Home Assistant walkthrough, I'll explain where to find things in the Home Assistant UI
+- Installing and configuring a Home Assistant integration
+- Explaining and creating scenes
+- Explaining and creating a simple automation
+- Install a ZHA quirk to make an unsupported Zigbee device work with Home Assistant
 
-What takes more time:
-- Depending on the severity I might be able to help you with recovering your crashed Home Assistant
-- Support for Home Assistant Integration developers
+For more complex issues, such as recovering a crashed Home Assistant installation or providing
+support for Home Assistant integration developers, I may be able to help as well. These requests
+can require more than one hour and may need to be arranged separately.
 
 ### Hire me
 
-If you would like to have a Home Assistant integration developed for your product or are in need
-of a freelance Python developer for your project please contact me, you can find my email address
-on [my GitHub profile](https://github.com/rrooggiieerr).
+Would you like a Home Assistant integration developed for your product, or do you need an
+experienced Python developer for your project?
+
+I'm available for freelance development work. You can find my contact details on
+[my GitHub profile](https://github.com/rrooggiieerr).
 
 [python-shield]: https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54
 [releases]: https://github.com/rrooggiieerr/homeassistant-benqprojector/releases
