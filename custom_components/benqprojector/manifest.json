@@ -2,20 +2,14 @@
   "domain": "benqprojector",
   "name": "BenQ Projector",
   "categories": ["media_entertainment.tv_streaming"],
-  "codeowners": [
-    "@rrooggiieerr"
-  ],
+  "codeowners": ["@rrooggiieerr"],
   "config_flow": true,
   "dependencies": ["usb"],
   "documentation": "https://github.com/rrooggiieerr/homeassistant-benqprojector",
   "integration_type": "device",
   "iot_class": "local_polling",
   "issue_tracker": "https://github.com/rrooggiieerr/homeassistant-benqprojector/issues",
-  "loggers": [
-  	"benqprojector"
-  ],
-  "requirements": [
-    "benqprojector==0.1.9"
-  ],
+  "loggers": ["benqprojector"],
+  "requirements": ["benqprojector==0.1.9"],
   "version": "0.1.4"
 }

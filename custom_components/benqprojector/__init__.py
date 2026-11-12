@@ -1,12 +1,12 @@
 """The BenQ Projector integration."""
 
-import logging
 from collections.abc import Callable
+import logging
 from typing import Any
 
-import homeassistant.helpers.config_validation as cv
-import voluptuous as vol
-from benqprojector import BenQProjector, BenQProjectorSerial, BenQProjectorTelnet
+import probatio
+
+from benqprojector import BenQProjector, BenQProjectorSerial
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.const import (
     CONF_DEVICE_ID,
@@ -24,7 +24,8 @@ from homeassistant.core import (
 )
 from homeassistant.exceptions import ConfigEntryNotReady
 from homeassistant.helpers import entity_registry as er
-from homeassistant.helpers.entity import DeviceInfo
+import homeassistant.helpers.config_validation as cv
+from homeassistant.helpers.device_registry import DeviceInfo
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator
 
 from .const import (
@@ -50,29 +51,29 @@ PLATFORMS: list[Platform] = [
 CONF_SERVICE_COMMAND = "command"
 CONF_SERVICE_ACTION = "action"
 
-SERVICE_SEND_SCHEMA = vol.Schema(
+SERVICE_SEND_SCHEMA = probatio.Schema(
     {
-        vol.Required(CONF_DEVICE_ID): cv.string,
-        vol.Required(CONF_SERVICE_COMMAND): cv.string,
-        vol.Optional(CONF_SERVICE_ACTION): cv.string,
+        probatio.Required(CONF_DEVICE_ID): cv.string,
+        probatio.Required(CONF_SERVICE_COMMAND): cv.string,
+        probatio.Optional(CONF_SERVICE_ACTION): cv.string,
     }
 )
-SERVICE_SEND_RAW_SCHEMA = vol.Schema(
+SERVICE_SEND_RAW_SCHEMA = probatio.Schema(
     {
-        vol.Required(CONF_DEVICE_ID): cv.string,
-        vol.Required(CONF_SERVICE_COMMAND): cv.string,
+        probatio.Required(CONF_DEVICE_ID): cv.string,
+        probatio.Required(CONF_SERVICE_COMMAND): cv.string,
     }
 )
 
 
-class BenQProjectorCoordinator(DataUpdateCoordinator):
+class BenQProjectorCoordinator(DataUpdateCoordinator[dict[str, Any]]):
     """BenQ Projector Data Update Coordinator."""
 
     unique_id = None
     model = None
-    device_info: DeviceInfo = None
+    device_info: DeviceInfo | None = None
 
-    def __init__(self, hass: HomeAssistant | None, projector: BenQProjector) -> None:
+    def __init__(self, hass: HomeAssistant, projector: BenQProjector) -> None:
         """Initialize BenQ Projector Data Update Coordinator."""
         super().__init__(
             hass,
@@ -89,35 +90,42 @@ class BenQProjectorCoordinator(DataUpdateCoordinator):
         if model is not None:
             self.model = model
 
-        self.device_info = DeviceInfo(
-            identifiers={(DOMAIN, self.unique_id)},
-            name=f"BenQ {model}",
-            model=model,
-            manufacturer="BenQ",
-        )
+        self.device_info = None
+        if self.unique_id is not None:
+            self.device_info = DeviceInfo(
+                identifiers={(DOMAIN, self.unique_id)},
+                name=f"BenQ {model}",
+                model=model,
+                manufacturer="BenQ",
+            )
 
     @property
-    def power_status(self):
+    def power_status(self) -> Any:
+        """Return the power status of the projector."""
         return self.projector.power_status
 
     @property
-    def volume(self):
+    def volume(self) -> Any:
+        """Return the current volume level."""
         return self.projector.volume
 
     @property
-    def muted(self):
+    def muted(self) -> Any:
+        """Return whether the projector is muted."""
         return self.projector.muted
 
     @property
-    def video_source(self):
+    def video_source(self) -> Any:
+        """Return the current video source."""
         return self.projector.video_source
 
     @property
-    def video_sources(self):
+    def video_sources(self) -> Any:
+        """Return the available video sources."""
         return self.projector.video_sources
 
     @callback
-    def _listener(self, command: str, data):
+    def _listener(self, command: str, data: Any) -> None:
         self.async_set_updated_data({command: data})
 
     # async def async_connect(self):
@@ -143,7 +151,8 @@ class BenQProjectorCoordinator(DataUpdateCoordinator):
     #         manufacturer="BenQ",
     #     )
 
-    async def async_disconnect(self):
+    async def async_disconnect(self) -> None:
+        """Disconnect from the projector."""
         await self.projector.disconnect()
         _LOGGER.debug(
             "Disconnected from BenQ projector on %s", self.projector.connection
@@ -153,43 +162,55 @@ class BenQProjectorCoordinator(DataUpdateCoordinator):
     def async_add_listener(
         self, update_callback: CALLBACK_TYPE, context: Any = None
     ) -> Callable[[], None]:
+        """Register a listener for a projector command."""
         self.projector.add_listener(command=context)
 
         return super().async_add_listener(update_callback, context)
 
-    def supports_command(self, command: str):
+    def supports_command(self, command: str) -> Any:
+        """Return whether the projector supports a command."""
         return self.projector.supports_command(command)
 
-    async def async_send_command(self, command: str, action: str | None = None):
+    async def async_send_command(self, command: str, action: str | None = None) -> Any:
+        """Send a command to the projector."""
         if action:
             return await self.projector.send_command(command, action)
         return await self.projector.send_command(command)
 
-    async def async_send_raw_command(self, command: str):
+    async def async_send_raw_command(self, command: str) -> Any:
+        """Send a raw command to the projector."""
         return await self.projector.send_raw_command(command)
 
     async def async_turn_on(self) -> bool:
+        """Turn the projector on."""
         return await self.projector.turn_on()
 
     async def async_turn_off(self) -> bool:
+        """Turn the projector off."""
         return await self.projector.turn_off()
 
     async def async_mute(self) -> bool:
-        return await self.projector.mute()
+        """Mute the projector."""
+        return bool(await self.projector.mute())
 
     async def async_unmute(self) -> bool:
-        return await self.projector.unmute()
+        """Unmute the projector."""
+        return bool(await self.projector.unmute())
 
-    async def async_volume_level(self, volume: int):
+    async def async_volume_level(self, volume: int) -> Any:
+        """Set the projector volume level."""
         return await self.projector.volume_level(volume)
 
-    async def async_volume_up(self):
+    async def async_volume_up(self) -> Any:
+        """Increase the projector volume."""
         return await self.projector.volume_up()
 
-    async def async_volume_down(self):
+    async def async_volume_down(self) -> Any:
+        """Decrease the projector volume."""
         return await self.projector.volume_down()
 
-    async def async_select_video_source(self, source: str):
+    async def async_select_video_source(self, source: str) -> Any:
+        """Select the projector video source."""
         return await self.projector.select_video_source(source)
 
 
@@ -245,18 +266,20 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
 
     entry.async_on_unload(entry.add_update_listener(update_listener))
 
-    async def async_handle_send(call: ServiceCall):
+    async def async_handle_send(call: ServiceCall) -> dict[str, Any]:
         """Handle the send service call."""
-        command: str = call.data.get(CONF_SERVICE_COMMAND)
-        action: str = call.data.get(CONF_SERVICE_ACTION)
+        command: str = call.data[CONF_SERVICE_COMMAND]
+        action: str | None = call.data.get(CONF_SERVICE_ACTION)
 
-        response = await coordinator.projector.send_command(command, action, False)
+        # A missing action sends a state-only command ("*cmd#"). The library supports
+        # this at runtime but declares action as str in send_command's signature.
+        response = await coordinator.projector.send_command(command, action, False)  # type: ignore[arg-type]
 
         return {"response": response}
 
-    async def async_handle_send_raw(call: ServiceCall):
+    async def async_handle_send_raw(call: ServiceCall) -> dict[str, Any]:
         """Handle the send_raw service call."""
-        command: str = call.data.get(CONF_SERVICE_COMMAND)
+        command: str = call.data[CONF_SERVICE_COMMAND]
 
         response = await coordinator.async_send_raw_command(command)
 
@@ -283,10 +306,10 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
 
 async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     """Unload a config entry."""
-    coordinator: BenQProjectorCoordinator = entry.runtime_data
-    await coordinator.async_disconnect()
+    if unload_ok := await hass.config_entries.async_unload_platforms(entry, PLATFORMS):
+        await entry.runtime_data.async_disconnect()
 
-    return await hass.config_entries.async_unload_platforms(entry, PLATFORMS)
+    return unload_ok
 
 
 async def update_listener(hass: HomeAssistant, entry: ConfigEntry) -> None:

@@ -1,37 +1,24 @@
 """Config flow for the BenQ Projector integration."""
 
 import logging
-import os
-from pathlib import Path
 from typing import Any
 
-import serial
-import serial.tools.list_ports
-import voluptuous as vol
-from benqprojector import (
-    BAUD_RATES,
-    DEFAULT_PORT,
-    BenQProjectorSerial,
-    BenQProjectorTelnet,
-)
+import probatio
+
+from benqprojector import BAUD_RATES, BenQProjectorSerial
 from homeassistant.config_entries import (
     ConfigEntry,
     ConfigFlow,
     ConfigFlowResult,
     OptionsFlow,
 )
-from homeassistant.const import CONF_HOST, CONF_PORT, UnitOfTime
+from homeassistant.const import UnitOfTime
 from homeassistant.core import callback
 from homeassistant.helpers.selector import (
     NumberSelector,
     NumberSelectorConfig,
     NumberSelectorMode,
-    SelectOptionDict,
-    SelectSelector,
-    SelectSelectorConfig,
-    SelectSelectorMode,
     SerialPortSelector,
-    TextSelector,
 )
 
 from .const import (
@@ -45,10 +32,10 @@ from .const import (
 
 _LOGGER = logging.getLogger(__name__)
 
-USER_SCHEMA = vol.Schema(
+USER_SCHEMA = probatio.Schema(
     {
-        vol.Required(CONF_SERIAL_PORT, default=""): SerialPortSelector(),
-        vol.Required(CONF_BAUD_RATE): vol.In(BAUD_RATES),
+        probatio.Required(CONF_SERIAL_PORT, default=""): SerialPortSelector(),
+        probatio.Required(CONF_BAUD_RATE): probatio.In(BAUD_RATES),
     }
 )
 
@@ -66,8 +53,6 @@ class BenQProjectorConfigFlow(ConfigFlow, domain=DOMAIN):
 
         if user_input is not None:
             # Validate user input.
-            USER_SCHEMA(user_input)
-
             serial_port = user_input[CONF_SERIAL_PORT]
             baud_rate = user_input[CONF_BAUD_RATE]
 
@@ -92,9 +77,8 @@ class BenQProjectorConfigFlow(ConfigFlow, domain=DOMAIN):
                         errors["base"] = "cannot_detect_model_when_off"
 
                     unique_id = projector.unique_id
+            finally:
                 await projector.disconnect()
-            except serial.SerialException:
-                errors["base"] = "cannot_connect"
 
             if not errors:
                 await self.async_set_unique_id(unique_id)
@@ -127,11 +111,15 @@ class BenQProjectorConfigFlow(ConfigFlow, domain=DOMAIN):
 
 
 class BenQProjectorOptionsFlowHandler(OptionsFlow):
-    _OPTIONS_SCHEMA = vol.Schema(
+    """Handle BenQ Projector options."""
+
+    _OPTIONS_SCHEMA = probatio.Schema(
         {
-            vol.Optional(CONF_INTERVAL, default=CONF_DEFAULT_INTERVAL): NumberSelector(
+            probatio.Optional(
+                CONF_INTERVAL, default=CONF_DEFAULT_INTERVAL
+            ): NumberSelector(
                 NumberSelectorConfig(
-                    min=0,
+                    min=1,
                     mode=NumberSelectorMode.BOX,
                     unit_of_measurement=UnitOfTime.SECONDS,
                 )

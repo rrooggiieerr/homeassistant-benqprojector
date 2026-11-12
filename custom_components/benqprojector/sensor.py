@@ -10,9 +10,8 @@ from homeassistant.components.sensor import (
     SensorStateClass,
 )
 from homeassistant.config_entries import ConfigEntry
-from homeassistant.const import UnitOfTime
+from homeassistant.const import EntityCategory, UnitOfTime
 from homeassistant.core import HomeAssistant, callback
-from homeassistant.helpers.entity import EntityCategory
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
@@ -66,20 +65,18 @@ async def async_setup_entry(
             )
         )
 
-    entities = []
-
-    for entity_description in entity_descriptions:
-        if coordinator.supports_command(entity_description.key):
-            entities.append(
-                BenQProjectorLampTimeSensor(
-                    coordinator, entity_description, config_entry.entry_id
-                )
-            )
+    entities = [
+        BenQProjectorLampTimeSensor(
+            coordinator, entity_description, config_entry.entry_id
+        )
+        for entity_description in entity_descriptions
+        if coordinator.supports_command(entity_description.key)
+    ]
 
     async_add_entities(entities)
 
 
-class BenQProjectorSensor(CoordinatorEntity, SensorEntity):
+class BenQProjectorSensor(CoordinatorEntity[BenQProjectorCoordinator], SensorEntity):
     """Base BenQ Projector Sensor."""
 
     _attr_has_entity_name = True
@@ -151,7 +148,7 @@ class BenQProjectorLampTimeSensor(BenQProjectorSensor):
         if self.entity_description.key in self.coordinator.data:
             try:
                 self._attr_native_value = int(
-                    self.coordinator.data.get(self.entity_description.key)
+                    self.coordinator.data[self.entity_description.key]
                 )
                 self._attr_available = True
             except ValueError:

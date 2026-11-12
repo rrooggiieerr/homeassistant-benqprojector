@@ -6,8 +6,8 @@ import re
 from benqprojector import BenQProjector
 from homeassistant.components.select import SelectEntity, SelectEntityDescription
 from homeassistant.config_entries import ConfigEntry
+from homeassistant.const import EntityCategory
 from homeassistant.core import HomeAssistant, callback
-from homeassistant.helpers.entity import EntityCategory
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
@@ -73,20 +73,16 @@ async def async_setup_entry(
         ),
     ]
 
-    entities = []
-
-    for entity_description in entity_descriptions:
-        if coordinator.supports_command(entity_description.key):
-            entities.append(
-                BenQProjectorSelect(
-                    coordinator, entity_description, config_entry.entry_id
-                )
-            )
+    entities = [
+        BenQProjectorSelect(coordinator, entity_description, config_entry.entry_id)
+        for entity_description in entity_descriptions
+        if coordinator.supports_command(entity_description.key)
+    ]
 
     async_add_entities(entities)
 
 
-class BenQProjectorSelect(CoordinatorEntity, SelectEntity):
+class BenQProjectorSelect(CoordinatorEntity[BenQProjectorCoordinator], SelectEntity):
     """Base BenQ Projector Select."""
 
     _attr_has_entity_name = True
@@ -106,7 +102,7 @@ class BenQProjectorSelect(CoordinatorEntity, SelectEntity):
 
         self._options_map = {
             re.sub("[^a-z0-9]", "_", value.lower()): value
-            for value in entity_description.options
+            for value in entity_description.options or []
         }
 
         self.entity_description = entity_description
@@ -154,6 +150,7 @@ class BenQProjectorSelect(CoordinatorEntity, SelectEntity):
 
     @property
     def options(self) -> list[str]:
+        """Return the list of selectable options."""
         return list(self._options_map.keys())
 
     async def async_select_option(self, option: str) -> None:

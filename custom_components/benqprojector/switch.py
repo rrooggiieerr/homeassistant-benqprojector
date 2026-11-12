@@ -1,6 +1,7 @@
 """Creates Switch entities for the BenQ Projector Home Assistant integration."""
 
 import logging
+from typing import Any
 
 from benqprojector import BenQProjector
 from homeassistant.components.switch import (
@@ -9,8 +10,8 @@ from homeassistant.components.switch import (
     SwitchEntityDescription,
 )
 from homeassistant.config_entries import ConfigEntry
+from homeassistant.const import EntityCategory
 from homeassistant.core import HomeAssistant, callback
-from homeassistant.helpers.entity import EntityCategory
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
@@ -114,20 +115,16 @@ async def async_setup_entry(
         ),
     ]
 
-    entities = []
-
-    for entity_description in entity_descriptions:
-        if coordinator.supports_command(entity_description.key):
-            entities.append(
-                BenQProjectorSwitch(
-                    coordinator, entity_description, config_entry.entry_id
-                )
-            )
+    entities = [
+        BenQProjectorSwitch(coordinator, entity_description, config_entry.entry_id)
+        for entity_description in entity_descriptions
+        if coordinator.supports_command(entity_description.key)
+    ]
 
     async_add_entities(entities)
 
 
-class BenQProjectorSwitch(CoordinatorEntity, SwitchEntity):
+class BenQProjectorSwitch(CoordinatorEntity[BenQProjectorCoordinator], SwitchEntity):
     """Base BenQ Projector Switch."""
 
     _attr_has_entity_name = True
@@ -196,7 +193,7 @@ class BenQProjectorSwitch(CoordinatorEntity, SwitchEntity):
 
         self.async_write_ha_state()
 
-    async def async_turn_on(self, **kwargs) -> None:
+    async def async_turn_on(self, **kwargs: Any) -> None:
         """Turn the entity on."""
         _LOGGER.debug("Turning on %s", self.name)
         response = await self.coordinator.async_send_command(
@@ -208,7 +205,7 @@ class BenQProjectorSwitch(CoordinatorEntity, SwitchEntity):
         else:
             _LOGGER.error("Failed to switch on %s", self.name)
 
-    async def async_turn_off(self, **kwargs) -> None:
+    async def async_turn_off(self, **kwargs: Any) -> None:
         """Turn the entity off."""
         _LOGGER.debug("Turning off %s", self.name)
         response = await self.coordinator.async_send_command(
