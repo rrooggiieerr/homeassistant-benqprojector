@@ -50,7 +50,7 @@ SERVICE_SEND_SCHEMA = probatio.Schema(
     {
         probatio.Required(CONF_DEVICE_ID): cv.string,
         probatio.Required(CONF_SERVICE_COMMAND): cv.string,
-        probatio.Optional(CONF_SERVICE_ACTION): cv.string,
+        probatio.Optional(CONF_SERVICE_ACTION, default="?"): cv.string,
     }
 )
 SERVICE_SEND_RAW_SCHEMA = probatio.Schema(
@@ -90,11 +90,9 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
         """Handle the send service call."""
         coordinator = _async_get_coordinator(hass, call.data[CONF_DEVICE_ID])
         command: str = call.data[CONF_SERVICE_COMMAND]
-        action: str | None = call.data.get(CONF_SERVICE_ACTION)
+        action: str = call.data[CONF_SERVICE_ACTION]
 
-        # A missing action sends a state-only command ("*cmd#"). The library supports
-        # this at runtime but declares action as str in send_command's signature.
-        response = await coordinator.projector.send_command(command, action, False)  # type: ignore[arg-type]
+        response = await coordinator.projector.send_command(command, action, False)
 
         return {"response": response}
 
