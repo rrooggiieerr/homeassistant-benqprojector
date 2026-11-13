@@ -104,6 +104,7 @@ class BenQProjectorSelect(CoordinatorEntity[BenQProjectorCoordinator], SelectEnt
             re.sub("[^a-z0-9]", "_", value.lower()): value
             for value in entity_description.options or []
         }
+        self._option_keys = {value: key for key, value in self._options_map.items()}
 
         self.entity_description = entity_description
 
@@ -112,9 +113,9 @@ class BenQProjectorSelect(CoordinatorEntity[BenQProjectorCoordinator], SelectEnt
         await super().async_added_to_hass()
 
         if self.coordinator.data and (
-            current_option := self.coordinator.data.get(self.entity_description.key)
+            current_value := self.coordinator.data.get(self.entity_description.key)
         ):
-            self._attr_current_option = current_option
+            self._attr_current_option = self._option_keys.get(current_value)
             self._attr_available = True
         else:
             _LOGGER.debug("%s is not available", self.entity_description.key)
@@ -134,8 +135,8 @@ class BenQProjectorSelect(CoordinatorEntity[BenQProjectorCoordinator], SelectEnt
     def _handle_coordinator_update(self) -> None:
         """Handle updated data from the coordinator."""
         if self.entity_description.key in self.coordinator.data:
-            self._attr_current_option = self.coordinator.data.get(
-                self.entity_description.key
+            self._attr_current_option = self._option_keys.get(
+                self.coordinator.data[self.entity_description.key]
             )
             self._attr_available = True
         elif self.coordinator.power_status in [
@@ -155,13 +156,13 @@ class BenQProjectorSelect(CoordinatorEntity[BenQProjectorCoordinator], SelectEnt
 
     async def async_select_option(self, option: str) -> None:
         """Change the selected option."""
-        option = self._options_map[option]
+        value = self._options_map[option]
 
         response = await self.coordinator.async_send_command(
-            self.entity_description.key, option
+            self.entity_description.key, value
         )
-        if response == option:
+        if response == value:
             self._attr_current_option = option
             self.async_write_ha_state()
         else:
-            _LOGGER.error("Failed to set %s to %s", self.name, option)
+            _LOGGER.error("Failed to set %s to %s", self.name, value)
