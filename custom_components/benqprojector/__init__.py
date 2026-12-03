@@ -165,6 +165,10 @@ class BenQProjectorCoordinator(DataUpdateCoordinator):
             return await self.projector.send_command(command, action)
         return await self.projector.send_command(command)
 
+    async def async_set_value(self, command: str, value: int) -> int | None:
+        """Set a command to an absolute value."""
+        return await self.projector.set_value(command, value)
+
     async def async_send_raw_command(self, command: str):
         return await self.projector.send_raw_command(command)
 

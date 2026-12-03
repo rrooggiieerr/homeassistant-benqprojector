@@ -301,5 +301,22 @@
 				"name": "Indicateur LED"
 			}
 		}
+	},
+	"exceptions": {
+		"value_unknown": {
+			"message": "La valeur actuelle de {command} n'est pas encore connue. Réessayez après la prochaine mise à jour."
+		},
+		"needs_prompt": {
+			"message": "{command} ne peut être réglé que via une connexion avec invite de commande."
+		},
+		"projector_not_on": {
+			"message": "Le projecteur n'est pas allumé."
+		},
+		"value_not_confirmed": {
+			"message": "Le projecteur n'a pas confirmé {command} {value}. Certains réglages ne peuvent être modifiés que lorsque le projecteur affiche une image."
+		},
+		"value_not_whole": {
+			"message": "{value} n'est pas un nombre entier."
+		}
 	}
 }

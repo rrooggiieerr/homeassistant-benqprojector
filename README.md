@@ -80,6 +80,7 @@ The following projectors are known to work:
 * MS521P
 * MW519
 * TH585
+* TK710
 * TK800m
 * W600L
 * W1070

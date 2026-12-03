@@ -287,5 +287,22 @@
 				"name": "LED Indicator"
 			}
 		}
+	},
+	"exceptions": {
+		"value_unknown": {
+			"message": "De huidige waarde van {command} is nog niet bekend. Probeer het opnieuw na de volgende update."
+		},
+		"needs_prompt": {
+			"message": "{command} kan alleen worden ingesteld via een verbinding met een opdrachtprompt."
+		},
+		"projector_not_on": {
+			"message": "De projector staat niet aan."
+		},
+		"value_not_confirmed": {
+			"message": "De projector heeft {command} {value} niet bevestigd. Sommige instellingen kunnen alleen worden gewijzigd terwijl de projector een beeld toont."
+		},
+		"value_not_whole": {
+			"message": "{value} is geen geheel getal."
+		}
 	}
 }
