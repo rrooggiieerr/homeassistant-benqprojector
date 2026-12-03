@@ -86,6 +86,10 @@ async def async_setup_entry(
     async_add_entities(entities)
 
 
+def _option_key(value: str) -> str:
+    return re.sub("[^a-z0-9]", "_", value.lower())
+
+
 class BenQProjectorSelect(CoordinatorEntity, SelectEntity):
     """Base BenQ Projector Select."""
 
@@ -105,8 +109,7 @@ class BenQProjectorSelect(CoordinatorEntity, SelectEntity):
         self._attr_unique_id = f"{config_entry_id}-{entity_description.key}"
 
         self._options_map = {
-            re.sub("[^a-z0-9]", "_", value.lower()): value
-            for value in entity_description.options
+            _option_key(value): value for value in entity_description.options
         }
 
         self.entity_description = entity_description
@@ -151,6 +154,13 @@ class BenQProjectorSelect(CoordinatorEntity, SelectEntity):
             self._attr_available = False
 
         self.async_write_ha_state()
+
+    @property
+    def current_option(self) -> str | None:
+        """Return the selected option in the same form as the options."""
+        if self._attr_current_option is None:
+            return None
+        return _option_key(self._attr_current_option)
 
     @property
     def options(self) -> list[str]:
