@@ -1,5 +1,6 @@
 """Creates Number entities for the BenQ Projector Home Assistant integration."""
 
+import dataclasses
 import logging
 
 from benqprojector import BenQProjector
@@ -109,10 +110,18 @@ async def async_setup_entry(
         ),
     ]
 
+    value_ranges = await coordinator.projector.get_config("value_ranges") or {}
+
     entities = []
 
     for entity_description in entity_descriptions:
         if coordinator.supports_command(entity_description.key):
+            if value_range := value_ranges.get(entity_description.key):
+                entity_description = dataclasses.replace(
+                    entity_description,
+                    native_min_value=value_range[0],
+                    native_max_value=value_range[1],
+                )
             entities.append(
                 BenQProjectorNumber(
                     coordinator, entity_description, config_entry.entry_id
@@ -127,7 +136,6 @@ class BenQProjectorNumber(CoordinatorEntity, NumberEntity):
 
     _attr_has_entity_name = True
     _attr_available = False
-    _attr_native_min_value = 0
     _attr_native_step = 1
     _attr_native_value = None
 

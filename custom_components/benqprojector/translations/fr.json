@@ -144,7 +144,12 @@
 					"infographic": "Infographique",
 					"sport": "Sport",
 					"hdr": "HDR10",
-					"hlg": "HLG"
+					"hlg": "HLG",
+					"rpg": "RPG",
+					"fps": "FPS",
+					"hdrrpg": "HDR RPG",
+					"hdrfps": "HDR FPS",
+					"hdruser1": "HDR Utilisateur 1"
 				}
 			},
 			"ct": {

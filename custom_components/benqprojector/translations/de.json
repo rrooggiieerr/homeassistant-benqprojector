@@ -179,7 +179,12 @@
 					"hdr": "HDR10",
 					"hdr10": "HDR10",
 					"hdr10+": "HDR10+",
-					"hlg": "HLG"
+					"hlg": "HLG",
+					"rpg": "RPG",
+					"fps": "FPS",
+					"hdrrpg": "HDR RPG",
+					"hdrfps": "HDR FPS",
+					"hdruser1": "HDR User 1"
 				}
 			},
 			"ct": {
