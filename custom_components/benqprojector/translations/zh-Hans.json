@@ -177,7 +177,12 @@
 					"infographic": "图表",
 					"sport": "运动",
 					"hdr": "HDR10",
-					"hlg": "HLG"
+					"hlg": "HLG",
+					"rpg": "RPG",
+					"fps": "FPS",
+					"hdrrpg": "HDR RPG",
+					"hdrfps": "HDR FPS",
+					"hdruser1": "HDR 用户预设 1"
 				}
 			},
 			"ct": {
