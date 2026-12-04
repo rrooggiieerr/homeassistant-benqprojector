@@ -221,9 +221,9 @@ class BenQProjectorNumber(CoordinatorEntity, NumberEntity):
         key = self.entity_description.key
         wanted = int(value)
         current = await self.coordinator.async_set_value(key, wanted)
-        if current is not None:
-            self._attr_native_value = float(current)
-            self.async_write_ha_state()
+        # Without a read-back the value on the projector is unknown until the next poll
+        self._attr_native_value = None if current is None else float(current)
+        self.async_write_ha_state()
         if current != wanted:
             raise HomeAssistantError(
                 translation_domain=DOMAIN,
