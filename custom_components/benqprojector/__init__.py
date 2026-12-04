@@ -197,7 +197,8 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     """Set up BenQ Projector from a config entry."""
     model = entry.data.get(CONF_MODEL)
     conf_type = entry.data.get(CONF_TYPE)
-    interval = entry.options.get(CONF_INTERVAL, CONF_DEFAULT_INTERVAL)
+    # Earlier versions accepted 0, which BenQProjector.connect() rejects
+    interval = entry.options.get(CONF_INTERVAL) or CONF_DEFAULT_INTERVAL
 
     if conf_type == CONF_TYPE_TELNET:
         serial_port = f"socket://{entry.data[CONF_HOST]}:{entry.data[CONF_PORT]}"

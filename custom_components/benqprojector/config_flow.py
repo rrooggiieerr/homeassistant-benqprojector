@@ -131,7 +131,7 @@ class BenQProjectorOptionsFlowHandler(OptionsFlow):
         {
             vol.Optional(CONF_INTERVAL, default=CONF_DEFAULT_INTERVAL): NumberSelector(
                 NumberSelectorConfig(
-                    min=0,
+                    min=1,
                     mode=NumberSelectorMode.BOX,
                     unit_of_measurement=UnitOfTime.SECONDS,
                 )
@@ -149,8 +149,16 @@ class BenQProjectorOptionsFlowHandler(OptionsFlow):
             self._OPTIONS_SCHEMA(user_input)
             return self.async_create_entry(title="", data=user_input)
 
+        options = self.config_entry.options
+        interval = options.get(CONF_INTERVAL) or CONF_DEFAULT_INTERVAL
         data_schema = self.add_suggested_values_to_schema(
-            self._OPTIONS_SCHEMA, user_input or self.config_entry.options
+            self._OPTIONS_SCHEMA,
+            user_input
+            or {
+                **options,
+                # Earlier versions accepted values the form's minimum now rejects
+                CONF_INTERVAL: interval if interval >= 1 else CONF_DEFAULT_INTERVAL,
+            },
         )
 
         return self.async_show_form(
