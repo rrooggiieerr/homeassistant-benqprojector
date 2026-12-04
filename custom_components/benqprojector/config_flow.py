@@ -14,6 +14,8 @@ from benqprojector import (
     BenQProjectorSerial,
     BenQProjectorTelnet,
 )
+from benqprojector.benqclasses import BenQProjectorError
+from benqprojector.benqconnection import BenQConnectionError
 from homeassistant.config_entries import (
     ConfigEntry,
     ConfigFlow,
@@ -75,8 +77,8 @@ class BenQProjectorConfigFlow(ConfigFlow, domain=DOMAIN):
             unique_id = None
 
             # Test if we can connect to the device
+            projector = BenQProjectorSerial(serial_port, baud_rate)
             try:
-                projector = BenQProjectorSerial(serial_port, baud_rate)
                 if not await projector.connect():
                     errors["base"] = "cannot_connect"
                 else:
@@ -92,9 +94,17 @@ class BenQProjectorConfigFlow(ConfigFlow, domain=DOMAIN):
                         errors["base"] = "cannot_detect_model_when_off"
 
                     unique_id = projector.unique_id
-                await projector.disconnect()
-            except serial.SerialException:
+            # benqprojector asserts that the model query got a response, which fails
+            # when the connection drops during it
+            except (
+                serial.SerialException,
+                BenQProjectorError,
+                BenQConnectionError,
+                AssertionError,
+            ):
                 errors["base"] = "cannot_connect"
+            finally:
+                await projector.disconnect()
 
             if not errors:
                 await self.async_set_unique_id(unique_id)

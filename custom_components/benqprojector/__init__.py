@@ -7,6 +7,8 @@ from typing import Any
 import homeassistant.helpers.config_validation as cv
 import voluptuous as vol
 from benqprojector import BenQProjector, BenQProjectorSerial, BenQProjectorTelnet
+from benqprojector.benqclasses import BenQProjectorError
+from benqprojector.benqconnection import BenQConnectionError
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.const import (
     CONF_DEVICE_ID,
@@ -231,17 +233,34 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
 
     await er.async_migrate_entries(hass, entry.entry_id, _async_migrate_entity_entry)
 
-    # Open the connection.
-    if not await projector.connect(interval=interval):
-        raise ConfigEntryNotReady(f"Unable to connect to device {projector.unique_id}")
+    # A serial to network bridge may accept only one client, so close the connection
+    # when setup doesn't complete, or the retry can't connect.
+    set_up = False
+    try:
+        try:
+            connected = await projector.connect(interval=interval)
+        # benqprojector asserts that the model query got a response, which fails
+        # when the connection drops during it
+        except (BenQProjectorError, BenQConnectionError, AssertionError) as ex:
+            raise ConfigEntryNotReady(
+                f"Unable to connect to device {projector.unique_id}"
+            ) from ex
+        if not connected:
+            raise ConfigEntryNotReady(
+                f"Unable to connect to device {projector.unique_id}"
+            )
 
-    _LOGGER.info("Device %s is available", projector.unique_id)
+        _LOGGER.info("Device %s is available", projector.unique_id)
 
-    coordinator = BenQProjectorCoordinator(hass, projector)
+        coordinator = BenQProjectorCoordinator(hass, projector)
 
-    entry.runtime_data = coordinator
+        entry.runtime_data = coordinator
 
-    await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)
+        await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)
+        set_up = True
+    finally:
+        if not set_up:
+            await projector.disconnect()
 
     entry.async_on_unload(entry.add_update_listener(update_listener))
 
