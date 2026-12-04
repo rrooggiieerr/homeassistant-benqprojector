@@ -339,9 +339,6 @@
 		"value_unknown": {
 			"message": "{command} 的当前值尚未知晓。请在下次更新后重试。"
 		},
-		"needs_prompt": {
-			"message": "{command} 只能通过带命令提示符的连接设置。"
-		},
 		"projector_not_on": {
 			"message": "投影机未开启。"
 		},

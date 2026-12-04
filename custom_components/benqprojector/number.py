@@ -246,14 +246,6 @@ class BenQProjectorNumber(CoordinatorEntity, NumberEntity):
             await self._async_set_absolute_value(value)
             return
 
-        if key in projector.unconfirmed_commands:
-            # Stepping waits for a response that never comes and stops after one step
-            raise HomeAssistantError(
-                translation_domain=DOMAIN,
-                translation_key="needs_prompt",
-                translation_placeholders={"command": key},
-            )
-
         if self.coordinator.power_status == BenQProjector.POWERSTATUS_ON:
             if self._attr_native_value == value:
                 return

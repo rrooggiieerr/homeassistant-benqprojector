@@ -306,9 +306,6 @@
 		"value_unknown": {
 			"message": "La valeur actuelle de {command} n'est pas encore connue. Réessayez après la prochaine mise à jour."
 		},
-		"needs_prompt": {
-			"message": "{command} ne peut être réglé que via une connexion avec invite de commande."
-		},
 		"projector_not_on": {
 			"message": "Le projecteur n'est pas allumé."
 		},

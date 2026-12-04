@@ -339,9 +339,6 @@
 		"value_unknown": {
 			"message": "The current value of {command} isn't known yet. Try again after the next update."
 		},
-		"needs_prompt": {
-			"message": "{command} can only be set over a connection with a command prompt."
-		},
 		"projector_not_on": {
 			"message": "The projector is not on."
 		},
