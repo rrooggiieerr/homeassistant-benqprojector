@@ -336,5 +336,19 @@
 				"name": "LED Indikator"
 			}
 		}
+	},
+	"exceptions": {
+		"value_unknown": {
+			"message": "Der aktuelle Wert von {command} ist noch nicht bekannt. Versuche es nach der nächsten Aktualisierung erneut."
+		},
+		"projector_not_on": {
+			"message": "Der Projektor ist nicht eingeschaltet."
+		},
+		"value_not_confirmed": {
+			"message": "Der Projektor hat {command} {value} nicht bestätigt. Manche Einstellungen lassen sich nur ändern, während der Projektor ein Bild zeigt, oder nur in manchen Bildmodi."
+		},
+		"value_not_whole": {
+			"message": "{value} ist keine ganze Zahl."
+		}
 	}
 }

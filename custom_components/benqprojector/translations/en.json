@@ -334,5 +334,19 @@
 				"name": "LED Indicator"
 			}
 		}
+	},
+	"exceptions": {
+		"value_unknown": {
+			"message": "The current value of {command} isn't known yet. Try again after the next update."
+		},
+		"projector_not_on": {
+			"message": "The projector is not on."
+		},
+		"value_not_confirmed": {
+			"message": "The projector did not confirm {command} {value}. Some settings can only be changed while the projector shows an image, or in some picture modes."
+		},
+		"value_not_whole": {
+			"message": "{value} is not a whole number."
+		}
 	}
 }
