@@ -343,7 +343,7 @@
 			"message": "The projector is not on."
 		},
 		"value_not_confirmed": {
-			"message": "The projector did not confirm {command} {value}. Some settings can only be changed while the projector shows an image."
+			"message": "The projector did not confirm {command} {value}. Some settings can only be changed while the projector shows an image, or in some picture modes."
 		},
 		"value_not_whole": {
 			"message": "{value} is not a whole number."

@@ -310,7 +310,7 @@
 			"message": "Le projecteur n'est pas allumé."
 		},
 		"value_not_confirmed": {
-			"message": "Le projecteur n'a pas confirmé {command} {value}. Certains réglages ne peuvent être modifiés que lorsque le projecteur affiche une image."
+			"message": "Le projecteur n'a pas confirmé {command} {value}. Certains réglages ne peuvent être modifiés que lorsque le projecteur affiche une image, ou dans certains modes d'image."
 		},
 		"value_not_whole": {
 			"message": "{value} n'est pas un nombre entier."

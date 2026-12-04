@@ -345,7 +345,7 @@
 			"message": "Der Projektor ist nicht eingeschaltet."
 		},
 		"value_not_confirmed": {
-			"message": "Der Projektor hat {command} {value} nicht bestätigt. Manche Einstellungen lassen sich nur ändern, während der Projektor ein Bild zeigt."
+			"message": "Der Projektor hat {command} {value} nicht bestätigt. Manche Einstellungen lassen sich nur ändern, während der Projektor ein Bild zeigt, oder nur in manchen Bildmodi."
 		},
 		"value_not_whole": {
 			"message": "{value} ist keine ganze Zahl."

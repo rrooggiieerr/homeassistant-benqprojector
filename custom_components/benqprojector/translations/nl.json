@@ -296,7 +296,7 @@
 			"message": "De projector staat niet aan."
 		},
 		"value_not_confirmed": {
-			"message": "De projector heeft {command} {value} niet bevestigd. Sommige instellingen kunnen alleen worden gewijzigd terwijl de projector een beeld toont."
+			"message": "De projector heeft {command} {value} niet bevestigd. Sommige instellingen kunnen alleen worden gewijzigd terwijl de projector een beeld toont, of in bepaalde beeldmodi."
 		},
 		"value_not_whole": {
 			"message": "{value} is geen geheel getal."
