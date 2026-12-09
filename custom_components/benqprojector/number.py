@@ -5,12 +5,12 @@ import logging
 from benqprojector import BenQProjector
 from homeassistant.components.number import NumberEntity, NumberEntityDescription
 from homeassistant.config_entries import ConfigEntry
+from homeassistant.const import EntityCategory
 from homeassistant.core import HomeAssistant, callback
-from homeassistant.helpers.entity import EntityCategory
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
-from . import BenQProjectorCoordinator
+from .coordinator import BenQProjectorCoordinator
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -109,20 +109,16 @@ async def async_setup_entry(
         ),
     ]
 
-    entities = []
-
-    for entity_description in entity_descriptions:
-        if coordinator.supports_command(entity_description.key):
-            entities.append(
-                BenQProjectorNumber(
-                    coordinator, entity_description, config_entry.entry_id
-                )
-            )
+    entities = [
+        BenQProjectorNumber(coordinator, entity_description, config_entry.entry_id)
+        for entity_description in entity_descriptions
+        if coordinator.supports_command(entity_description.key)
+    ]
 
     async_add_entities(entities)
 
 
-class BenQProjectorNumber(CoordinatorEntity, NumberEntity):
+class BenQProjectorNumber(CoordinatorEntity[BenQProjectorCoordinator], NumberEntity):
     """Base BenQ Projector Number."""
 
     _attr_has_entity_name = True
@@ -156,15 +152,14 @@ class BenQProjectorNumber(CoordinatorEntity, NumberEntity):
                 self._attr_native_value = float(native_value)
                 self._attr_available = True
                 self.async_write_ha_state()
-            except ValueError as ex:
-                _LOGGER.error(
-                    "ValueError for %s = %s, %s",
+            except ValueError:
+                _LOGGER.exception(
+                    "ValueError for %s = %s",
                     self.entity_description.key,
                     self.coordinator.data.get(self.entity_description.key),
-                    ex,
                 )
-            except TypeError as ex:
-                _LOGGER.error("TypeError for %s, %s", self.entity_description.key, ex)
+            except TypeError:
+                _LOGGER.exception("TypeError for %s", self.entity_description.key)
         else:
             _LOGGER.debug("%s is not available", self.entity_description.key)
 
@@ -182,7 +177,7 @@ class BenQProjectorNumber(CoordinatorEntity, NumberEntity):
         if self.entity_description.key in self.coordinator.data:
             try:
                 self._attr_native_value = float(
-                    self.coordinator.data.get(self.entity_description.key)
+                    self.coordinator.data[self.entity_description.key]
                 )
                 self._attr_available = True
             except ValueError:
@@ -206,7 +201,14 @@ class BenQProjectorNumber(CoordinatorEntity, NumberEntity):
         self.async_write_ha_state()
 
     async def async_set_native_value(self, value: float) -> None:
+        """Set the projector value for this number entity."""
         if self.coordinator.power_status == BenQProjector.POWERSTATUS_ON:
+            if self._attr_native_value is None:
+                _LOGGER.debug(
+                    "Current value of %s is unknown", self.entity_description.key
+                )
+                return
+
             if self._attr_native_value == value:
                 return
 
