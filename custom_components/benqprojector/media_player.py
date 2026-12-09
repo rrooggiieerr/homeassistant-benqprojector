@@ -37,7 +37,7 @@ class BenQProjectorMediaPlayer(
 
     _attr_has_entity_name = True
     _attr_name = None
-    _attr_device_class = MediaPlayerDeviceClass.TV
+    _attr_device_class = MediaPlayerDeviceClass.PROJECTOR
     _attr_translation_key = "projector"
     _attr_supported_features = (
         MediaPlayerEntityFeature.VOLUME_MUTE
