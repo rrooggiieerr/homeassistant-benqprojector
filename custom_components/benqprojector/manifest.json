@@ -10,6 +10,6 @@
   "iot_class": "local_polling",
   "issue_tracker": "https://github.com/rrooggiieerr/homeassistant-benqprojector/issues",
   "loggers": ["benqprojector"],
-  "requirements": ["benqprojector==0.1.9"],
+  "requirements": ["benqprojector==0.2.0rc1"],
   "version": "0.1.4"
 }

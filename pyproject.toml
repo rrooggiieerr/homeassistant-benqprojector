@@ -33,7 +33,7 @@ classifiers = [
     "Typing :: Typed",
 ]
 dependencies = [
-    "benqprojector==0.1.9"
+    "benqprojector==0.2.0rc1"
 ]
 
 [project.urls]
