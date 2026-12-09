@@ -1,27 +1,18 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Gerät ist bereits eingerichtet"
+            "already_configured": "Gerät ist bereits eingerichtet",
+            "reconfigure_successful": "Die Neukonfiguration war erfolgreich"
         },
         "error": {
             "cannot_connect": "Verbindung nicht möglich",
             "cannot_detect_model_when_off": "Projektormodell kann nicht erkannt werden, wenn der Projektor ausgeschaltet ist. Schalten Sie den Projektor wieder ein und versuchen Sie es erneut.",
             "nonexisting_serial_port": "Serieller Port nicht vorhanden",
+            "not_same_device": "Dies ist ein anderer Projektor als der konfigurierte",
             "unknown": "Unerwarteter Fehler"
         },
         "step": {
-            "setup_network": {
-                "data": {
-                    "host": "Host",
-                    "port": "Port"
-                },
-                "data_description": {
-                    "host": "Der Hostname oder die IP Adresse des BenQ Projektors.",
-                    "port": "Die Portnummer, die für die Kommunikation mit dem Projektor benötigt wird. 8000 ist der Standardport für Projektoren mit integriertem Netzwerkanschluss, falls aber ein Seriell-zu-Netzwerk Adapter verwendet wird, wie z.B. esp-link, dann muss ggf. Port 23 gewählt werden."
-                },
-                "title": "Netzwerk Projektor"
-            },
-            "setup_serial": {
+            "reconfigure": {
                 "data": {
                     "baud_rate": "Baudrate",
                     "serial_port": "Serieller Port"
@@ -30,14 +21,18 @@
                     "baud_rate": "Die Baudrate des Projektors.",
                     "serial_port": "Der serielle Anschluss, an dem der BenQ projektor angeschlossen ist."
                 },
-                "title": "Serieller Projektor"
+                "title": "{title} neu konfigurieren"
             },
             "user": {
-                "menu_options": {
-                    "setup_network": "Netzwerk",
-                    "setup_serial": "Seriell"
+                "data": {
+                    "baud_rate": "Baudrate",
+                    "serial_port": "Serieller Port"
                 },
-                "title": "Verbindungsmethode"
+                "data_description": {
+                    "baud_rate": "Die Baudrate des Projektors.",
+                    "serial_port": "Der serielle Anschluss, an dem der BenQ projektor angeschlossen ist."
+                },
+                "title": "BenQ Projektor"
             }
         }
     },

@@ -1,27 +1,28 @@
 {
     "config": {
         "abort": {
-            "already_configured": "L'appareil est déjà configuré"
+            "already_configured": "L'appareil est déjà configuré",
+            "reconfigure_successful": "La reconfiguration a réussi"
         },
         "error": {
             "cannot_connect": "Échec de la connexion",
             "nonexisting_serial_port": "Le port série n'existe pas",
+            "not_same_device": "Ce projecteur n'est pas celui qui est configuré",
             "unknown": "Erreur inattendue"
         },
         "step": {
-            "setup_network": {
+            "reconfigure": {
                 "data": {
-                    "host": "Hôte",
-                    "port": "Port"
+                    "baud_rate": "Débit en bauds",
+                    "serial_port": "Port Série"
                 },
                 "data_description": {
-                    "host": "Le nom d'hôte ou l'adresse IP du projecteur BenQ.",
-                    "port": "Le numéro de port nécessaire pour communiquer avec le projecteur. 8000 est le port par défaut pour les projecteurs connectés en réseau, mais si un pont série-réseau comme esp-link est utilisé, le port 23 pourrait devoir être sélectionné."
+                    "baud_rate": "Le débit en bauds configuré du projecteur.",
+                    "serial_port": "Le port série auquel le projecteur BenQ est connecté."
                 },
-                "description": "Certains projecteurs ne peuvent pas être détectés lorsqu'ils sont éteints. Si le projecteur est actuellement éteint, allumez le projecteur et réessayez.",
-                "title": "Projecteur Réseau"
+                "title": "Reconfigurer {title}"
             },
-            "setup_serial": {
+            "user": {
                 "data": {
                     "baud_rate": "Débit en bauds",
                     "serial_port": "Port Série"
@@ -31,14 +32,7 @@
                     "serial_port": "Le port série auquel le projecteur BenQ est connecté."
                 },
                 "description": "Certains projecteurs ne peuvent pas être détectés lorsqu'ils sont éteints. Si le projecteur est actuellement éteint, allumez le projecteur et réessayez.",
-                "title": "Projecteur Série"
-            },
-            "user": {
-                "menu_options": {
-                    "setup_network": "Réseau",
-                    "setup_serial": "Série"
-                },
-                "title": "Méthode de connexion"
+                "title": "Projecteur BenQ"
             }
         }
     },

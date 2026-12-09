@@ -1,27 +1,18 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Apparaat is al geconfigureerd"
+            "already_configured": "Apparaat is al geconfigureerd",
+            "reconfigure_successful": "Herconfiguratie is gelukt"
         },
         "error": {
             "cannot_connect": "Kan geen verbinding maken",
             "cannot_detect_model_when_off": "Kan projectormodel niet detecteren als projector is uitgeschakeld. Schakel de projector aan en probeer het opnieuw.",
             "nonexisting_serial_port": "Seriële poort bestaat niet",
+            "not_same_device": "Dit is een andere projector dan de geconfigureerde",
             "unknown": "Onverwachte fout"
         },
         "step": {
-            "setup_network": {
-                "data": {
-                    "host": "Host",
-                    "port": "Poort"
-                },
-                "data_description": {
-                    "host": "De hostnaam of het IP adres van de BenQ projector.",
-                    "port": "Het poortnummer dat nodig is om met de projector te communiceren. 8000 is de standaard poort bij projectoren met een geïntegreerde netwerkaansluiting, maar als een seriëel-naar-netwerk converter wordt gebruikt, zoals esp-link, moet mogelijk poort 23 worden geselecteerd."
-                },
-                "title": "Netwerk Projector"
-            },
-            "setup_serial": {
+            "reconfigure": {
                 "data": {
                     "baud_rate": "Poortsnelheid",
                     "serial_port": "Seriële poort"
@@ -30,14 +21,18 @@
                     "baud_rate": "De geconfigureerde baudsnelheid van de projector.",
                     "serial_port": "De seriële poort waarop de BenQ projector is aangesloten."
                 },
-                "title": "Seriël Projector"
+                "title": "{title} opnieuw configureren"
             },
             "user": {
-                "menu_options": {
-                    "setup_network": "Netwerk",
-                    "setup_serial": "Seriël"
+                "data": {
+                    "baud_rate": "Poortsnelheid",
+                    "serial_port": "Seriële poort"
                 },
-                "title": "Connectie Methode"
+                "data_description": {
+                    "baud_rate": "De geconfigureerde baudsnelheid van de projector.",
+                    "serial_port": "De seriële poort waarop de BenQ projector is aangesloten."
+                },
+                "title": "BenQ Projector"
             }
         }
     },

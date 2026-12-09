@@ -5,8 +5,10 @@ import logging
 from typing import Any
 
 from benqprojector import BenQProjector
+from homeassistant.config_entries import ConfigEntry
+from homeassistant.const import CONF_MAC
 from homeassistant.core import CALLBACK_TYPE, HomeAssistant, callback
-from homeassistant.helpers.device_registry import DeviceInfo
+from homeassistant.helpers.device_registry import CONNECTION_NETWORK_MAC, DeviceInfo
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator
 
 from .const import DOMAIN
@@ -17,15 +19,17 @@ _LOGGER = logging.getLogger(__name__)
 class BenQProjectorCoordinator(DataUpdateCoordinator[dict[str, Any]]):
     """BenQ Projector Data Update Coordinator."""
 
-    unique_id = None
-    model = None
-    device_info: DeviceInfo | None = None
+    model: str | None = None
+    device_info: DeviceInfo
 
-    def __init__(self, hass: HomeAssistant, projector: BenQProjector) -> None:
+    def __init__(
+        self, hass: HomeAssistant, entry: ConfigEntry, projector: BenQProjector
+    ) -> None:
         """Initialize BenQ Projector Data Update Coordinator."""
         super().__init__(
             hass,
             _LOGGER,
+            config_entry=entry,
             # Name of the data. For logging purposes.
             name=__name__,
         )
@@ -33,19 +37,18 @@ class BenQProjectorCoordinator(DataUpdateCoordinator[dict[str, Any]]):
         self.projector = projector
         self.projector.add_listener(self._listener)
 
-        self.unique_id = self.projector.unique_id
-        model = self.projector.model
-        if model is not None:
-            self.model = model
+        self.model = self.projector.model
 
-        self.device_info = None
-        if self.unique_id is not None:
-            self.device_info = DeviceInfo(
-                identifiers={(DOMAIN, self.unique_id)},
-                name=f"BenQ {model}",
-                model=model,
-                manufacturer="BenQ",
-            )
+        # The MAC address if the projector reports it, else the config entry
+        self.unique_id = entry.unique_id or entry.entry_id
+        mac = entry.data.get(CONF_MAC)
+        self.device_info = DeviceInfo(
+            identifiers={(DOMAIN, self.unique_id)},
+            connections={(CONNECTION_NETWORK_MAC, mac)} if mac else set(),
+            name=f"BenQ {self.model}",
+            model=self.model,
+            manufacturer="BenQ",
+        )
 
     @property
     def power_status(self) -> Any:

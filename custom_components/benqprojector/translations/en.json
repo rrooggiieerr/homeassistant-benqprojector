@@ -1,27 +1,18 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Device is already configured"
+            "already_configured": "Device is already configured",
+            "reconfigure_successful": "Re-configuration was successful"
         },
         "error": {
             "cannot_connect": "Failed to connect",
             "cannot_detect_model_when_off": "Cannot detect projector model if projector is powered off. Power on the projector and try again.",
             "nonexisting_serial_port": "Serial poort does not exist",
+            "not_same_device": "This is another projector than the configured one",
             "unknown": "Unexpected error"
         },
         "step": {
-            "setup_network": {
-                "data": {
-                    "host": "Host",
-                    "port": "Port"
-                },
-                "data_description": {
-                    "host": "The hostname or IP address of the BenQ projector.",
-                    "port": "The port number needed to communicate with the projector. 8000 is the default port for projectors with an integrated network interface but if a serial to network bridges like esp-link is used port 23 might need to be selected."
-                },
-                "title": "Network Projector"
-            },
-            "setup_serial": {
+            "reconfigure": {
                 "data": {
                     "baud_rate": "Baud rate",
                     "serial_port": "Serial Port"
@@ -30,14 +21,18 @@
                     "baud_rate": "The configured baud rate of the projector.",
                     "serial_port": "The serial port the BenQ projector is connected to."
                 },
-                "title": "Serial Projector"
+                "title": "Reconfigure {title}"
             },
             "user": {
-                "menu_options": {
-                    "setup_network": "Network",
-                    "setup_serial": "Serial"
+                "data": {
+                    "baud_rate": "Baud rate",
+                    "serial_port": "Serial Port"
                 },
-                "title": "Connection Method"
+                "data_description": {
+                    "baud_rate": "The configured baud rate of the projector.",
+                    "serial_port": "The serial port the BenQ projector is connected to."
+                },
+                "title": "BenQ Projector"
             }
         }
     },

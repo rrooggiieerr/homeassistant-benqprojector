@@ -1,27 +1,18 @@
 {
     "config": {
         "abort": {
-            "already_configured": "设备已经配置"
+            "already_configured": "设备已经配置",
+            "reconfigure_successful": "重新配置成功"
         },
         "error": {
             "cannot_connect": "连接失败",
             "cannot_detect_model_when_off": "在投影仪关闭时无法检测型号，请打开投影仪并重试",
             "nonexisting_serial_port": "串口不存在",
+            "not_same_device": "这不是已配置的投影仪",
             "unknown": "未知错误"
         },
         "step": {
-            "setup_network": {
-                "data": {
-                    "host": "主机",
-                    "port": "端口"
-                },
-                "data_description": {
-                    "host": "BenQ 投影仪的主机名或IP地址。",
-                    "port": "用于与投影仪通信的端口号。对于内置网络的投影仪，默认端口为 8000；若使用如 esp-link 的串口转网络桥接设备，则可能需要选择端口 23。"
-                },
-                "title": "网络投影仪"
-            },
-            "setup_serial": {
+            "reconfigure": {
                 "data": {
                     "baud_rate": "波特率",
                     "serial_port": "串口"
@@ -30,14 +21,18 @@
                     "baud_rate": "投影仪配置使用的波特率",
                     "serial_port": "连接至投影仪的串口"
                 },
-                "title": "串口投影仪"
+                "title": "重新配置 {title}"
             },
             "user": {
-                "menu_options": {
-                    "setup_network": "网络",
-                    "setup_serial": "串口"
+                "data": {
+                    "baud_rate": "波特率",
+                    "serial_port": "串口"
                 },
-                "title": "连接方式"
+                "data_description": {
+                    "baud_rate": "投影仪配置使用的波特率",
+                    "serial_port": "连接至投影仪的串口"
+                },
+                "title": "BenQ 投影仪"
             }
         }
     },

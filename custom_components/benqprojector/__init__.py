@@ -1,6 +1,7 @@
 """The BenQ Projector integration."""
 
 import logging
+import re
 from typing import Any
 
 import probatio
@@ -10,6 +11,7 @@ from homeassistant.config_entries import ConfigEntry, ConfigEntryState
 from homeassistant.const import (
     CONF_DEVICE_ID,
     CONF_HOST,
+    CONF_MAC,
     CONF_PORT,
     CONF_TYPE,
     Platform,
@@ -18,6 +20,7 @@ from homeassistant.core import HomeAssistant, ServiceCall, SupportsResponse, cal
 from homeassistant.exceptions import ConfigEntryNotReady, ServiceValidationError
 from homeassistant.helpers import device_registry as dr, entity_registry as er
 import homeassistant.helpers.config_validation as cv
+from homeassistant.helpers.device_registry import format_mac
 from homeassistant.helpers.typing import ConfigType
 
 from .const import (
@@ -42,6 +45,9 @@ PLATFORMS: list[Platform] = [
 ]
 
 CONFIG_SCHEMA = cv.config_entry_only_config_schema(DOMAIN)
+
+# The unique ID of older entries can be a MAC address, like 0:17:ca:e4:8d:30
+MAC_RE = re.compile(r"^[0-9a-f]{1,2}(:[0-9a-f]{1,2}){5}$")
 
 CONF_SERVICE_COMMAND = "command"
 CONF_SERVICE_ACTION = "action"
@@ -139,26 +145,47 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
 
     projector = BenQProjectorSerial(serial_port, baud_rate, model)
 
+    entity_registry = er.async_get(hass)
+
     @callback
     def _async_migrate_entity_entry(
         registry_entry: er.RegistryEntry,
     ) -> dict[str, Any] | None:
-        """Migrates old unique ID to the new unique ID."""
-        if registry_entry.entity_id.startswith(
-            "media_player."
-        ) and registry_entry.unique_id.endswith("-mediaplayer"):
-            _LOGGER.debug("Migrating media_player entity unique id")
-            return {"new_unique_id": f"{registry_entry.config_entry_id}-projector"}
+        """Migrate an old unique ID to <config entry id>-<key>.
 
-        if registry_entry.unique_id.startswith(f"{projector.unique_id}-"):
-            new_unique_id = registry_entry.unique_id.replace(
-                f"{projector.unique_id}-", f"{registry_entry.config_entry_id}-"
+        Old unique IDs start with the unique ID of the projector, which was its serial port,
+        host:port or MAC address.
+        """
+        prefix = f"{registry_entry.config_entry_id}-"
+        if registry_entry.unique_id.startswith(prefix):
+            # Already migrated
+            return None
+        if "-" not in registry_entry.unique_id:
+            # Not <prefix>-<key>, the integration never made such an ID, keep it for sanity
+            return None
+
+        key = registry_entry.unique_id.rsplit("-", 1)[1]
+        if registry_entry.domain == Platform.MEDIA_PLAYER and key == "mediaplayer":
+            key = "projector"
+        new_unique_id = f"{prefix}{key}"
+
+        if entity_registry.async_get_entity_id(
+            registry_entry.domain, DOMAIN, new_unique_id
+        ):
+            _LOGGER.warning(
+                "Unable to migrate %s to unique ID %s, it is already in use",
+                registry_entry.entity_id,
+                new_unique_id,
             )
-            _LOGGER.debug("Migrating entity unique id")
-            return {"new_unique_id": new_unique_id}
+            return None
 
-        # No migration needed
-        return None
+        _LOGGER.debug(
+            "Migrating %s from unique ID %s to %s",
+            registry_entry.entity_id,
+            registry_entry.unique_id,
+            new_unique_id,
+        )
+        return {"new_unique_id": new_unique_id}
 
     await er.async_migrate_entries(hass, entry.entry_id, _async_migrate_entity_entry)
 
@@ -168,7 +195,42 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
 
     _LOGGER.info("Device %s is available", projector.unique_id)
 
-    coordinator = BenQProjectorCoordinator(hass, projector)
+    # The projector's MAC address is the only stable unique ID, not every projector reports it.
+    # The library uses the MAC address as unique ID when it knows it, else the serial port.
+    mac = (
+        format_mac(projector.unique_id) if projector.unique_id != serial_port else None
+    )
+    if mac is None:
+        # Not reported now, the projector can be off, so keep a MAC address known before
+        mac = entry.data.get(CONF_MAC)
+    if mac is None and entry.unique_id and MAC_RE.match(entry.unique_id):
+        mac = entry.unique_id
+    if entry.unique_id != mac or entry.data.get(CONF_MAC) != mac:
+        # Older entries have the serial port as unique ID, which can change
+        data = {key: value for key, value in entry.data.items() if key != CONF_MAC}
+        if mac:
+            data[CONF_MAC] = mac
+        hass.config_entries.async_update_entry(entry, unique_id=mac, data=data)
+
+    # Older devices have the serial port or MAC address as identifier
+    device_id = entry.unique_id or entry.entry_id
+    device_registry = dr.async_get(hass)
+    for device in dr.async_entries_for_config_entry(device_registry, entry.entry_id):
+        if (DOMAIN, device_id) not in device.identifiers:
+            _LOGGER.debug(
+                "Migrating device %s to identifier %s", device.name, device_id
+            )
+            device_registry.async_update_device(
+                device.id,
+                new_identifiers={
+                    identifier
+                    for identifier in device.identifiers
+                    if identifier[0] != DOMAIN
+                }
+                | {(DOMAIN, device_id)},
+            )
+
+    coordinator = BenQProjectorCoordinator(hass, entry, projector)
 
     entry.runtime_data = coordinator
 

@@ -12,8 +12,9 @@ from homeassistant.config_entries import (
     ConfigFlowResult,
     OptionsFlow,
 )
-from homeassistant.const import UnitOfTime
+from homeassistant.const import CONF_HOST, CONF_MAC, CONF_PORT, CONF_TYPE, UnitOfTime
 from homeassistant.core import callback
+from homeassistant.helpers.device_registry import format_mac
 from homeassistant.helpers.selector import (
     NumberSelector,
     NumberSelectorConfig,
@@ -56,8 +57,12 @@ class BenQProjectorConfigFlow(ConfigFlow, domain=DOMAIN):
             serial_port = user_input[CONF_SERIAL_PORT]
             baud_rate = user_input[CONF_BAUD_RATE]
 
+            # Projectors don't have a stable unique ID, except for the MAC address of those
+            # that report it, so a projector is identified by its serial port
+            self._async_abort_entries_match({CONF_SERIAL_PORT: serial_port})
+
             model = None
-            unique_id = None
+            mac = None
 
             # Test if we can connect to the device
             projector: BenQProjectorSerial | None = None
@@ -77,7 +82,9 @@ class BenQProjectorConfigFlow(ConfigFlow, domain=DOMAIN):
                     ):
                         errors["base"] = "cannot_detect_model_when_off"
 
-                    unique_id = projector.unique_id
+                    # The library uses the MAC address as unique ID when it knows it
+                    if projector.unique_id != serial_port:
+                        mac = format_mac(projector.unique_id)
             except Exception:
                 _LOGGER.exception(
                     "Unexpected error while connecting to %s", serial_port
@@ -88,16 +95,18 @@ class BenQProjectorConfigFlow(ConfigFlow, domain=DOMAIN):
                     await projector.disconnect()
 
             if not errors:
-                await self.async_set_unique_id(unique_id)
-                self._abort_if_unique_id_configured()
-
-                title = f"BenQ {model}"
                 data = {
                     CONF_MODEL: model,
                     CONF_SERIAL_PORT: serial_port,
                     CONF_BAUD_RATE: baud_rate,
                 }
-                return self.async_create_entry(title=title, data=data)
+                if mac:
+                    # The same projector on another serial port
+                    await self.async_set_unique_id(mac)
+                    self._abort_if_unique_id_configured()
+                    data[CONF_MAC] = mac
+
+                return self.async_create_entry(title=f"BenQ {model}", data=data)
 
         # Combine user input with schema.
         data_schema = self.add_suggested_values_to_schema(USER_SCHEMA, user_input or {})
@@ -105,6 +114,79 @@ class BenQProjectorConfigFlow(ConfigFlow, domain=DOMAIN):
         return self.async_show_form(
             step_id="user",
             data_schema=data_schema,
+            errors=errors,
+        )
+
+    async def async_step_reconfigure(
+        self, user_input: dict[str, Any] | None = None
+    ) -> ConfigFlowResult:
+        """Change the serial port or baud rate of a configured projector."""
+        errors: dict[str, str] = {}
+        reconfigure_entry = self._get_reconfigure_entry()
+
+        if user_input is not None:
+            serial_port = user_input[CONF_SERIAL_PORT]
+            baud_rate = user_input[CONF_BAUD_RATE]
+
+            if any(
+                entry.entry_id != reconfigure_entry.entry_id
+                and entry.data.get(CONF_SERIAL_PORT) == serial_port
+                for entry in self._async_current_entries()
+            ):
+                return self.async_abort(reason="already_configured")
+
+            projector: BenQProjectorSerial | None = None
+            try:
+                projector = BenQProjectorSerial(serial_port, baud_rate)
+                if not await projector.connect():
+                    errors["base"] = "cannot_connect"
+                else:
+                    mac = (
+                        format_mac(projector.unique_id)
+                        if projector.unique_id != serial_port
+                        else None
+                    )
+                    entry_mac = reconfigure_entry.data.get(CONF_MAC)
+                    entry_model = reconfigure_entry.data.get(CONF_MODEL)
+                    # Some projectors report another model when off, the W2000 reports W1110
+                    if (mac and entry_mac and mac != entry_mac) or (
+                        projector.power_status == projector.POWERSTATUS_ON
+                        and entry_model
+                        and projector.model != entry_model
+                    ):
+                        errors["base"] = "not_same_device"
+            except Exception:
+                _LOGGER.exception(
+                    "Unexpected error while connecting to %s", serial_port
+                )
+                errors["base"] = "unknown"
+            finally:
+                if projector is not None:
+                    await projector.disconnect()
+
+            if not errors:
+                # Older entries of network projectors have a host and port instead
+                data = {
+                    key: value
+                    for key, value in reconfigure_entry.data.items()
+                    if key not in (CONF_TYPE, CONF_HOST, CONF_PORT)
+                }
+                data[CONF_SERIAL_PORT] = serial_port
+                data[CONF_BAUD_RATE] = baud_rate
+                return self.async_update_reload_and_abort(reconfigure_entry, data=data)
+
+        suggested_values = user_input or dict(reconfigure_entry.data)
+        if CONF_SERIAL_PORT not in suggested_values and CONF_HOST in suggested_values:
+            suggested_values[CONF_SERIAL_PORT] = (
+                f"socket://{suggested_values[CONF_HOST]}:{suggested_values[CONF_PORT]}"
+            )
+
+        return self.async_show_form(
+            step_id="reconfigure",
+            data_schema=self.add_suggested_values_to_schema(
+                USER_SCHEMA, suggested_values
+            ),
+            description_placeholders={"title": reconfigure_entry.title},
             errors=errors,
         )
 
