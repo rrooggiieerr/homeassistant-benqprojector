@@ -18,7 +18,7 @@ send:
         text:
     action:
       name: Action
-      description: The action for the given command.
+      description: The action for the given command, ? to query the state when left empty. Use Send Raw command for a command without an action, like *up#.
       required: false
       example: "on"
       default: "?"

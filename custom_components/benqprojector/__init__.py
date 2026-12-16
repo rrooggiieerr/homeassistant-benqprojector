@@ -1,31 +1,27 @@
 """The BenQ Projector integration."""
 
 import logging
-from collections.abc import Callable
+import re
 from typing import Any
 
-import homeassistant.helpers.config_validation as cv
-import voluptuous as vol
-from benqprojector import BenQProjector, BenQProjectorSerial, BenQProjectorTelnet
-from homeassistant.config_entries import ConfigEntry
+import probatio
+
+from benqprojector import BenQProjectorSerial
+from homeassistant.config_entries import ConfigEntry, ConfigEntryState
 from homeassistant.const import (
     CONF_DEVICE_ID,
     CONF_HOST,
+    CONF_MAC,
     CONF_PORT,
     CONF_TYPE,
     Platform,
 )
-from homeassistant.core import (
-    CALLBACK_TYPE,
-    HomeAssistant,
-    ServiceCall,
-    SupportsResponse,
-    callback,
-)
-from homeassistant.exceptions import ConfigEntryNotReady
-from homeassistant.helpers import entity_registry as er
-from homeassistant.helpers.entity import DeviceInfo
-from homeassistant.helpers.update_coordinator import DataUpdateCoordinator
+from homeassistant.core import HomeAssistant, ServiceCall, SupportsResponse, callback
+from homeassistant.exceptions import ConfigEntryNotReady, ServiceValidationError
+from homeassistant.helpers import device_registry as dr, entity_registry as er
+import homeassistant.helpers.config_validation as cv
+from homeassistant.helpers.device_registry import format_mac
+from homeassistant.helpers.typing import ConfigType
 
 from .const import (
     CONF_BAUD_RATE,
@@ -36,6 +32,7 @@ from .const import (
     CONF_TYPE_TELNET,
     DOMAIN,
 )
+from .coordinator import BenQProjectorCoordinator
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -47,216 +44,68 @@ PLATFORMS: list[Platform] = [
     Platform.SWITCH,
 ]
 
+CONFIG_SCHEMA = cv.config_entry_only_config_schema(DOMAIN)
+
+# The unique ID of older entries can be a MAC address, like 0:17:ca:e4:8d:30
+MAC_RE = re.compile(r"^[0-9a-f]{1,2}(:[0-9a-f]{1,2}){5}$")
+
 CONF_SERVICE_COMMAND = "command"
 CONF_SERVICE_ACTION = "action"
 
-SERVICE_SEND_SCHEMA = vol.Schema(
+SERVICE_SEND_SCHEMA = probatio.Schema(
     {
-        vol.Required(CONF_DEVICE_ID): cv.string,
-        vol.Required(CONF_SERVICE_COMMAND): cv.string,
-        vol.Optional(CONF_SERVICE_ACTION): cv.string,
+        probatio.Required(CONF_DEVICE_ID): cv.string,
+        probatio.Required(CONF_SERVICE_COMMAND): cv.string,
+        probatio.Optional(CONF_SERVICE_ACTION, default="?"): cv.string,
     }
 )
-SERVICE_SEND_RAW_SCHEMA = vol.Schema(
+SERVICE_SEND_RAW_SCHEMA = probatio.Schema(
     {
-        vol.Required(CONF_DEVICE_ID): cv.string,
-        vol.Required(CONF_SERVICE_COMMAND): cv.string,
+        probatio.Required(CONF_DEVICE_ID): cv.string,
+        probatio.Required(CONF_SERVICE_COMMAND): cv.string,
     }
 )
 
 
-class BenQProjectorCoordinator(DataUpdateCoordinator):
-    """BenQ Projector Data Update Coordinator."""
+@callback
+def _async_get_coordinator(
+    hass: HomeAssistant, device_id: str
+) -> BenQProjectorCoordinator:
+    """Return the coordinator of the loaded config entry for the given device."""
+    device = dr.async_get(hass).async_get(device_id)
+    if device is None:
+        raise ServiceValidationError(f"Unknown device {device_id}")
 
-    unique_id = None
-    model = None
-    device_info: DeviceInfo = None
+    for entry_id in device.config_entries:
+        entry = hass.config_entries.async_get_entry(entry_id)
+        if (
+            entry is not None
+            and entry.domain == DOMAIN
+            and entry.state is ConfigEntryState.LOADED
+        ):
+            coordinator: BenQProjectorCoordinator = entry.runtime_data
+            return coordinator
 
-    def __init__(self, hass: HomeAssistant | None, projector: BenQProjector) -> None:
-        """Initialize BenQ Projector Data Update Coordinator."""
-        super().__init__(
-            hass,
-            _LOGGER,
-            # Name of the data. For logging purposes.
-            name=__name__,
-        )
-
-        self.projector = projector
-        self.projector.add_listener(self._listener)
-
-        self.unique_id = self.projector.unique_id
-        model = self.projector.model
-        if model is not None:
-            self.model = model
-
-        self.device_info = DeviceInfo(
-            identifiers={(DOMAIN, self.unique_id)},
-            name=f"BenQ {model}",
-            model=model,
-            manufacturer="BenQ",
-        )
-
-    @property
-    def power_status(self):
-        return self.projector.power_status
-
-    @property
-    def volume(self):
-        return self.projector.volume
-
-    @property
-    def muted(self):
-        return self.projector.muted
-
-    @property
-    def video_source(self):
-        return self.projector.video_source
-
-    @property
-    def video_sources(self):
-        return self.projector.video_sources
-
-    @callback
-    def _listener(self, command: str, data):
-        self.async_set_updated_data({command: data})
-
-    # async def async_connect(self):
-    #     try:
-    #         if not await self.projector.connect():
-    #             raise ConfigEntryNotReady(
-    #                 f"Unable to connect to BenQ projector on {self.projector.connection}"
-    #             )
-    #     except TimeoutError as ex:
-    #         raise ConfigEntryNotReady(
-    #             f"Unable to connect to BenQ projector on {self.projector.connection}", ex
-    #         )
-    #
-    #     _LOGGER.debug("Connected to BenQ projector on %s", self.projector.connection)
-    #
-    #     self.unique_id = self.projector.unique_id
-    #     model = self.projector.model
-    #
-    #     self.device_info = DeviceInfo(
-    #         identifiers={(DOMAIN, self.unique_id)},
-    #         name=f"BenQ {model}",
-    #         model=model,
-    #         manufacturer="BenQ",
-    #     )
-
-    async def async_disconnect(self):
-        await self.projector.disconnect()
-        _LOGGER.debug(
-            "Disconnected from BenQ projector on %s", self.projector.connection
-        )
-
-    @callback
-    def async_add_listener(
-        self, update_callback: CALLBACK_TYPE, context: Any = None
-    ) -> Callable[[], None]:
-        self.projector.add_listener(command=context)
-
-        return super().async_add_listener(update_callback, context)
-
-    def supports_command(self, command: str):
-        return self.projector.supports_command(command)
-
-    async def async_send_command(self, command: str, action: str | None = None):
-        if action:
-            return await self.projector.send_command(command, action)
-        return await self.projector.send_command(command)
-
-    async def async_send_raw_command(self, command: str):
-        return await self.projector.send_raw_command(command)
-
-    async def async_turn_on(self) -> bool:
-        return await self.projector.turn_on()
-
-    async def async_turn_off(self) -> bool:
-        return await self.projector.turn_off()
-
-    async def async_mute(self) -> bool:
-        return await self.projector.mute()
-
-    async def async_unmute(self) -> bool:
-        return await self.projector.unmute()
-
-    async def async_volume_level(self, volume: int):
-        return await self.projector.volume_level(volume)
-
-    async def async_volume_up(self):
-        return await self.projector.volume_up()
-
-    async def async_volume_down(self):
-        return await self.projector.volume_down()
-
-    async def async_select_video_source(self, source: str):
-        return await self.projector.select_video_source(source)
+    raise ServiceValidationError(f"Device {device_id} is not a loaded BenQ projector")
 
 
-async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
-    """Set up BenQ Projector from a config entry."""
-    model = entry.data.get(CONF_MODEL)
-    conf_type = entry.data.get(CONF_TYPE)
-    interval = entry.options.get(CONF_INTERVAL, CONF_DEFAULT_INTERVAL)
+async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
+    """Set up the BenQ Projector services."""
 
-    if conf_type == CONF_TYPE_TELNET:
-        serial_port = f"socket://{entry.data[CONF_HOST]}:{entry.data[CONF_PORT]}"
-        baud_rate = 2400
-    else:
-        serial_port = entry.data[CONF_SERIAL_PORT]
-        baud_rate = entry.data[CONF_BAUD_RATE]
-
-    projector = BenQProjectorSerial(serial_port, baud_rate, model)
-
-    @callback
-    def _async_migrate_entity_entry(
-        registry_entry: er.RegistryEntry,
-    ) -> dict[str, Any] | None:
-        """Migrates old unique ID to the new unique ID."""
-        if registry_entry.entity_id.startswith(
-            "media_player."
-        ) and registry_entry.unique_id.endswith("-mediaplayer"):
-            _LOGGER.debug("Migrating media_player entity unique id")
-            return {"new_unique_id": f"{registry_entry.config_entry_id}-projector"}
-
-        if registry_entry.unique_id.startswith(f"{projector.unique_id}-"):
-            new_unique_id = registry_entry.unique_id.replace(
-                f"{projector.unique_id}-", f"{registry_entry.config_entry_id}-"
-            )
-            _LOGGER.debug("Migrating entity unique id")
-            return {"new_unique_id": new_unique_id}
-
-        # No migration needed
-        return None
-
-    await er.async_migrate_entries(hass, entry.entry_id, _async_migrate_entity_entry)
-
-    # Open the connection.
-    if not await projector.connect(interval=interval):
-        raise ConfigEntryNotReady(f"Unable to connect to device {projector.unique_id}")
-
-    _LOGGER.info("Device %s is available", projector.unique_id)
-
-    coordinator = BenQProjectorCoordinator(hass, projector)
-
-    entry.runtime_data = coordinator
-
-    await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)
-
-    entry.async_on_unload(entry.add_update_listener(update_listener))
-
-    async def async_handle_send(call: ServiceCall):
+    async def async_handle_send(call: ServiceCall) -> dict[str, Any]:
         """Handle the send service call."""
-        command: str = call.data.get(CONF_SERVICE_COMMAND)
-        action: str = call.data.get(CONF_SERVICE_ACTION)
+        coordinator = _async_get_coordinator(hass, call.data[CONF_DEVICE_ID])
+        command: str = call.data[CONF_SERVICE_COMMAND]
+        action: str = call.data[CONF_SERVICE_ACTION]
 
         response = await coordinator.projector.send_command(command, action, False)
 
         return {"response": response}
 
-    async def async_handle_send_raw(call: ServiceCall):
+    async def async_handle_send_raw(call: ServiceCall) -> dict[str, Any]:
         """Handle the send_raw service call."""
-        command: str = call.data.get(CONF_SERVICE_COMMAND)
+        coordinator = _async_get_coordinator(hass, call.data[CONF_DEVICE_ID])
+        command: str = call.data[CONF_SERVICE_COMMAND]
 
         response = await coordinator.async_send_raw_command(command)
 
@@ -281,12 +130,123 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     return True
 
 
+async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
+    """Set up BenQ Projector from a config entry."""
+    model = entry.data.get(CONF_MODEL)
+    conf_type = entry.data.get(CONF_TYPE)
+    interval = entry.options.get(CONF_INTERVAL, CONF_DEFAULT_INTERVAL)
+
+    if conf_type == CONF_TYPE_TELNET:
+        serial_port = f"socket://{entry.data[CONF_HOST]}:{entry.data[CONF_PORT]}"
+        baud_rate = 2400
+    else:
+        serial_port = entry.data[CONF_SERIAL_PORT]
+        baud_rate = entry.data[CONF_BAUD_RATE]
+
+    projector = BenQProjectorSerial(serial_port, baud_rate, model)
+
+    entity_registry = er.async_get(hass)
+
+    @callback
+    def _async_migrate_entity_entry(
+        registry_entry: er.RegistryEntry,
+    ) -> dict[str, Any] | None:
+        """Migrate an old unique ID to <config entry id>-<key>.
+
+        Old unique IDs start with the unique ID of the projector, which was its serial port,
+        host:port or MAC address.
+        """
+        prefix = f"{registry_entry.config_entry_id}-"
+        if registry_entry.unique_id.startswith(prefix):
+            # Already migrated
+            return None
+        if "-" not in registry_entry.unique_id:
+            # Not <prefix>-<key>, the integration never made such an ID, keep it for sanity
+            return None
+
+        key = registry_entry.unique_id.rsplit("-", 1)[1]
+        if registry_entry.domain == Platform.MEDIA_PLAYER and key == "mediaplayer":
+            key = "projector"
+        new_unique_id = f"{prefix}{key}"
+
+        if entity_registry.async_get_entity_id(
+            registry_entry.domain, DOMAIN, new_unique_id
+        ):
+            _LOGGER.warning(
+                "Unable to migrate %s to unique ID %s, it is already in use",
+                registry_entry.entity_id,
+                new_unique_id,
+            )
+            return None
+
+        _LOGGER.debug(
+            "Migrating %s from unique ID %s to %s",
+            registry_entry.entity_id,
+            registry_entry.unique_id,
+            new_unique_id,
+        )
+        return {"new_unique_id": new_unique_id}
+
+    await er.async_migrate_entries(hass, entry.entry_id, _async_migrate_entity_entry)
+
+    # Open the connection.
+    if not await projector.connect(interval=interval):
+        raise ConfigEntryNotReady(f"Unable to connect to device {projector.unique_id}")
+
+    _LOGGER.info("Device %s is available", projector.unique_id)
+
+    # The projector's MAC address is the only stable unique ID, not every projector reports it.
+    # The library uses the MAC address as unique ID when it knows it, else the serial port.
+    mac = (
+        format_mac(projector.unique_id) if projector.unique_id != serial_port else None
+    )
+    if mac is None:
+        # Not reported now, the projector can be off, so keep a MAC address known before
+        mac = entry.data.get(CONF_MAC)
+    if mac is None and entry.unique_id and MAC_RE.match(entry.unique_id):
+        mac = entry.unique_id
+    if entry.unique_id != mac or entry.data.get(CONF_MAC) != mac:
+        # Older entries have the serial port as unique ID, which can change
+        data = {key: value for key, value in entry.data.items() if key != CONF_MAC}
+        if mac:
+            data[CONF_MAC] = mac
+        hass.config_entries.async_update_entry(entry, unique_id=mac, data=data)
+
+    # Older devices have the serial port or MAC address as identifier
+    device_id = entry.unique_id or entry.entry_id
+    device_registry = dr.async_get(hass)
+    for device in dr.async_entries_for_config_entry(device_registry, entry.entry_id):
+        if (DOMAIN, device_id) not in device.identifiers:
+            _LOGGER.debug(
+                "Migrating device %s to identifier %s", device.name, device_id
+            )
+            device_registry.async_update_device(
+                device.id,
+                new_identifiers={
+                    identifier
+                    for identifier in device.identifiers
+                    if identifier[0] != DOMAIN
+                }
+                | {(DOMAIN, device_id)},
+            )
+
+    coordinator = BenQProjectorCoordinator(hass, entry, projector)
+
+    entry.runtime_data = coordinator
+
+    await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)
+
+    entry.async_on_unload(entry.add_update_listener(update_listener))
+
+    return True
+
+
 async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     """Unload a config entry."""
-    coordinator: BenQProjectorCoordinator = entry.runtime_data
-    await coordinator.async_disconnect()
+    if unload_ok := await hass.config_entries.async_unload_platforms(entry, PLATFORMS):
+        await entry.runtime_data.async_disconnect()
 
-    return await hass.config_entries.async_unload_platforms(entry, PLATFORMS)
+    return unload_ok
 
 
 async def update_listener(hass: HomeAssistant, entry: ConfigEntry) -> None:
