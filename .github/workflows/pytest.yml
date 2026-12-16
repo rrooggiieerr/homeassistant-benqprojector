@@ -3,6 +3,10 @@ name: Run Python tests
 # yamllint disable-line rule:truthy
 on: [workflow_dispatch]
 
+# Permissions for default token (secrets.GITHUB_TOKEN)
+permissions:
+  contents: read
+
 jobs:
   build:
     name: Run tests
