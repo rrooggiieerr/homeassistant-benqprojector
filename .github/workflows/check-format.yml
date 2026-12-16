@@ -14,10 +14,62 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v7
         with:
-          python-version: "3.14"
+          python-version-file: .python-version
       - name: Run pre-commit
         uses: pre-commit/action@v3.0.1
         env:
-          # mypy and pylint need the project's dependencies installed
+          # mypy and pylint need the project's dependencies, they run in their own jobs
           SKIP: mypy,pylint
           RUFF_OUTPUT_FORMAT: github
+
+  mypy:
+    name: Check mypy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version-file: .python-version
+      - name: Set up uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          enable-cache: false
+      - name: Install dependencies
+        run: uv pip install --system -e . -r requirements.txt -r requirements_test.txt
+      - name: Restore mypy cache
+        uses: actions/cache@v6
+        with:
+          path: .mypy_cache
+          key: mypy-${{ runner.os }}-${{ hashFiles('.python-version', 'requirements*.txt', 'pyproject.toml') }}
+      - name: Register mypy problem matcher
+        run: echo "::add-matcher::.github/workflows/matchers/mypy.json"
+      - name: Run mypy
+        # Checks the packages and settings from [tool.mypy] in pyproject.toml
+        run: mypy
+
+  pylint:
+    name: Check pylint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version-file: .python-version
+      - name: Set up uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          enable-cache: false
+      - name: Install dependencies
+        run: uv pip install --system -e . -r requirements.txt -r requirements_test.txt
+      - name: Register pylint problem matcher
+        run: echo "::add-matcher::.github/workflows/matchers/pylint.json"
+      - name: Run pylint
+        # Checks the packages from [tool.mypy] in pyproject.toml, and the tests
+        run: |
+          packages=$(python -c 'import tomllib; print(" ".join(p.replace(".", "/") for p in tomllib.load(open("pyproject.toml", "rb"))["tool"]["mypy"]["packages"]))')
+          if [ -d tests ]; then
+            packages="$packages tests"
+          fi
+          pylint $packages
