@@ -282,6 +282,78 @@
 			},
 			"ltim2": {
 				"name": "Lamp 2 Time"
+			},
+			"fan1": {
+				"name": "Fan 1 speed"
+			},
+			"fan2": {
+				"name": "Fan 2 speed"
+			},
+			"fan3": {
+				"name": "Fan 3 speed"
+			},
+			"tmp1": {
+				"name": "Internal temperature"
+			},
+			"sysfwversion": {
+				"name": "System firmware version"
+			},
+			"mcufwversion": {
+				"name": "MCU firmware version"
+			},
+			"lanfwversion": {
+				"name": "LAN firmware version"
+			},
+			"scalerfwversion": {
+				"name": "Scaler firmware version"
+			},
+			"formatfwversion": {
+				"name": "Formatter firmware version"
+			},
+			"led": {
+				"name": "LED indicator",
+				"state": {
+					"off": "Off",
+					"on": "On"
+				}
+			},
+			"menu": {
+				"name": "On-screen menu",
+				"state": {
+					"off": "Off",
+					"on": "On"
+				}
+			},
+			"sourmenu": {
+				"name": "Source menu",
+				"state": {
+					"off": "Off",
+					"on": "On"
+				}
+			},
+			"lampcustom": {
+				"name": "Custom light level"
+			},
+			"tint": {
+				"name": "Tint"
+			},
+			"fleshtone": {
+				"name": "Flesh tone"
+			},
+			"gamma": {
+				"name": "Gamma"
+			},
+			"primcr": {
+				"name": "Primary calibration color"
+			},
+			"hue": {
+				"name": "Calibration hue"
+			},
+			"saturation": {
+				"name": "Calibration saturation"
+			},
+			"gain": {
+				"name": "Calibration gain"
 			}
 		},
 		"switch": {
