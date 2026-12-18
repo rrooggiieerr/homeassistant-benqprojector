@@ -147,6 +147,17 @@ Integrations view. If your wiring is not right you will get a *Failed to connect
 
 Some projectors need to be **powered on** to be able to detect the model and the integration to work.
 
+## W4000i and HT4550i telemetry
+
+The W4000i and HT4550i expose three fan speeds, internal temperature and
+firmware versions as diagnostic sensors. Fan speeds and temperature are
+polled every five seconds while the projector is running.
+
+LED and menu status, custom light level, tint, flesh tone, gamma and the
+selected primary color's calibration values are also available as read-only
+sensors. Enable these optional entities on the projector's device page to poll
+them once a minute.
+
 ## Actions
 
 The integration supports actions so commands can be send which are (not yet) implemented.

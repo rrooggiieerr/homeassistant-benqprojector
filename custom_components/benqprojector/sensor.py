@@ -1,6 +1,7 @@
 """Creates Sensor entities for the BenQ Projector Home Assistant integration."""
 
 import logging
+from datetime import timedelta
 
 from benqprojector import BenQProjector
 from homeassistant.components.sensor import (
@@ -17,6 +18,12 @@ from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
 from . import BenQProjectorCoordinator
+from .telemetry import (
+    STATUS_SENSORS,
+    THERMAL_SENSORS,
+    BenQTelemetryCoordinator,
+    BenQTelemetrySensor,
+)
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -74,6 +81,19 @@ async def async_setup_entry(
                 BenQProjectorLampTimeSensor(
                     coordinator, entity_description, config_entry.entry_id
                 )
+            )
+
+    if (coordinator.model or "").lower() in {"w4000i", "ht4550i"}:
+        for interval, descriptions in (
+            (timedelta(seconds=5), THERMAL_SENSORS),
+            (timedelta(minutes=1), STATUS_SENSORS),
+        ):
+            telemetry = BenQTelemetryCoordinator(
+                hass, config_entry, coordinator, interval
+            )
+            entities.extend(
+                BenQTelemetrySensor(telemetry, description, config_entry.entry_id)
+                for description in descriptions
             )
 
     async_add_entities(entities)
