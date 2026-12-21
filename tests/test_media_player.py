@@ -1,0 +1,239 @@
+"""Tests for the BenQ Projector media player."""
+
+from collections.abc import Generator
+from unittest.mock import MagicMock, patch
+
+from benqprojector import BenQProjector
+import pytest
+from pytest_homeassistant.common import MockConfigEntry
+
+from homeassistant.components.media_player import (
+    ATTR_INPUT_SOURCE,
+    ATTR_INPUT_SOURCE_LIST,
+    ATTR_MEDIA_VOLUME_LEVEL,
+    ATTR_MEDIA_VOLUME_MUTED,
+    DOMAIN as MEDIA_PLAYER_DOMAIN,
+    SERVICE_SELECT_SOURCE,
+    MediaPlayerDeviceClass,
+)
+from homeassistant.const import (
+    ATTR_DEVICE_CLASS,
+    ATTR_ENTITY_ID,
+    SERVICE_TURN_OFF,
+    SERVICE_TURN_ON,
+    SERVICE_VOLUME_DOWN,
+    SERVICE_VOLUME_MUTE,
+    SERVICE_VOLUME_SET,
+    SERVICE_VOLUME_UP,
+    STATE_OFF,
+    STATE_ON,
+    STATE_UNAVAILABLE,
+    Platform,
+)
+from homeassistant.core import HomeAssistant
+
+from . import get_entity_id, push_update, setup_integration
+
+
+@pytest.fixture(autouse=True)
+def mock_media_player_platform() -> Generator[None]:
+    """Only set up the media player platform."""
+    with patch("custom_components.benqprojector.PLATFORMS", [Platform.MEDIA_PLAYER]):
+        yield
+
+
+@pytest.fixture
+async def entity_id(
+    hass: HomeAssistant,
+    mock_projector_class: MagicMock,
+    mock_config_entry: MockConfigEntry,
+) -> str:
+    """Set up the integration and return the media player entity ID."""
+    await setup_integration(hass, mock_config_entry)
+    return get_entity_id(hass, MEDIA_PLAYER_DOMAIN, mock_config_entry, "projector")
+
+
+async def _call(
+    hass: HomeAssistant, service: str, entity_id: str, **data: object
+) -> None:
+    await hass.services.async_call(
+        MEDIA_PLAYER_DOMAIN,
+        service,
+        {ATTR_ENTITY_ID: entity_id, **data},
+        blocking=True,
+    )
+
+
+async def test_on(hass: HomeAssistant, entity_id: str) -> None:
+    """Test the state of a projector which is on."""
+    state = hass.states.get(entity_id)
+    assert state is not None
+    assert state.state == STATE_ON
+    assert state.attributes[ATTR_DEVICE_CLASS] == MediaPlayerDeviceClass.PROJECTOR
+    assert state.attributes[ATTR_MEDIA_VOLUME_LEVEL] == 0.5
+    assert state.attributes[ATTR_MEDIA_VOLUME_MUTED] is False
+    # There are two HDMI sources, so the first is hdmi1
+    assert state.attributes[ATTR_INPUT_SOURCE] == "hdmi1"
+    assert state.attributes[ATTR_INPUT_SOURCE_LIST] == ["hdmi1", "hdmi2", "rgb", "vid"]
+
+
+@pytest.mark.usefixtures("mock_projector_class")
+@pytest.mark.parametrize(
+    ("power_status", "expected_state"),
+    [
+        (BenQProjector.POWERSTATUS_OFF, STATE_OFF),
+        (BenQProjector.POWERSTATUS_POWERINGOFF, STATE_UNAVAILABLE),
+        (BenQProjector.POWERSTATUS_UNKNOWN, STATE_UNAVAILABLE),
+        (BenQProjector.POWERSTATUS_POWERINGON, STATE_ON),
+    ],
+)
+async def test_initial_power_status(
+    hass: HomeAssistant,
+    mock_config_entry: MockConfigEntry,
+    mock_projector: MagicMock,
+    power_status: int,
+    expected_state: str,
+) -> None:
+    """Test the state of the media player when it is added."""
+    mock_projector.power_status = power_status
+    mock_projector.volume = None
+
+    await setup_integration(hass, mock_config_entry)
+
+    entity_id = get_entity_id(hass, MEDIA_PLAYER_DOMAIN, mock_config_entry, "projector")
+    assert hass.states.get(entity_id).state == expected_state
+
+
+@pytest.mark.parametrize(
+    ("power_status", "expected_state"),
+    [
+        (BenQProjector.POWERSTATUS_OFF, STATE_OFF),
+        (BenQProjector.POWERSTATUS_POWERINGOFF, STATE_UNAVAILABLE),
+        (BenQProjector.POWERSTATUS_UNKNOWN, STATE_UNAVAILABLE),
+        (BenQProjector.POWERSTATUS_POWERINGON, STATE_ON),
+        (BenQProjector.POWERSTATUS_ON, STATE_ON),
+    ],
+)
+async def test_power_status_update(
+    hass: HomeAssistant,
+    entity_id: str,
+    mock_projector: MagicMock,
+    power_status: int,
+    expected_state: str,
+) -> None:
+    """Test the state follows the power status the projector reports."""
+    mock_projector.power_status = power_status
+
+    await push_update(hass, mock_projector, "pow", power_status)
+
+    assert hass.states.get(entity_id).state == expected_state
+
+
+@pytest.mark.parametrize(
+    ("command", "value", "attribute", "expected"),
+    [
+        ("vol", 12, ATTR_MEDIA_VOLUME_LEVEL, 0.6),
+        ("mute", True, ATTR_MEDIA_VOLUME_MUTED, True),
+        ("sour", "hdmi2", ATTR_INPUT_SOURCE, "hdmi2"),
+        ("sour", "hdmi", ATTR_INPUT_SOURCE, "hdmi1"),
+    ],
+)
+async def test_update(
+    hass: HomeAssistant,
+    entity_id: str,
+    mock_projector: MagicMock,
+    command: str,
+    value: object,
+    attribute: str,
+    expected: object,
+) -> None:
+    """Test the volume, mute and source the projector reports."""
+    await push_update(hass, mock_projector, command, value)
+
+    assert hass.states.get(entity_id).attributes[attribute] == expected
+
+
+async def test_turn_off(
+    hass: HomeAssistant, entity_id: str, mock_projector: MagicMock
+) -> None:
+    """Test turning the projector off."""
+    await _call(hass, SERVICE_TURN_OFF, entity_id)
+
+    mock_projector.turn_off.assert_awaited_once()
+
+
+@pytest.mark.usefixtures("mock_projector_class")
+async def test_turn_on(
+    hass: HomeAssistant, mock_config_entry: MockConfigEntry, mock_projector: MagicMock
+) -> None:
+    """Test turning the projector on."""
+    mock_projector.power_status = BenQProjector.POWERSTATUS_OFF
+    await setup_integration(hass, mock_config_entry)
+    entity_id = get_entity_id(hass, MEDIA_PLAYER_DOMAIN, mock_config_entry, "projector")
+
+    await _call(hass, SERVICE_TURN_ON, entity_id)
+
+    mock_projector.turn_on.assert_awaited_once()
+
+
+async def test_mute(
+    hass: HomeAssistant, entity_id: str, mock_projector: MagicMock
+) -> None:
+    """Test muting and unmuting the projector."""
+    mock_projector.muted = True
+    await _call(hass, SERVICE_VOLUME_MUTE, entity_id, **{ATTR_MEDIA_VOLUME_MUTED: True})
+    mock_projector.mute.assert_awaited_once()
+    assert hass.states.get(entity_id).attributes[ATTR_MEDIA_VOLUME_MUTED] is True
+
+    mock_projector.muted = False
+    await _call(
+        hass, SERVICE_VOLUME_MUTE, entity_id, **{ATTR_MEDIA_VOLUME_MUTED: False}
+    )
+    mock_projector.unmute.assert_awaited_once()
+    assert hass.states.get(entity_id).attributes[ATTR_MEDIA_VOLUME_MUTED] is False
+
+
+async def test_volume(
+    hass: HomeAssistant, entity_id: str, mock_projector: MagicMock
+) -> None:
+    """Test setting the volume, and turning it up and down."""
+    mock_projector.volume = 4
+    await _call(hass, SERVICE_VOLUME_SET, entity_id, **{ATTR_MEDIA_VOLUME_LEVEL: 0.2})
+    mock_projector.volume_level.assert_awaited_once_with(4)
+    assert hass.states.get(entity_id).attributes[ATTR_MEDIA_VOLUME_LEVEL] == 0.2
+
+    mock_projector.volume = 5
+    await _call(hass, SERVICE_VOLUME_UP, entity_id)
+    mock_projector.volume_up.assert_awaited_once()
+    assert hass.states.get(entity_id).attributes[ATTR_MEDIA_VOLUME_LEVEL] == 0.25
+
+    mock_projector.volume = 4
+    await _call(hass, SERVICE_VOLUME_DOWN, entity_id)
+    mock_projector.volume_down.assert_awaited_once()
+    assert hass.states.get(entity_id).attributes[ATTR_MEDIA_VOLUME_LEVEL] == 0.2
+
+
+async def test_select_source(
+    hass: HomeAssistant, entity_id: str, mock_projector: MagicMock
+) -> None:
+    """Test selecting a source, hdmi1 is the source hdmi of the projector."""
+    await _call(hass, SERVICE_SELECT_SOURCE, entity_id, **{ATTR_INPUT_SOURCE: "hdmi2"})
+    mock_projector.select_video_source.assert_awaited_with("hdmi2")
+    assert hass.states.get(entity_id).attributes[ATTR_INPUT_SOURCE] == "hdmi2"
+
+    await _call(hass, SERVICE_SELECT_SOURCE, entity_id, **{ATTR_INPUT_SOURCE: "hdmi1"})
+    mock_projector.select_video_source.assert_awaited_with("hdmi")
+    assert hass.states.get(entity_id).attributes[ATTR_INPUT_SOURCE] == "hdmi1"
+
+
+async def test_coordinator_update_failed(
+    hass: HomeAssistant, entity_id: str, mock_config_entry: MockConfigEntry
+) -> None:
+    """Test the media player is unavailable when the coordinator's last update failed."""
+    coordinator = mock_config_entry.runtime_data
+    coordinator.data = {}
+    coordinator.last_update_success = False
+    coordinator.async_update_listeners()
+    await hass.async_block_till_done()
+
+    assert hass.states.get(entity_id).state == STATE_UNAVAILABLE
