@@ -1,0 +1,344 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Apparat ass scho konfiguréiert",
+            "reconfigure_successful": "D'Nei-Konfiguratioun war erfollegräich"
+        },
+        "error": {
+            "cannot_connect": "Feeler beim verbannen",
+            "cannot_detect_model_when_off": "De Modell vum Projekter kann net erkannt ginn, wann de Projekter ausgeschalt ass. Schalt de Projekter an a probéier nach eng Kéier.",
+            "nonexisting_serial_port": "De serielle Port gëtt et net",
+            "not_same_device": "Dëst ass en anere Projekter wéi de konfiguréierten",
+            "unknown": "Onerwaarte Feeler"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "baud_rate": "Baudrate",
+                    "serial_port": "Serielle Port"
+                },
+                "data_description": {
+                    "baud_rate": "Déi konfiguréiert Baudrate vum Projekter.",
+                    "serial_port": "De serielle Port, un deen de BenQ-Projekter ugeschloss ass."
+                },
+                "description": "Ech hu vill Zäit a Méi an d'Entwécklung an den Ënnerhalt vun dëser Integratioun gestach. Wann s du se nëtzlech fënns, ënnerstëtz w.e.g. hir weider Entwécklung, andeems s du [mech op GitHub sponsers]({github_sponsors_url}) oder [mir e Kaffi spendéiers ☕️]({buymeacoffee_url}).\n\nDeng Ënnerstëtzung gëtt immens geschätzt an hëlleft mer, motivéiert ze bleiwen, dës Integratioun weider z'entwéckelen an z'ënnerhalen!",
+                "title": "{title} nei astellen"
+            },
+            "user": {
+                "data": {
+                    "baud_rate": "Baudrate",
+                    "serial_port": "Serielle Port"
+                },
+                "data_description": {
+                    "baud_rate": "Déi konfiguréiert Baudrate vum Projekter.",
+                    "serial_port": "De serielle Port, un deen de BenQ-Projekter ugeschloss ass."
+                },
+                "description": "Verschidde Projekteren kënnen net erkannt ginn, wa se ausgeschalt sinn. Wann de Projekter elo ausgeschalt ass, schalt en an a probéier nach eng Kéier.\n\nEch hu vill Zäit a Méi an d'Entwécklung an den Ënnerhalt vun dëser Integratioun gestach. Wann s du se nëtzlech fënns, ënnerstëtz w.e.g. hir weider Entwécklung, andeems s du [mech op GitHub sponsers]({github_sponsors_url}) oder [mir e Kaffi spendéiers ☕️]({buymeacoffee_url}).\n\nDeng Ënnerstëtzung gëtt immens geschätzt an hëlleft mer, motivéiert ze bleiwen, dës Integratioun weider z'entwéckelen an z'ënnerhalen!",
+                "title": "BenQ-Projekter"
+            }
+        }
+    },
+    "entity": {
+        "media_player": {
+            "projector": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "dp": "DisplayPort",
+                            "dvia": "DVI-A",
+                            "dvid": "DVI-D",
+                            "hdbaset": "HDBaseT",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "network": "Netzwierk",
+                            "rgb": "Computer",
+                            "rgb1": "Computer 1",
+                            "rgb2": "Computer 2",
+                            "rgb3": "Computer 3",
+                            "sdi": "3G-SDI",
+                            "smartsystem": "Smart System",
+                            "svid": "S-Video",
+                            "usbdisplay": "USB-Ecran",
+                            "usbreader": "USB-Lieser",
+                            "vid": "Composite",
+                            "wireless": "Drotlos",
+                            "ypbr": "Komponent",
+                            "ypbr1": "Komponent 1",
+                            "ypbr2": "Komponent 2"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "bgain": {
+                "name": "Verstäerkung Blo"
+            },
+            "boffset": {
+                "name": "Offset Blo"
+            },
+            "bri": {
+                "name": "Hellegkeet"
+            },
+            "color": {
+                "name": "Faarf"
+            },
+            "con": {
+                "name": "Kontrast"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "ggain": {
+                "name": "Verstäerkung Gréng"
+            },
+            "goffset": {
+                "name": "Offset Gréng"
+            },
+            "hdrbri": {
+                "name": "HDR-Hellegkeet"
+            },
+            "hkeystone": {
+                "name": "Horizontal Trapezkorrektur"
+            },
+            "keyst": {
+                "name": "Trapezkorrektur"
+            },
+            "micvol": {
+                "name": "Mikrofonsvolumen"
+            },
+            "rgain": {
+                "name": "Verstäerkung Rout"
+            },
+            "roffset": {
+                "name": "Offset Rout"
+            },
+            "sharp": {
+                "name": "Schäerft"
+            },
+            "vkeystone": {
+                "name": "Vertikal Trapezkorrektur"
+            }
+        },
+        "select": {
+            "3d": {
+                "name": "3D-Synchronisatioun",
+                "state": {
+                    "2d3d": "2D op 3D",
+                    "auto": "Automatesch",
+                    "da": "Ëmdréinen aus",
+                    "fp": "Frame Packing",
+                    "fs": "Sync Frame Sequential",
+                    "iv": "Ëmdréinen",
+                    "nvidia": "NVIDIA",
+                    "off": "Aus",
+                    "sbs": "Side by Side",
+                    "tb": "Sync Top Bottom"
+                }
+            },
+            "appmod": {
+                "name": "Bildmodus",
+                "state": {
+                    "aicine": "AI Cinema",
+                    "bright": "Hell",
+                    "brightcine": "Bright Cinema",
+                    "cine": "Kino/Rec.709",
+                    "d_cinema": "D. Cinema",
+                    "dci_p3": "DCI-P3 mode/D. Cinema",
+                    "dicom": "DICOM",
+                    "dynamic": "Dynamesch",
+                    "filmmaker": "FilmMaker",
+                    "filmmakerhdr": "FilmMaker HDR",
+                    "football": "Fussball",
+                    "footballbt": "Fussball hell",
+                    "game": "Spill",
+                    "hdr": "HDR10",
+                    "hdr10": "HDR10",
+                    "hdraicine": "HDR AI Cinema",
+                    "hdrplus": "HDR+",
+                    "hlg": "HLG",
+                    "infographic": "Infografik",
+                    "isfday": "ISF Day",
+                    "isfnight": "ISF Night",
+                    "livingroom": "Stuff",
+                    "preset": "Presentatioun",
+                    "silence": "Roueg",
+                    "sport": "Sport",
+                    "srgb": "sRGB",
+                    "std": "Standard/Lieweg",
+                    "threed": "3D",
+                    "thx": "THX",
+                    "user1": "Benotzer 1",
+                    "user2": "Benotzer 2",
+                    "user3": "Benotzer 3",
+                    "vivid": "Lieweg"
+                }
+            },
+            "asp": {
+                "name": "Bildformat",
+                "state": {
+                    "2_35": "2.35:1",
+                    "2_4": "2.4:1",
+                    "2_4_1": "2.4:1",
+                    "4_3": "4:3",
+                    "16_10": "16:10",
+                    "16_6": "16:6",
+                    "16_9": "16:9",
+                    "anam": "Anamorph",
+                    "anam16_9": "Anamorph 16:9",
+                    "anam2_35": "Anamorph 2.35:1",
+                    "auto": "Automatesch",
+                    "lbox": "Letterbox",
+                    "real": "Real",
+                    "wide": "Breet"
+                }
+            },
+            "audiosour": {
+                "name": "Tounquell",
+                "state": {
+                    "hdmi": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "off": "Aus",
+                    "rgb": "Computer 1",
+                    "rgb2": "Computer 2",
+                    "vid": "Video/S-Video",
+                    "ypbr": "Komponent"
+                }
+            },
+            "ct": {
+                "name": "Faarftemperatur",
+                "state": {
+                    "cool": "Kal",
+                    "cooler": "Méi kal",
+                    "native": "Nativ",
+                    "normal": "Normal",
+                    "warm": "Waarm",
+                    "warmer": "Méi waarm"
+                }
+            },
+            "lampm": {
+                "name": "Lampemodus",
+                "state": {
+                    "custom": "Personaliséiert",
+                    "dimming": "Dimmen",
+                    "dualbr": "dualbr",
+                    "dualre": "dualre",
+                    "eco": "Eco",
+                    "lnor": "Normal",
+                    "seco": "SmartEco",
+                    "seco2": "SmartEco 2",
+                    "seco3": "SmartEco 3",
+                    "single": "single",
+                    "singleeco": "singleeco"
+                }
+            },
+            "menuposition": {
+                "name": "Menüpositioun",
+                "state": {
+                    "bl": "Ënnen lénks",
+                    "br": "Ënnen riets",
+                    "cen": "Mëtt",
+                    "center": "Mëtt",
+                    "tl": "Uewe lénks",
+                    "tr": "Uewe riets"
+                }
+            },
+            "pp": {
+                "name": "Projekterpositioun",
+                "state": {
+                    "fc": "Plafong vir",
+                    "ft": "Dësch vir",
+                    "rc": "Plafong hannen",
+                    "re": "Dësch hannen"
+                }
+            },
+            "rr": {
+                "name": "Fernbedienungsempfänger",
+                "state": {
+                    "f": "Vir",
+                    "fr": "Vir + hannen",
+                    "off": "Aus",
+                    "on": "Un",
+                    "r": "Hannen",
+                    "t": "Uewen",
+                    "tf": "Uewen + vir",
+                    "tr": "Uewen + hannen"
+                }
+            }
+        },
+        "sensor": {
+            "ltim": {
+                "name": "Lampebetribszäit"
+            },
+            "ltim1": {
+                "name": "Lamp 1 Betribszäit"
+            },
+            "ltim2": {
+                "name": "Lamp 2 Betribszäit"
+            }
+        },
+        "switch": {
+            "amxdd": {
+                "name": "AMX Device Discovery"
+            },
+            "autopower": {
+                "name": "Aschalten beim Signal"
+            },
+            "bc": {
+                "name": "Brilliant Color"
+            },
+            "blank": {
+                "name": "Eidele Schierm"
+            },
+            "broadcasting": {
+                "name": "Iwwerdroung"
+            },
+            "directpower": {
+                "name": "Direkt aschalten"
+            },
+            "freeze": {
+                "name": "Bild astellen"
+            },
+            "highaltitude": {
+                "name": "Héichtemodus"
+            },
+            "ins": {
+                "name": "Direkt un"
+            },
+            "led": {
+                "name": "LED-Uweisung"
+            },
+            "lpsaver": {
+                "name": "Lampespuermodus"
+            },
+            "prjlogincode": {
+                "name": "Umeldcode fir d'Projektioun"
+            },
+            "qas": {
+                "name": "Séier automatesch Sich"
+            },
+            "standbymic": {
+                "name": "Standby-Astellungen Mikro"
+            },
+            "standbymnt": {
+                "name": "Standby-Astellungen Monitorausgang"
+            },
+            "standbynet": {
+                "name": "Standby-Astellungen Netzwierk"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "interval": "Intervall"
+                },
+                "data_description": {}
+            }
+        }
+    }
+}

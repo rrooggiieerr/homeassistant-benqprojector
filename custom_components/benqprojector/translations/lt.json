@@ -1,0 +1,344 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Prietaisas jau sukonfigūruotas",
+            "reconfigure_successful": "Perkonfigūravimas pavyko"
+        },
+        "error": {
+            "cannot_connect": "Nepavyko prisijungti",
+            "cannot_detect_model_when_off": "Neįmanoma aptikti projektoriaus modelio, kai projektorius išjungtas. Įjunkite projektorių ir bandykite dar kartą.",
+            "nonexisting_serial_port": "Nuoseklusis prievadas neegzistuoja",
+            "not_same_device": "Tai kitas projektorius nei sukonfigūruotas",
+            "unknown": "Netikėta klaida"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "baud_rate": "Perdavimo greitis",
+                    "serial_port": "Nuoseklusis prievadas"
+                },
+                "data_description": {
+                    "baud_rate": "Sukonfigūruota projektoriaus perdavimo sparta.",
+                    "serial_port": "Nuoseklusis prievadas, prie kurio prijungtas BenQ projektorius."
+                },
+                "description": "Į šios integracijos kūrimą ir priežiūrą įdėjau daug laiko ir pastangų. Jei ji jums naudinga, apsvarstykite galimybę paremti tolesnį jos kūrimą [tapdami mano rėmėju „GitHub“]({github_sponsors_url}) arba [nupirkdami man kavos ☕️]({buymeacoffee_url}).\n\nLabai vertinu jūsų paramą – ji padeda man išlikti motyvuotam toliau kurti ir prižiūrėti šią integraciją!",
+                "title": "Perkonfigūruoti {title}"
+            },
+            "user": {
+                "data": {
+                    "baud_rate": "Perdavimo greitis",
+                    "serial_port": "Nuoseklusis prievadas"
+                },
+                "data_description": {
+                    "baud_rate": "Sukonfigūruota projektoriaus perdavimo sparta.",
+                    "serial_port": "Nuoseklusis prievadas, prie kurio prijungtas BenQ projektorius."
+                },
+                "description": "Kai kurių projektorių negalima aptikti, kai jie išjungti. Jei projektorius dabar išjungtas, įjunkite jį ir bandykite dar kartą.\n\nĮ šios integracijos kūrimą ir priežiūrą įdėjau daug laiko ir pastangų. Jei ji jums naudinga, apsvarstykite galimybę paremti tolesnį jos kūrimą [tapdami mano rėmėju „GitHub“]({github_sponsors_url}) arba [nupirkdami man kavos ☕️]({buymeacoffee_url}).\n\nLabai vertinu jūsų paramą – ji padeda man išlikti motyvuotam toliau kurti ir prižiūrėti šią integraciją!",
+                "title": "BenQ projektorius"
+            }
+        }
+    },
+    "entity": {
+        "media_player": {
+            "projector": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "dp": "DisplayPort",
+                            "dvia": "DVI-A",
+                            "dvid": "DVI-D",
+                            "hdbaset": "HDBaseT",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "network": "Tinklas",
+                            "rgb": "Kompiuteris",
+                            "rgb1": "Kompiuteris 1",
+                            "rgb2": "Kompiuteris 2",
+                            "rgb3": "Kompiuteris 3",
+                            "sdi": "3G-SDI",
+                            "smartsystem": "Smart System",
+                            "svid": "S-Video",
+                            "usbdisplay": "USB ekranas",
+                            "usbreader": "USB skaitytuvas",
+                            "vid": "Kompozitinis",
+                            "wireless": "Belaidis",
+                            "ypbr": "Komponentinis",
+                            "ypbr1": "1 komponentas",
+                            "ypbr2": "2 komponentas"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "bgain": {
+                "name": "Mėlynos stiprinimas"
+            },
+            "boffset": {
+                "name": "Mėlynos poslinkis"
+            },
+            "bri": {
+                "name": "Ryškumas"
+            },
+            "color": {
+                "name": "Spalva"
+            },
+            "con": {
+                "name": "Kontrastas"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "ggain": {
+                "name": "Žalios stiprinimas"
+            },
+            "goffset": {
+                "name": "Žalios poslinkis"
+            },
+            "hdrbri": {
+                "name": "HDR šviesumas"
+            },
+            "hkeystone": {
+                "name": "Horizontalus trapecijos koregavimas"
+            },
+            "keyst": {
+                "name": "Trapecijos koregavimas"
+            },
+            "micvol": {
+                "name": "Mikrofono garsumas"
+            },
+            "rgain": {
+                "name": "Raudonos stiprinimas"
+            },
+            "roffset": {
+                "name": "Raudonos poslinkis"
+            },
+            "sharp": {
+                "name": "Ryškumas"
+            },
+            "vkeystone": {
+                "name": "Vertikalus trapecijos koregavimas"
+            }
+        },
+        "select": {
+            "3d": {
+                "name": "3D sinchronizavimas",
+                "state": {
+                    "2d3d": "2D į 3D",
+                    "auto": "Automatinis",
+                    "da": "Apvertimas išjungtas",
+                    "fp": "Frame Packing",
+                    "fs": "Sync Frame Sequential",
+                    "iv": "Apvertimas",
+                    "nvidia": "NVIDIA",
+                    "off": "Išjungta",
+                    "sbs": "Side by Side",
+                    "tb": "Sync Top Bottom"
+                }
+            },
+            "appmod": {
+                "name": "Vaizdo režimas",
+                "state": {
+                    "aicine": "AI Cinema",
+                    "bright": "Ryškus",
+                    "brightcine": "Bright Cinema",
+                    "cine": "Kinas/Rec.709",
+                    "d_cinema": "D. Cinema",
+                    "dci_p3": "DCI-P3 mode/D. Cinema",
+                    "dicom": "DICOM",
+                    "dynamic": "Dinaminis",
+                    "filmmaker": "FilmMaker",
+                    "filmmakerhdr": "FilmMaker HDR",
+                    "football": "Futbolas",
+                    "footballbt": "Futbolas ryškus",
+                    "game": "Žaidimas",
+                    "hdr": "HDR10",
+                    "hdr10": "HDR10",
+                    "hdraicine": "HDR AI Cinema",
+                    "hdrplus": "HDR+",
+                    "hlg": "HLG",
+                    "infographic": "Infografika",
+                    "isfday": "ISF Day",
+                    "isfnight": "ISF Night",
+                    "livingroom": "Svetainė",
+                    "preset": "Pristatymas",
+                    "silence": "Tyla",
+                    "sport": "Sportas",
+                    "srgb": "sRGB",
+                    "std": "Standartinis/Gyvas",
+                    "threed": "3D",
+                    "thx": "THX",
+                    "user1": "Naudotojas 1",
+                    "user2": "Naudotojas 2",
+                    "user3": "Naudotojas 3",
+                    "vivid": "Gyvas"
+                }
+            },
+            "asp": {
+                "name": "Kraštinių santykis",
+                "state": {
+                    "2_35": "2.35:1",
+                    "2_4": "2.4:1",
+                    "2_4_1": "2.4:1",
+                    "4_3": "4:3",
+                    "16_10": "16:10",
+                    "16_6": "16:6",
+                    "16_9": "16:9",
+                    "anam": "Anamorfinis",
+                    "anam16_9": "Anamorfinis 16:9",
+                    "anam2_35": "Anamorfinis 2.35:1",
+                    "auto": "Automatinis",
+                    "lbox": "Letterbox",
+                    "real": "Tikras",
+                    "wide": "Platus"
+                }
+            },
+            "audiosour": {
+                "name": "Garso šaltinis",
+                "state": {
+                    "hdmi": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "off": "Išjungta",
+                    "rgb": "Kompiuteris 1",
+                    "rgb2": "Kompiuteris 2",
+                    "vid": "Vaizdo įrašas/S-Video",
+                    "ypbr": "Komponentinis"
+                }
+            },
+            "ct": {
+                "name": "Spalvų temperatūra",
+                "state": {
+                    "cool": "Šaltas",
+                    "cooler": "Šaltesnis",
+                    "native": "Natūralus",
+                    "normal": "Normalus",
+                    "warm": "Šiltas",
+                    "warmer": "Šiltesnis"
+                }
+            },
+            "lampm": {
+                "name": "Lempos režimas",
+                "state": {
+                    "custom": "Pasirinktinis",
+                    "dimming": "Pritemdymas",
+                    "dualbr": "dualbr",
+                    "dualre": "dualre",
+                    "eco": "Eko",
+                    "lnor": "Normalus",
+                    "seco": "SmartEco",
+                    "seco2": "SmartEco 2",
+                    "seco3": "SmartEco 3",
+                    "single": "single",
+                    "singleeco": "singleeco"
+                }
+            },
+            "menuposition": {
+                "name": "Meniu padėtis",
+                "state": {
+                    "bl": "Apačioje kairėje",
+                    "br": "Apačioje dešinėje",
+                    "cen": "Centras",
+                    "center": "Centras",
+                    "tl": "Viršuje kairėje",
+                    "tr": "Viršuje dešinėje"
+                }
+            },
+            "pp": {
+                "name": "Projektoriaus padėtis",
+                "state": {
+                    "fc": "Lubos priekyje",
+                    "ft": "Stalas priekyje",
+                    "rc": "Lubos gale",
+                    "re": "Stalas gale"
+                }
+            },
+            "rr": {
+                "name": "Nuotolinio valdymo imtuvas",
+                "state": {
+                    "f": "Priekyje",
+                    "fr": "Priekyje + gale",
+                    "off": "Išjungta",
+                    "on": "Įjungta",
+                    "r": "Gale",
+                    "t": "Viršuje",
+                    "tf": "Viršuje + priekyje",
+                    "tr": "Viršuje + gale"
+                }
+            }
+        },
+        "sensor": {
+            "ltim": {
+                "name": "Lempos laikas"
+            },
+            "ltim1": {
+                "name": "1 lempos laikas"
+            },
+            "ltim2": {
+                "name": "2 lempos laikas"
+            }
+        },
+        "switch": {
+            "amxdd": {
+                "name": "AMX Device Discovery"
+            },
+            "autopower": {
+                "name": "Įjungimas signalu"
+            },
+            "bc": {
+                "name": "Brilliant Color"
+            },
+            "blank": {
+                "name": "Tuščias ekranas"
+            },
+            "broadcasting": {
+                "name": "Transliavimas"
+            },
+            "directpower": {
+                "name": "Tiesioginis įjungimas"
+            },
+            "freeze": {
+                "name": "Užšaldyti"
+            },
+            "highaltitude": {
+                "name": "Didelio aukščio režimas"
+            },
+            "ins": {
+                "name": "Momentinis įjungimas"
+            },
+            "led": {
+                "name": "LED indikatorius"
+            },
+            "lpsaver": {
+                "name": "Lempos taupymo režimas"
+            },
+            "prjlogincode": {
+                "name": "Projekcijos prisijungimo kodas"
+            },
+            "qas": {
+                "name": "Greita automatinė paieška"
+            },
+            "standbymic": {
+                "name": "Budėjimo nustatymai: mikrofonas"
+            },
+            "standbymnt": {
+                "name": "Budėjimo nustatymai: monitoriaus išvestis"
+            },
+            "standbynet": {
+                "name": "Budėjimo nustatymai: tinklas"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "interval": "Intervalas"
+                },
+                "data_description": {}
+            }
+        }
+    }
+}

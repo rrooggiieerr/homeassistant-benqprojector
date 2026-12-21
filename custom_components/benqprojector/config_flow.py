@@ -29,6 +29,7 @@ from .const import (
     CONF_MODEL,
     CONF_SERIAL_PORT,
     DOMAIN,
+    SPONSOR_PLACEHOLDERS,
 )
 
 _LOGGER = logging.getLogger(__name__)
@@ -114,6 +115,7 @@ class BenQProjectorConfigFlow(ConfigFlow, domain=DOMAIN):
         return self.async_show_form(
             step_id="user",
             data_schema=data_schema,
+            description_placeholders={**SPONSOR_PLACEHOLDERS},
             errors=errors,
         )
 
@@ -186,7 +188,10 @@ class BenQProjectorConfigFlow(ConfigFlow, domain=DOMAIN):
             data_schema=self.add_suggested_values_to_schema(
                 USER_SCHEMA, suggested_values
             ),
-            description_placeholders={"title": reconfigure_entry.title},
+            description_placeholders={
+                "title": reconfigure_entry.title,
+                **SPONSOR_PLACEHOLDERS,
+            },
             errors=errors,
         )
 

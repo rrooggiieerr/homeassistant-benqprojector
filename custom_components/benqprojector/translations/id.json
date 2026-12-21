@@ -1,0 +1,344 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Perangkat sudah dikonfigurasi",
+            "reconfigure_successful": "Konfigurasi ulang berhasil"
+        },
+        "error": {
+            "cannot_connect": "Gagal terhubung",
+            "cannot_detect_model_when_off": "Model proyektor tidak dapat dideteksi jika proyektor dimatikan. Nyalakan proyektor dan coba lagi.",
+            "nonexisting_serial_port": "Port serial tidak ada",
+            "not_same_device": "Ini proyektor yang berbeda dari yang dikonfigurasi",
+            "unknown": "Kesalahan tak terduga"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "baud_rate": "Laju baud",
+                    "serial_port": "Port serial"
+                },
+                "data_description": {
+                    "baud_rate": "Laju baud proyektor yang dikonfigurasi.",
+                    "serial_port": "Port serial tempat proyektor BenQ terhubung."
+                },
+                "description": "Saya telah mencurahkan banyak waktu dan tenaga untuk mengembangkan dan memelihara integrasi ini. Jika menurut Anda integrasi ini bermanfaat, pertimbangkan untuk mendukung pengembangannya dengan [mensponsori saya di GitHub]({github_sponsors_url}) atau [membelikan saya kopi ☕️]({buymeacoffee_url}).\n\nDukungan Anda sangat saya hargai dan membantu saya tetap termotivasi untuk terus mengembangkan dan memelihara integrasi ini!",
+                "title": "Konfigurasi ulang {title}"
+            },
+            "user": {
+                "data": {
+                    "baud_rate": "Laju baud",
+                    "serial_port": "Port serial"
+                },
+                "data_description": {
+                    "baud_rate": "Laju baud proyektor yang dikonfigurasi.",
+                    "serial_port": "Port serial tempat proyektor BenQ terhubung."
+                },
+                "description": "Beberapa proyektor tidak dapat dideteksi saat dimatikan. Jika proyektor sedang mati, nyalakan lalu coba lagi.\n\nSaya telah mencurahkan banyak waktu dan tenaga untuk mengembangkan dan memelihara integrasi ini. Jika menurut Anda integrasi ini bermanfaat, pertimbangkan untuk mendukung pengembangannya dengan [mensponsori saya di GitHub]({github_sponsors_url}) atau [membelikan saya kopi ☕️]({buymeacoffee_url}).\n\nDukungan Anda sangat saya hargai dan membantu saya tetap termotivasi untuk terus mengembangkan dan memelihara integrasi ini!",
+                "title": "Proyektor BenQ"
+            }
+        }
+    },
+    "entity": {
+        "media_player": {
+            "projector": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "dp": "DisplayPort",
+                            "dvia": "DVI-A",
+                            "dvid": "DVI-D",
+                            "hdbaset": "HDBaseT",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "network": "Jaringan",
+                            "rgb": "Komputer",
+                            "rgb1": "Komputer 1",
+                            "rgb2": "Komputer 2",
+                            "rgb3": "Komputer 3",
+                            "sdi": "3G-SDI",
+                            "smartsystem": "Smart System",
+                            "svid": "S-Video",
+                            "usbdisplay": "Layar USB",
+                            "usbreader": "Pembaca USB",
+                            "vid": "Komposit",
+                            "wireless": "Nirkabel",
+                            "ypbr": "Komponen",
+                            "ypbr1": "Komponen 1",
+                            "ypbr2": "Komponen 2"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "bgain": {
+                "name": "Penguatan biru"
+            },
+            "boffset": {
+                "name": "Offset biru"
+            },
+            "bri": {
+                "name": "Kecerahan"
+            },
+            "color": {
+                "name": "Warna"
+            },
+            "con": {
+                "name": "Kontras"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "ggain": {
+                "name": "Penguatan hijau"
+            },
+            "goffset": {
+                "name": "Offset hijau"
+            },
+            "hdrbri": {
+                "name": "Kecerahan HDR"
+            },
+            "hkeystone": {
+                "name": "Koreksi keystone horizontal"
+            },
+            "keyst": {
+                "name": "Koreksi keystone"
+            },
+            "micvol": {
+                "name": "Volume mikrofon"
+            },
+            "rgain": {
+                "name": "Penguatan merah"
+            },
+            "roffset": {
+                "name": "Offset merah"
+            },
+            "sharp": {
+                "name": "Ketajaman"
+            },
+            "vkeystone": {
+                "name": "Koreksi keystone vertikal"
+            }
+        },
+        "select": {
+            "3d": {
+                "name": "Sinkronisasi 3D",
+                "state": {
+                    "2d3d": "2D ke 3D",
+                    "auto": "Otomatis",
+                    "da": "Balik nonaktif",
+                    "fp": "Frame Packing",
+                    "fs": "Sync Frame Sequential",
+                    "iv": "Balik",
+                    "nvidia": "NVIDIA",
+                    "off": "Mati",
+                    "sbs": "Side by Side",
+                    "tb": "Sync Top Bottom"
+                }
+            },
+            "appmod": {
+                "name": "Mode gambar",
+                "state": {
+                    "aicine": "AI Cinema",
+                    "bright": "Terang",
+                    "brightcine": "Bright Cinema",
+                    "cine": "Bioskop/Rec.709",
+                    "d_cinema": "D. Cinema",
+                    "dci_p3": "DCI-P3 mode/D. Cinema",
+                    "dicom": "DICOM",
+                    "dynamic": "Dinamis",
+                    "filmmaker": "FilmMaker",
+                    "filmmakerhdr": "FilmMaker HDR",
+                    "football": "Sepak bola",
+                    "footballbt": "Sepak bola terang",
+                    "game": "Game",
+                    "hdr": "HDR10",
+                    "hdr10": "HDR10",
+                    "hdraicine": "HDR AI Cinema",
+                    "hdrplus": "HDR+",
+                    "hlg": "HLG",
+                    "infographic": "Infografis",
+                    "isfday": "ISF Day",
+                    "isfnight": "ISF Night",
+                    "livingroom": "Ruang keluarga",
+                    "preset": "Presentasi",
+                    "silence": "Senyap",
+                    "sport": "Olahraga",
+                    "srgb": "sRGB",
+                    "std": "Standar/Cerah",
+                    "threed": "3D",
+                    "thx": "THX",
+                    "user1": "Pengguna 1",
+                    "user2": "Pengguna 2",
+                    "user3": "Pengguna 3",
+                    "vivid": "Cerah"
+                }
+            },
+            "asp": {
+                "name": "Rasio aspek",
+                "state": {
+                    "2_35": "2.35:1",
+                    "2_4": "2.4:1",
+                    "2_4_1": "2.4:1",
+                    "4_3": "4:3",
+                    "16_10": "16:10",
+                    "16_6": "16:6",
+                    "16_9": "16:9",
+                    "anam": "Anamorfik",
+                    "anam16_9": "Anamorfik 16:9",
+                    "anam2_35": "Anamorfik 2.35:1",
+                    "auto": "Otomatis",
+                    "lbox": "Letterbox",
+                    "real": "Asli",
+                    "wide": "Lebar"
+                }
+            },
+            "audiosour": {
+                "name": "Sumber audio",
+                "state": {
+                    "hdmi": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "off": "Mati",
+                    "rgb": "Komputer 1",
+                    "rgb2": "Komputer 2",
+                    "vid": "Video/S-Video",
+                    "ypbr": "Komponen"
+                }
+            },
+            "ct": {
+                "name": "Suhu warna",
+                "state": {
+                    "cool": "Dingin",
+                    "cooler": "Lebih dingin",
+                    "native": "Asli",
+                    "normal": "Normal",
+                    "warm": "Hangat",
+                    "warmer": "Lebih hangat"
+                }
+            },
+            "lampm": {
+                "name": "Mode lampu",
+                "state": {
+                    "custom": "Khusus",
+                    "dimming": "Peredupan",
+                    "dualbr": "dualbr",
+                    "dualre": "dualre",
+                    "eco": "Eco",
+                    "lnor": "Normal",
+                    "seco": "SmartEco",
+                    "seco2": "SmartEco 2",
+                    "seco3": "SmartEco 3",
+                    "single": "single",
+                    "singleeco": "singleeco"
+                }
+            },
+            "menuposition": {
+                "name": "Posisi menu",
+                "state": {
+                    "bl": "Kiri bawah",
+                    "br": "Kanan bawah",
+                    "cen": "Tengah",
+                    "center": "Tengah",
+                    "tl": "Kiri atas",
+                    "tr": "Kanan atas"
+                }
+            },
+            "pp": {
+                "name": "Posisi proyektor",
+                "state": {
+                    "fc": "Langit-langit depan",
+                    "ft": "Meja depan",
+                    "rc": "Langit-langit belakang",
+                    "re": "Meja belakang"
+                }
+            },
+            "rr": {
+                "name": "Penerima remote",
+                "state": {
+                    "f": "Depan",
+                    "fr": "Depan + belakang",
+                    "off": "Mati",
+                    "on": "Nyala",
+                    "r": "Belakang",
+                    "t": "Atas",
+                    "tf": "Atas + depan",
+                    "tr": "Atas + belakang"
+                }
+            }
+        },
+        "sensor": {
+            "ltim": {
+                "name": "Waktu lampu"
+            },
+            "ltim1": {
+                "name": "Waktu lampu 1"
+            },
+            "ltim2": {
+                "name": "Waktu lampu 2"
+            }
+        },
+        "switch": {
+            "amxdd": {
+                "name": "AMX Device Discovery"
+            },
+            "autopower": {
+                "name": "Nyala dengan sinyal"
+            },
+            "bc": {
+                "name": "Brilliant Color"
+            },
+            "blank": {
+                "name": "Layar kosong"
+            },
+            "broadcasting": {
+                "name": "Siaran"
+            },
+            "directpower": {
+                "name": "Nyala langsung"
+            },
+            "freeze": {
+                "name": "Bekukan gambar"
+            },
+            "highaltitude": {
+                "name": "Mode ketinggian tinggi"
+            },
+            "ins": {
+                "name": "Nyala instan"
+            },
+            "led": {
+                "name": "Indikator LED"
+            },
+            "lpsaver": {
+                "name": "Mode hemat lampu"
+            },
+            "prjlogincode": {
+                "name": "Kode masuk proyeksi"
+            },
+            "qas": {
+                "name": "Pencarian otomatis cepat"
+            },
+            "standbymic": {
+                "name": "Pengaturan siaga mikrofon"
+            },
+            "standbymnt": {
+                "name": "Pengaturan siaga keluaran monitor"
+            },
+            "standbynet": {
+                "name": "Pengaturan siaga jaringan"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "interval": "Interval"
+                },
+                "data_description": {}
+            }
+        }
+    }
+}

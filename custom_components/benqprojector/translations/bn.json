@@ -1,0 +1,344 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "ডিভাইস ইতিমধ্যে কনফিগার করা আছে",
+            "reconfigure_successful": "পুনরায় কনফিগারেশন সফল হয়েছে"
+        },
+        "error": {
+            "cannot_connect": "সংযোগ করতে ব্যর্থ",
+            "cannot_detect_model_when_off": "প্রজেক্টর বন্ধ থাকলে প্রজেক্টরের মডেল শনাক্ত করা যায় না। প্রজেক্টর চালু করে আবার চেষ্টা করুন।",
+            "nonexisting_serial_port": "সিরিয়াল পোর্টটি নেই",
+            "not_same_device": "এটি কনফিগার করা প্রজেক্টর থেকে ভিন্ন একটি প্রজেক্টর",
+            "unknown": "অপ্রত্যাশিত ত্রুটি"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "baud_rate": "বড রেট",
+                    "serial_port": "সিরিয়াল পোর্ট"
+                },
+                "data_description": {
+                    "baud_rate": "প্রজেক্টরের কনফিগার করা বড রেট।",
+                    "serial_port": "যে সিরিয়াল পোর্টে BenQ প্রজেক্টর সংযুক্ত আছে।"
+                },
+                "description": "এই ইন্টিগ্রেশনটি তৈরি ও রক্ষণাবেক্ষণে আমি অনেক সময় ও শ্রম দিয়েছি। এটি আপনার কাজে লাগলে, অনুগ্রহ করে [GitHub-এ আমাকে স্পনসর করে]({github_sponsors_url}) অথবা [আমাকে এক কাপ কফি খাইয়ে ☕️]({buymeacoffee_url}) এর ধারাবাহিক উন্নয়নে সহায়তা করার কথা বিবেচনা করুন।\n\nআপনার সহায়তা অত্যন্ত প্রশংসিত এবং এই ইন্টিগ্রেশনটি তৈরি ও রক্ষণাবেক্ষণ চালিয়ে যেতে আমাকে অনুপ্রাণিত করে!",
+                "title": "{title} পুনরায় কনফিগার করুন"
+            },
+            "user": {
+                "data": {
+                    "baud_rate": "বড রেট",
+                    "serial_port": "সিরিয়াল পোর্ট"
+                },
+                "data_description": {
+                    "baud_rate": "প্রজেক্টরের কনফিগার করা বড রেট।",
+                    "serial_port": "যে সিরিয়াল পোর্টে BenQ প্রজেক্টর সংযুক্ত আছে।"
+                },
+                "description": "কিছু প্রজেক্টর বন্ধ থাকলে শনাক্ত করা যায় না। প্রজেক্টরটি এখন বন্ধ থাকলে সেটি চালু করে আবার চেষ্টা করুন।\n\nএই ইন্টিগ্রেশনটি তৈরি ও রক্ষণাবেক্ষণে আমি অনেক সময় ও শ্রম দিয়েছি। এটি আপনার কাজে লাগলে, অনুগ্রহ করে [GitHub-এ আমাকে স্পনসর করে]({github_sponsors_url}) অথবা [আমাকে এক কাপ কফি খাইয়ে ☕️]({buymeacoffee_url}) এর ধারাবাহিক উন্নয়নে সহায়তা করার কথা বিবেচনা করুন।\n\nআপনার সহায়তা অত্যন্ত প্রশংসিত এবং এই ইন্টিগ্রেশনটি তৈরি ও রক্ষণাবেক্ষণ চালিয়ে যেতে আমাকে অনুপ্রাণিত করে!",
+                "title": "BenQ প্রজেক্টর"
+            }
+        }
+    },
+    "entity": {
+        "media_player": {
+            "projector": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "dp": "DisplayPort",
+                            "dvia": "DVI-A",
+                            "dvid": "DVI-D",
+                            "hdbaset": "HDBaseT",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "network": "নেটওয়ার্ক",
+                            "rgb": "কম্পিউটার",
+                            "rgb1": "কম্পিউটার 1",
+                            "rgb2": "কম্পিউটার 2",
+                            "rgb3": "কম্পিউটার 3",
+                            "sdi": "3G-SDI",
+                            "smartsystem": "Smart System",
+                            "svid": "S-Video",
+                            "usbdisplay": "USB ডিসপ্লে",
+                            "usbreader": "USB রিডার",
+                            "vid": "কম্পোজিট",
+                            "wireless": "ওয়্যারলেস",
+                            "ypbr": "কম্পোনেন্ট",
+                            "ypbr1": "কম্পোনেন্ট 1",
+                            "ypbr2": "কম্পোনেন্ট 2"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "bgain": {
+                "name": "নীল গেইন"
+            },
+            "boffset": {
+                "name": "নীল অফসেট"
+            },
+            "bri": {
+                "name": "উজ্জ্বলতা"
+            },
+            "color": {
+                "name": "রং"
+            },
+            "con": {
+                "name": "কনট্রাস্ট"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "ggain": {
+                "name": "সবুজ গেইন"
+            },
+            "goffset": {
+                "name": "সবুজ অফসেট"
+            },
+            "hdrbri": {
+                "name": "HDR উজ্জ্বলতা"
+            },
+            "hkeystone": {
+                "name": "অনুভূমিক কিস্টোন"
+            },
+            "keyst": {
+                "name": "কিস্টোন"
+            },
+            "micvol": {
+                "name": "মাইক্রোফোনের ভলিউম"
+            },
+            "rgain": {
+                "name": "লাল গেইন"
+            },
+            "roffset": {
+                "name": "লাল অফসেট"
+            },
+            "sharp": {
+                "name": "তীক্ষ্ণতা"
+            },
+            "vkeystone": {
+                "name": "উল্লম্ব কিস্টোন"
+            }
+        },
+        "select": {
+            "3d": {
+                "name": "3D সিঙ্ক",
+                "state": {
+                    "2d3d": "2D থেকে 3D",
+                    "auto": "স্বয়ংক্রিয়",
+                    "da": "উল্টানো বন্ধ",
+                    "fp": "Frame Packing",
+                    "fs": "Sync Frame Sequential",
+                    "iv": "উল্টানো",
+                    "nvidia": "NVIDIA",
+                    "off": "বন্ধ",
+                    "sbs": "Side by Side",
+                    "tb": "Sync Top Bottom"
+                }
+            },
+            "appmod": {
+                "name": "ছবির মোড",
+                "state": {
+                    "aicine": "AI Cinema",
+                    "bright": "উজ্জ্বল",
+                    "brightcine": "Bright Cinema",
+                    "cine": "সিনেমা/Rec.709",
+                    "d_cinema": "D. Cinema",
+                    "dci_p3": "DCI-P3 mode/D. Cinema",
+                    "dicom": "DICOM",
+                    "dynamic": "ডায়নামিক",
+                    "filmmaker": "FilmMaker",
+                    "filmmakerhdr": "FilmMaker HDR",
+                    "football": "ফুটবল",
+                    "footballbt": "ফুটবল উজ্জ্বল",
+                    "game": "গেম",
+                    "hdr": "HDR10",
+                    "hdr10": "HDR10",
+                    "hdraicine": "HDR AI Cinema",
+                    "hdrplus": "HDR+",
+                    "hlg": "HLG",
+                    "infographic": "ইনফোগ্রাফিক",
+                    "isfday": "ISF Day",
+                    "isfnight": "ISF Night",
+                    "livingroom": "বসার ঘর",
+                    "preset": "উপস্থাপনা",
+                    "silence": "নীরব",
+                    "sport": "খেলাধুলা",
+                    "srgb": "sRGB",
+                    "std": "স্ট্যান্ডার্ড/প্রাণবন্ত",
+                    "threed": "3D",
+                    "thx": "THX",
+                    "user1": "ব্যবহারকারী 1",
+                    "user2": "ব্যবহারকারী 2",
+                    "user3": "ব্যবহারকারী 3",
+                    "vivid": "প্রাণবন্ত"
+                }
+            },
+            "asp": {
+                "name": "আকৃতির অনুপাত",
+                "state": {
+                    "2_35": "2.35:1",
+                    "2_4": "2.4:1",
+                    "2_4_1": "2.4:1",
+                    "4_3": "4:3",
+                    "16_10": "16:10",
+                    "16_6": "16:6",
+                    "16_9": "16:9",
+                    "anam": "অ্যানামরফিক",
+                    "anam16_9": "অ্যানামরফিক 16:9",
+                    "anam2_35": "অ্যানামরফিক 2.35:1",
+                    "auto": "স্বয়ংক্রিয়",
+                    "lbox": "Letterbox",
+                    "real": "প্রকৃত",
+                    "wide": "প্রশস্ত"
+                }
+            },
+            "audiosour": {
+                "name": "অডিও উৎস",
+                "state": {
+                    "hdmi": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "off": "বন্ধ",
+                    "rgb": "কম্পিউটার 1",
+                    "rgb2": "কম্পিউটার 2",
+                    "vid": "ভিডিও/S-Video",
+                    "ypbr": "কম্পোনেন্ট"
+                }
+            },
+            "ct": {
+                "name": "রঙের তাপমাত্রা",
+                "state": {
+                    "cool": "শীতল",
+                    "cooler": "আরও শীতল",
+                    "native": "নেটিভ",
+                    "normal": "সাধারণ",
+                    "warm": "উষ্ণ",
+                    "warmer": "আরও উষ্ণ"
+                }
+            },
+            "lampm": {
+                "name": "ল্যাম্প মোড",
+                "state": {
+                    "custom": "কাস্টম",
+                    "dimming": "ম্লান করা",
+                    "dualbr": "dualbr",
+                    "dualre": "dualre",
+                    "eco": "ইকো",
+                    "lnor": "সাধারণ",
+                    "seco": "SmartEco",
+                    "seco2": "SmartEco 2",
+                    "seco3": "SmartEco 3",
+                    "single": "single",
+                    "singleeco": "singleeco"
+                }
+            },
+            "menuposition": {
+                "name": "মেনুর অবস্থান",
+                "state": {
+                    "bl": "নিচে বামে",
+                    "br": "নিচে ডানে",
+                    "cen": "মাঝখানে",
+                    "center": "মাঝখানে",
+                    "tl": "উপরে বামে",
+                    "tr": "উপরে ডানে"
+                }
+            },
+            "pp": {
+                "name": "প্রজেক্টরের অবস্থান",
+                "state": {
+                    "fc": "সামনে সিলিং",
+                    "ft": "সামনে টেবিল",
+                    "rc": "পিছনে সিলিং",
+                    "re": "পিছনে টেবিল"
+                }
+            },
+            "rr": {
+                "name": "রিমোট রিসিভার",
+                "state": {
+                    "f": "সামনে",
+                    "fr": "সামনে + পিছনে",
+                    "off": "বন্ধ",
+                    "on": "চালু",
+                    "r": "পিছনে",
+                    "t": "উপরে",
+                    "tf": "উপরে + সামনে",
+                    "tr": "উপরে + পিছনে"
+                }
+            }
+        },
+        "sensor": {
+            "ltim": {
+                "name": "ল্যাম্প সময়"
+            },
+            "ltim1": {
+                "name": "ল্যাম্প 1 সময়"
+            },
+            "ltim2": {
+                "name": "ল্যাম্প 2 সময়"
+            }
+        },
+        "switch": {
+            "amxdd": {
+                "name": "AMX Device Discovery"
+            },
+            "autopower": {
+                "name": "সিগন্যালে চালু"
+            },
+            "bc": {
+                "name": "Brilliant Color"
+            },
+            "blank": {
+                "name": "ফাঁকা পর্দা"
+            },
+            "broadcasting": {
+                "name": "সম্প্রচার"
+            },
+            "directpower": {
+                "name": "সরাসরি চালু"
+            },
+            "freeze": {
+                "name": "ছবি স্থির"
+            },
+            "highaltitude": {
+                "name": "উচ্চ উচ্চতা মোড"
+            },
+            "ins": {
+                "name": "তাৎক্ষণিক চালু"
+            },
+            "led": {
+                "name": "LED নির্দেশক"
+            },
+            "lpsaver": {
+                "name": "ল্যাম্প সাশ্রয় মোড"
+            },
+            "prjlogincode": {
+                "name": "প্রজেকশন লগইন কোড"
+            },
+            "qas": {
+                "name": "দ্রুত স্বয়ংক্রিয় অনুসন্ধান"
+            },
+            "standbymic": {
+                "name": "স্ট্যান্ডবাই সেটিংস মাইক্রোফোন"
+            },
+            "standbymnt": {
+                "name": "স্ট্যান্ডবাই সেটিংস মনিটর আউট"
+            },
+            "standbynet": {
+                "name": "স্ট্যান্ডবাই সেটিংস নেটওয়ার্ক"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "interval": "ব্যবধান"
+                },
+                "data_description": {}
+            }
+        }
+    }
+}

@@ -1,0 +1,344 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Tá an gléas cumraithe cheana féin",
+            "reconfigure_successful": "D'éirigh leis an athchumrú"
+        },
+        "error": {
+            "cannot_connect": "Theip ar an nascadh",
+            "cannot_detect_model_when_off": "Ní féidir samhail an teilgeora a bhrath má tá an teilgeoir múchta. Cas air an teilgeoir agus bain triail eile as.",
+            "nonexisting_serial_port": "Níl an port sraitheach ann",
+            "not_same_device": "Is teilgeoir eile é seo seachas an ceann cumraithe",
+            "unknown": "Earráid gan choinne"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "baud_rate": "Ráta baud",
+                    "serial_port": "Port sraitheach"
+                },
+                "data_description": {
+                    "baud_rate": "Ráta baud cumraithe an teilgeora.",
+                    "serial_port": "An port sraitheach a bhfuil an teilgeoir BenQ ceangailte leis."
+                },
+                "description": "Chaith mé go leor ama agus iarrachta ag forbairt agus ag cothabháil an chomhtháthaithe seo. Má tá sé úsáideach duit, smaoinigh le do thoil ar thacú lena fhorbairt leanúnach trí [urraíocht a dhéanamh orm ar GitHub]({github_sponsors_url}) nó trí [chupán caife a cheannach dom ☕️]({buymeacoffee_url}).\n\nIs mór agam do thacaíocht, agus cabhraíonn sí liom fanacht spreagtha chun leanúint ar aghaidh ag forbairt agus ag cothabháil an chomhtháthaithe seo!",
+                "title": "Athchumraigh {title}"
+            },
+            "user": {
+                "data": {
+                    "baud_rate": "Ráta baud",
+                    "serial_port": "Port sraitheach"
+                },
+                "data_description": {
+                    "baud_rate": "Ráta baud cumraithe an teilgeora.",
+                    "serial_port": "An port sraitheach a bhfuil an teilgeoir BenQ ceangailte leis."
+                },
+                "description": "Ní féidir roinnt teilgeoirí a bhrath nuair atá siad múchta. Má tá an teilgeoir múchta faoi láthair, cas air é agus bain triail eile as.\n\nChaith mé go leor ama agus iarrachta ag forbairt agus ag cothabháil an chomhtháthaithe seo. Má tá sé úsáideach duit, smaoinigh le do thoil ar thacú lena fhorbairt leanúnach trí [urraíocht a dhéanamh orm ar GitHub]({github_sponsors_url}) nó trí [chupán caife a cheannach dom ☕️]({buymeacoffee_url}).\n\nIs mór agam do thacaíocht, agus cabhraíonn sí liom fanacht spreagtha chun leanúint ar aghaidh ag forbairt agus ag cothabháil an chomhtháthaithe seo!",
+                "title": "Teilgeoir BenQ"
+            }
+        }
+    },
+    "entity": {
+        "media_player": {
+            "projector": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "dp": "DisplayPort",
+                            "dvia": "DVI-A",
+                            "dvid": "DVI-D",
+                            "hdbaset": "HDBaseT",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "network": "Líonra",
+                            "rgb": "Ríomhaire",
+                            "rgb1": "Ríomhaire 1",
+                            "rgb2": "Ríomhaire 2",
+                            "rgb3": "Ríomhaire 3",
+                            "sdi": "3G-SDI",
+                            "smartsystem": "Smart System",
+                            "svid": "S-Video",
+                            "usbdisplay": "Taispeáint USB",
+                            "usbreader": "Léitheoir USB",
+                            "vid": "Ilchodach",
+                            "wireless": "Gan sreang",
+                            "ypbr": "Comhpháirt",
+                            "ypbr1": "Comhpháirt 1",
+                            "ypbr2": "Comhpháirt 2"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "bgain": {
+                "name": "Gnóthachan gorm"
+            },
+            "boffset": {
+                "name": "Fritháireamh gorm"
+            },
+            "bri": {
+                "name": "Gile"
+            },
+            "color": {
+                "name": "Dath"
+            },
+            "con": {
+                "name": "Codarsnacht"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "ggain": {
+                "name": "Gnóthachan glas"
+            },
+            "goffset": {
+                "name": "Fritháireamh glas"
+            },
+            "hdrbri": {
+                "name": "Gile HDR"
+            },
+            "hkeystone": {
+                "name": "Ceartú traipéisiam cothrománach"
+            },
+            "keyst": {
+                "name": "Ceartú traipéisiam"
+            },
+            "micvol": {
+                "name": "Airde an mhicreafóin"
+            },
+            "rgain": {
+                "name": "Gnóthachan dearg"
+            },
+            "roffset": {
+                "name": "Fritháireamh dearg"
+            },
+            "sharp": {
+                "name": "Géire"
+            },
+            "vkeystone": {
+                "name": "Ceartú traipéisiam ingearach"
+            }
+        },
+        "select": {
+            "3d": {
+                "name": "Sioncrónú 3D",
+                "state": {
+                    "2d3d": "2D go 3D",
+                    "auto": "Uath",
+                    "da": "Inbhéartú as",
+                    "fp": "Frame Packing",
+                    "fs": "Sync Frame Sequential",
+                    "iv": "Inbhéartú",
+                    "nvidia": "NVIDIA",
+                    "off": "As",
+                    "sbs": "Side by Side",
+                    "tb": "Sync Top Bottom"
+                }
+            },
+            "appmod": {
+                "name": "Mód Pictiúr",
+                "state": {
+                    "aicine": "AI Cinema",
+                    "bright": "Geal",
+                    "brightcine": "Bright Cinema",
+                    "cine": "Pictiúrlann/Rec.709",
+                    "d_cinema": "D. Cinema",
+                    "dci_p3": "DCI-P3 mode/D. Cinema",
+                    "dicom": "DICOM",
+                    "dynamic": "Dinimiciúil",
+                    "filmmaker": "FilmMaker",
+                    "filmmakerhdr": "FilmMaker HDR",
+                    "football": "Peil",
+                    "footballbt": "Peil gheal",
+                    "game": "Cluiche",
+                    "hdr": "HDR10",
+                    "hdr10": "HDR10",
+                    "hdraicine": "HDR AI Cinema",
+                    "hdrplus": "HDR+",
+                    "hlg": "HLG",
+                    "infographic": "Infghrafaic",
+                    "isfday": "ISF Day",
+                    "isfnight": "ISF Night",
+                    "livingroom": "Seomra suite",
+                    "preset": "Cur i láthair",
+                    "silence": "Ciúnas",
+                    "sport": "Spórt",
+                    "srgb": "sRGB",
+                    "std": "Caighdeánach/Beoga",
+                    "threed": "3D",
+                    "thx": "THX",
+                    "user1": "Úsáideoir 1",
+                    "user2": "Úsáideoir 2",
+                    "user3": "Úsáideoir 3",
+                    "vivid": "Beoga"
+                }
+            },
+            "asp": {
+                "name": "Cóimheas gné",
+                "state": {
+                    "2_35": "2.35:1",
+                    "2_4": "2.4:1",
+                    "2_4_1": "2.4:1",
+                    "4_3": "4:3",
+                    "16_10": "16:10",
+                    "16_6": "16:6",
+                    "16_9": "16:9",
+                    "anam": "Anamorfach",
+                    "anam16_9": "Anamorfach 16:9",
+                    "anam2_35": "Anamorfach 2.35:1",
+                    "auto": "Uath",
+                    "lbox": "Letterbox",
+                    "real": "Fíor",
+                    "wide": "Leathan"
+                }
+            },
+            "audiosour": {
+                "name": "Foinse fuaime",
+                "state": {
+                    "hdmi": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "off": "As",
+                    "rgb": "Ríomhaire 1",
+                    "rgb2": "Ríomhaire 2",
+                    "vid": "Físeán/S-Video",
+                    "ypbr": "Comhpháirt"
+                }
+            },
+            "ct": {
+                "name": "Teocht datha",
+                "state": {
+                    "cool": "Fionnuar",
+                    "cooler": "Níos fionnuaire",
+                    "native": "Dúchasach",
+                    "normal": "Gnáth",
+                    "warm": "Te",
+                    "warmer": "Níos teo"
+                }
+            },
+            "lampm": {
+                "name": "Mód lampa",
+                "state": {
+                    "custom": "Saincheaptha",
+                    "dimming": "Maolú",
+                    "dualbr": "dualbr",
+                    "dualre": "dualre",
+                    "eco": "Éicea",
+                    "lnor": "Gnáth",
+                    "seco": "SmartEco",
+                    "seco2": "SmartEco 2",
+                    "seco3": "SmartEco 3",
+                    "single": "single",
+                    "singleeco": "singleeco"
+                }
+            },
+            "menuposition": {
+                "name": "Suíomh an roghchláir",
+                "state": {
+                    "bl": "Bun ar chlé",
+                    "br": "Bun ar dheis",
+                    "cen": "Lár",
+                    "center": "Lár",
+                    "tl": "Barr ar chlé",
+                    "tr": "Barr ar dheis"
+                }
+            },
+            "pp": {
+                "name": "Suíomh an teilgeora",
+                "state": {
+                    "fc": "Síleáil tosaigh",
+                    "ft": "Bord tosaigh",
+                    "rc": "Síleáil chúil",
+                    "re": "Bord cúil"
+                }
+            },
+            "rr": {
+                "name": "Glacadóir cianrialtáin",
+                "state": {
+                    "f": "Tosach",
+                    "fr": "Tosach + cúl",
+                    "off": "As",
+                    "on": "Ar siúl",
+                    "r": "Cúl",
+                    "t": "Barr",
+                    "tf": "Barr + tosach",
+                    "tr": "Barr + cúl"
+                }
+            }
+        },
+        "sensor": {
+            "ltim": {
+                "name": "Am lampa"
+            },
+            "ltim1": {
+                "name": "Am lampa 1"
+            },
+            "ltim2": {
+                "name": "Am lampa 2"
+            }
+        },
+        "switch": {
+            "amxdd": {
+                "name": "AMX Device Discovery"
+            },
+            "autopower": {
+                "name": "Cumhacht le comhartha"
+            },
+            "bc": {
+                "name": "Brilliant Color"
+            },
+            "blank": {
+                "name": "Scáileán bán"
+            },
+            "broadcasting": {
+                "name": "Craoladh"
+            },
+            "directpower": {
+                "name": "Cumhacht dhíreach"
+            },
+            "freeze": {
+                "name": "Reoigh"
+            },
+            "highaltitude": {
+                "name": "Mód airde arda"
+            },
+            "ins": {
+                "name": "Air láithreach"
+            },
+            "led": {
+                "name": "Táscaire LED"
+            },
+            "lpsaver": {
+                "name": "Mód coigilte lampa"
+            },
+            "prjlogincode": {
+                "name": "Cód logála isteach teilgin"
+            },
+            "qas": {
+                "name": "Cuardach uathoibríoch tapa"
+            },
+            "standbymic": {
+                "name": "Socruithe fuireachais: micreafón"
+            },
+            "standbymnt": {
+                "name": "Socruithe fuireachais: aschur monatóra"
+            },
+            "standbynet": {
+                "name": "Socruithe fuireachais: líonra"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "interval": "Eatramh"
+                },
+                "data_description": {}
+            }
+        }
+    }
+}

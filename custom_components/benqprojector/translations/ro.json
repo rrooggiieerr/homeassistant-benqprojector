@@ -1,0 +1,344 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Dispozitivul a fost configurat deja",
+            "reconfigure_successful": "Reconfigurarea a reușit"
+        },
+        "error": {
+            "cannot_connect": "A eșuat conectarea",
+            "cannot_detect_model_when_off": "Modelul proiectorului nu poate fi detectat dacă proiectorul este oprit. Pornește proiectorul și încearcă din nou.",
+            "nonexisting_serial_port": "Portul serial nu există",
+            "not_same_device": "Acesta este alt proiector decât cel configurat",
+            "unknown": "Eroare neașteptată"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "baud_rate": "Rată baud",
+                    "serial_port": "Port serial"
+                },
+                "data_description": {
+                    "baud_rate": "Rata baud configurată a proiectorului.",
+                    "serial_port": "Portul serial la care este conectat proiectorul BenQ."
+                },
+                "description": "Am investit mult timp și efort în dezvoltarea și întreținerea acestei integrări. Dacă o găsești utilă, te rog să iei în considerare susținerea dezvoltării ei în continuare [sponsorizându-mă pe GitHub]({github_sponsors_url}) sau [cumpărându-mi o cafea ☕️]({buymeacoffee_url}).\n\nSprijinul tău este foarte apreciat și mă ajută să rămân motivat să continui dezvoltarea și întreținerea acestei integrări!",
+                "title": "Reconfigurează {title}"
+            },
+            "user": {
+                "data": {
+                    "baud_rate": "Rată baud",
+                    "serial_port": "Port serial"
+                },
+                "data_description": {
+                    "baud_rate": "Rata baud configurată a proiectorului.",
+                    "serial_port": "Portul serial la care este conectat proiectorul BenQ."
+                },
+                "description": "Unele proiectoare nu pot fi detectate când sunt oprite. Dacă proiectorul este oprit acum, pornește-l și încearcă din nou.\n\nAm investit mult timp și efort în dezvoltarea și întreținerea acestei integrări. Dacă o găsești utilă, te rog să iei în considerare susținerea dezvoltării ei în continuare [sponsorizându-mă pe GitHub]({github_sponsors_url}) sau [cumpărându-mi o cafea ☕️]({buymeacoffee_url}).\n\nSprijinul tău este foarte apreciat și mă ajută să rămân motivat să continui dezvoltarea și întreținerea acestei integrări!",
+                "title": "Proiector BenQ"
+            }
+        }
+    },
+    "entity": {
+        "media_player": {
+            "projector": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "dp": "DisplayPort",
+                            "dvia": "DVI-A",
+                            "dvid": "DVI-D",
+                            "hdbaset": "HDBaseT",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "network": "Rețea",
+                            "rgb": "Computer",
+                            "rgb1": "Computer 1",
+                            "rgb2": "Computer 2",
+                            "rgb3": "Computer 3",
+                            "sdi": "3G-SDI",
+                            "smartsystem": "Smart System",
+                            "svid": "S-Video",
+                            "usbdisplay": "Afișaj USB",
+                            "usbreader": "Cititor USB",
+                            "vid": "Compozit",
+                            "wireless": "Fără fir",
+                            "ypbr": "Componentă",
+                            "ypbr1": "Componentă 1",
+                            "ypbr2": "Componentă 2"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "bgain": {
+                "name": "Câștig albastru"
+            },
+            "boffset": {
+                "name": "Decalaj albastru"
+            },
+            "bri": {
+                "name": "Luminozitate"
+            },
+            "color": {
+                "name": "Culoare"
+            },
+            "con": {
+                "name": "Contrast"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "ggain": {
+                "name": "Câștig verde"
+            },
+            "goffset": {
+                "name": "Decalaj verde"
+            },
+            "hdrbri": {
+                "name": "Luminozitate HDR"
+            },
+            "hkeystone": {
+                "name": "Corecție trapez orizontală"
+            },
+            "keyst": {
+                "name": "Corecție trapez"
+            },
+            "micvol": {
+                "name": "Volum microfon"
+            },
+            "rgain": {
+                "name": "Câștig roșu"
+            },
+            "roffset": {
+                "name": "Decalaj roșu"
+            },
+            "sharp": {
+                "name": "Claritate"
+            },
+            "vkeystone": {
+                "name": "Corecție trapez verticală"
+            }
+        },
+        "select": {
+            "3d": {
+                "name": "Sincronizare 3D",
+                "state": {
+                    "2d3d": "2D în 3D",
+                    "auto": "Automat",
+                    "da": "Inversare dezactivată",
+                    "fp": "Frame Packing",
+                    "fs": "Sync Frame Sequential",
+                    "iv": "Inversare",
+                    "nvidia": "NVIDIA",
+                    "off": "Oprit",
+                    "sbs": "Side by Side",
+                    "tb": "Sync Top Bottom"
+                }
+            },
+            "appmod": {
+                "name": "Mod imagine",
+                "state": {
+                    "aicine": "AI Cinema",
+                    "bright": "Luminos",
+                    "brightcine": "Bright Cinema",
+                    "cine": "Cinema/Rec.709",
+                    "d_cinema": "D. Cinema",
+                    "dci_p3": "DCI-P3 mode/D. Cinema",
+                    "dicom": "DICOM",
+                    "dynamic": "Dinamic",
+                    "filmmaker": "FilmMaker",
+                    "filmmakerhdr": "FilmMaker HDR",
+                    "football": "Fotbal",
+                    "footballbt": "Fotbal luminos",
+                    "game": "Joc",
+                    "hdr": "HDR10",
+                    "hdr10": "HDR10",
+                    "hdraicine": "HDR AI Cinema",
+                    "hdrplus": "HDR+",
+                    "hlg": "HLG",
+                    "infographic": "Infografic",
+                    "isfday": "ISF Day",
+                    "isfnight": "ISF Night",
+                    "livingroom": "Sufragerie",
+                    "preset": "Prezentare",
+                    "silence": "Silențios",
+                    "sport": "Sport",
+                    "srgb": "sRGB",
+                    "std": "Standard/Viu",
+                    "threed": "3D",
+                    "thx": "THX",
+                    "user1": "Utilizator 1",
+                    "user2": "Utilizator 2",
+                    "user3": "Utilizator 3",
+                    "vivid": "Viu"
+                }
+            },
+            "asp": {
+                "name": "Raport de aspect",
+                "state": {
+                    "2_35": "2.35:1",
+                    "2_4": "2.4:1",
+                    "2_4_1": "2.4:1",
+                    "4_3": "4:3",
+                    "16_10": "16:10",
+                    "16_6": "16:6",
+                    "16_9": "16:9",
+                    "anam": "Anamorfic",
+                    "anam16_9": "Anamorfic 16:9",
+                    "anam2_35": "Anamorfic 2.35:1",
+                    "auto": "Automat",
+                    "lbox": "Letterbox",
+                    "real": "Real",
+                    "wide": "Lat"
+                }
+            },
+            "audiosour": {
+                "name": "Sursă audio",
+                "state": {
+                    "hdmi": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "off": "Oprit",
+                    "rgb": "Computer 1",
+                    "rgb2": "Computer 2",
+                    "vid": "Video/S-Video",
+                    "ypbr": "Componentă"
+                }
+            },
+            "ct": {
+                "name": "Temperatura culorii",
+                "state": {
+                    "cool": "Rece",
+                    "cooler": "Mai rece",
+                    "native": "Nativ",
+                    "normal": "Normal",
+                    "warm": "Cald",
+                    "warmer": "Mai cald"
+                }
+            },
+            "lampm": {
+                "name": "Mod lampă",
+                "state": {
+                    "custom": "Personalizat",
+                    "dimming": "Estompare",
+                    "dualbr": "dualbr",
+                    "dualre": "dualre",
+                    "eco": "Eco",
+                    "lnor": "Normal",
+                    "seco": "SmartEco",
+                    "seco2": "SmartEco 2",
+                    "seco3": "SmartEco 3",
+                    "single": "single",
+                    "singleeco": "singleeco"
+                }
+            },
+            "menuposition": {
+                "name": "Poziție meniu",
+                "state": {
+                    "bl": "Jos stânga",
+                    "br": "Jos dreapta",
+                    "cen": "Centru",
+                    "center": "Centru",
+                    "tl": "Sus stânga",
+                    "tr": "Sus dreapta"
+                }
+            },
+            "pp": {
+                "name": "Poziția proiectorului",
+                "state": {
+                    "fc": "Tavan față",
+                    "ft": "Masă față",
+                    "rc": "Tavan spate",
+                    "re": "Masă spate"
+                }
+            },
+            "rr": {
+                "name": "Receptor telecomandă",
+                "state": {
+                    "f": "Față",
+                    "fr": "Față + spate",
+                    "off": "Oprit",
+                    "on": "Pornit",
+                    "r": "Spate",
+                    "t": "Sus",
+                    "tf": "Sus + față",
+                    "tr": "Sus + spate"
+                }
+            }
+        },
+        "sensor": {
+            "ltim": {
+                "name": "Timp lampă"
+            },
+            "ltim1": {
+                "name": "Timp lampă 1"
+            },
+            "ltim2": {
+                "name": "Timp lampă 2"
+            }
+        },
+        "switch": {
+            "amxdd": {
+                "name": "AMX Device Discovery"
+            },
+            "autopower": {
+                "name": "Pornire la semnal"
+            },
+            "bc": {
+                "name": "Brilliant Color"
+            },
+            "blank": {
+                "name": "Ecran gol"
+            },
+            "broadcasting": {
+                "name": "Difuzare"
+            },
+            "directpower": {
+                "name": "Pornire directă"
+            },
+            "freeze": {
+                "name": "Înghețare imagine"
+            },
+            "highaltitude": {
+                "name": "Mod altitudine mare"
+            },
+            "ins": {
+                "name": "Pornire instantanee"
+            },
+            "led": {
+                "name": "Indicator LED"
+            },
+            "lpsaver": {
+                "name": "Mod economisire lampă"
+            },
+            "prjlogincode": {
+                "name": "Cod de autentificare pentru proiecție"
+            },
+            "qas": {
+                "name": "Căutare automată rapidă"
+            },
+            "standbymic": {
+                "name": "Setări standby: microfon"
+            },
+            "standbymnt": {
+                "name": "Setări standby: ieșire monitor"
+            },
+            "standbynet": {
+                "name": "Setări standby: rețea"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "interval": "Interval"
+                },
+                "data_description": {}
+            }
+        }
+    }
+}

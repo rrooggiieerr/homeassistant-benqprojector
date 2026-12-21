@@ -1,0 +1,344 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Eininga er allereie konfigurert",
+            "reconfigure_successful": "Rekonfigureringa var vellukka"
+        },
+        "error": {
+            "cannot_connect": "Klarte ikkje å kople til",
+            "cannot_detect_model_when_off": "Projektormodellen kan ikkje oppdagast når projektoren er slått av. Slå på projektoren og prøv igjen.",
+            "nonexisting_serial_port": "Den serielle porten finst ikkje",
+            "not_same_device": "Dette er ein annan projektor enn den konfigurerte",
+            "unknown": "Uventa feil"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "baud_rate": "Baudrate",
+                    "serial_port": "Seriell port"
+                },
+                "data_description": {
+                    "baud_rate": "Den konfigurerte baudraten til projektoren.",
+                    "serial_port": "Den serielle porten BenQ-projektoren er kopla til."
+                },
+                "description": "Eg har lagt ned mykje tid og arbeid i å utvikle og halde ved like denne integrasjonen. Om du synest han er nyttig, kan du vurdere å støtte den vidare utviklinga ved å [sponse meg på GitHub]({github_sponsors_url}) eller [spandere ein kaffi på meg ☕️]({buymeacoffee_url}).\n\nStøtta di blir sett stor pris på og hjelper meg å halde motivasjonen oppe for å halde fram med å utvikle og halde ved like denne integrasjonen!",
+                "title": "Konfigurer {title} på nytt"
+            },
+            "user": {
+                "data": {
+                    "baud_rate": "Baudrate",
+                    "serial_port": "Seriell port"
+                },
+                "data_description": {
+                    "baud_rate": "Den konfigurerte baudraten til projektoren.",
+                    "serial_port": "Den serielle porten BenQ-projektoren er kopla til."
+                },
+                "description": "Nokre projektorar kan ikkje oppdagast når dei er slått av. Viss projektoren er slått av, slå han på og prøv igjen.\n\nEg har lagt ned mykje tid og arbeid i å utvikle og halde ved like denne integrasjonen. Om du synest han er nyttig, kan du vurdere å støtte den vidare utviklinga ved å [sponse meg på GitHub]({github_sponsors_url}) eller [spandere ein kaffi på meg ☕️]({buymeacoffee_url}).\n\nStøtta di blir sett stor pris på og hjelper meg å halde motivasjonen oppe for å halde fram med å utvikle og halde ved like denne integrasjonen!",
+                "title": "BenQ-projektor"
+            }
+        }
+    },
+    "entity": {
+        "media_player": {
+            "projector": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "dp": "DisplayPort",
+                            "dvia": "DVI-A",
+                            "dvid": "DVI-D",
+                            "hdbaset": "HDBaseT",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "network": "Nettverk",
+                            "rgb": "Datamaskin",
+                            "rgb1": "Datamaskin 1",
+                            "rgb2": "Datamaskin 2",
+                            "rgb3": "Datamaskin 3",
+                            "sdi": "3G-SDI",
+                            "smartsystem": "Smart System",
+                            "svid": "S-Video",
+                            "usbdisplay": "USB-skjerm",
+                            "usbreader": "USB-lesar",
+                            "vid": "Kompositt",
+                            "wireless": "Trådlaus",
+                            "ypbr": "Komponent",
+                            "ypbr1": "Komponent 1",
+                            "ypbr2": "Komponent 2"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "bgain": {
+                "name": "Blå forsterking"
+            },
+            "boffset": {
+                "name": "Blå forskyving"
+            },
+            "bri": {
+                "name": "Lysstyrke"
+            },
+            "color": {
+                "name": "Farge"
+            },
+            "con": {
+                "name": "Kontrast"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "ggain": {
+                "name": "Grøn forsterking"
+            },
+            "goffset": {
+                "name": "Grøn forskyving"
+            },
+            "hdrbri": {
+                "name": "HDR-lysstyrke"
+            },
+            "hkeystone": {
+                "name": "Horisontal trapeskorrigering"
+            },
+            "keyst": {
+                "name": "Trapeskorrigering"
+            },
+            "micvol": {
+                "name": "Mikrofonvolum"
+            },
+            "rgain": {
+                "name": "Raud forsterking"
+            },
+            "roffset": {
+                "name": "Raud forskyving"
+            },
+            "sharp": {
+                "name": "Skarpleik"
+            },
+            "vkeystone": {
+                "name": "Vertikal trapeskorrigering"
+            }
+        },
+        "select": {
+            "3d": {
+                "name": "3D-synkronisering",
+                "state": {
+                    "2d3d": "2D til 3D",
+                    "auto": "Automatisk",
+                    "da": "Invertering av",
+                    "fp": "Frame Packing",
+                    "fs": "Sync Frame Sequential",
+                    "iv": "Inverter",
+                    "nvidia": "NVIDIA",
+                    "off": "Av",
+                    "sbs": "Side by Side",
+                    "tb": "Sync Top Bottom"
+                }
+            },
+            "appmod": {
+                "name": "Biletmodus",
+                "state": {
+                    "aicine": "AI Cinema",
+                    "bright": "Lys",
+                    "brightcine": "Bright Cinema",
+                    "cine": "Kino/Rec.709",
+                    "d_cinema": "D. Cinema",
+                    "dci_p3": "DCI-P3 mode/D. Cinema",
+                    "dicom": "DICOM",
+                    "dynamic": "Dynamisk",
+                    "filmmaker": "FilmMaker",
+                    "filmmakerhdr": "FilmMaker HDR",
+                    "football": "Fotball",
+                    "footballbt": "Fotball lys",
+                    "game": "Spel",
+                    "hdr": "HDR10",
+                    "hdr10": "HDR10",
+                    "hdraicine": "HDR AI Cinema",
+                    "hdrplus": "HDR+",
+                    "hlg": "HLG",
+                    "infographic": "Infografikk",
+                    "isfday": "ISF Day",
+                    "isfnight": "ISF Night",
+                    "livingroom": "Stove",
+                    "preset": "Presentasjon",
+                    "silence": "Stille",
+                    "sport": "Sport",
+                    "srgb": "sRGB",
+                    "std": "Standard/Livleg",
+                    "threed": "3D",
+                    "thx": "THX",
+                    "user1": "Brukar 1",
+                    "user2": "Brukar 2",
+                    "user3": "Brukar 3",
+                    "vivid": "Livleg"
+                }
+            },
+            "asp": {
+                "name": "Biletformat",
+                "state": {
+                    "2_35": "2.35:1",
+                    "2_4": "2.4:1",
+                    "2_4_1": "2.4:1",
+                    "4_3": "4:3",
+                    "16_10": "16:10",
+                    "16_6": "16:6",
+                    "16_9": "16:9",
+                    "anam": "Anamorf",
+                    "anam16_9": "Anamorf 16:9",
+                    "anam2_35": "Anamorf 2.35:1",
+                    "auto": "Automatisk",
+                    "lbox": "Letterbox",
+                    "real": "Reell",
+                    "wide": "Brei"
+                }
+            },
+            "audiosour": {
+                "name": "Lydkjelde",
+                "state": {
+                    "hdmi": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "off": "Av",
+                    "rgb": "Datamaskin 1",
+                    "rgb2": "Datamaskin 2",
+                    "vid": "Video/S-Video",
+                    "ypbr": "Komponent"
+                }
+            },
+            "ct": {
+                "name": "Fargetemperatur",
+                "state": {
+                    "cool": "Kjølig",
+                    "cooler": "Kjøligare",
+                    "native": "Opphavleg",
+                    "normal": "Normal",
+                    "warm": "Varm",
+                    "warmer": "Varmare"
+                }
+            },
+            "lampm": {
+                "name": "Lampemodus",
+                "state": {
+                    "custom": "Tilpassa",
+                    "dimming": "Dimming",
+                    "dualbr": "dualbr",
+                    "dualre": "dualre",
+                    "eco": "Øko",
+                    "lnor": "Normal",
+                    "seco": "SmartEco",
+                    "seco2": "SmartEco 2",
+                    "seco3": "SmartEco 3",
+                    "single": "single",
+                    "singleeco": "singleeco"
+                }
+            },
+            "menuposition": {
+                "name": "Menyplassering",
+                "state": {
+                    "bl": "Nede til venstre",
+                    "br": "Nede til høgre",
+                    "cen": "Midten",
+                    "center": "Midten",
+                    "tl": "Oppe til venstre",
+                    "tr": "Oppe til høgre"
+                }
+            },
+            "pp": {
+                "name": "Projektorplassering",
+                "state": {
+                    "fc": "Tak framme",
+                    "ft": "Bord framme",
+                    "rc": "Tak bak",
+                    "re": "Bord bak"
+                }
+            },
+            "rr": {
+                "name": "Fjernkontrollmottakar",
+                "state": {
+                    "f": "Framme",
+                    "fr": "Framme + bak",
+                    "off": "Av",
+                    "on": "På",
+                    "r": "Bak",
+                    "t": "Topp",
+                    "tf": "Topp + framme",
+                    "tr": "Topp + bak"
+                }
+            }
+        },
+        "sensor": {
+            "ltim": {
+                "name": "Lampetid"
+            },
+            "ltim1": {
+                "name": "Lampe 1-tid"
+            },
+            "ltim2": {
+                "name": "Lampe 2-tid"
+            }
+        },
+        "switch": {
+            "amxdd": {
+                "name": "AMX Device Discovery"
+            },
+            "autopower": {
+                "name": "Slå på ved signal"
+            },
+            "bc": {
+                "name": "Brilliant Color"
+            },
+            "blank": {
+                "name": "Tom skjerm"
+            },
+            "broadcasting": {
+                "name": "Kringkasting"
+            },
+            "directpower": {
+                "name": "Direkte påslåing"
+            },
+            "freeze": {
+                "name": "Frys bilete"
+            },
+            "highaltitude": {
+                "name": "Modus for stor høgd"
+            },
+            "ins": {
+                "name": "Augneblikkeleg påslåing"
+            },
+            "led": {
+                "name": "LED-indikator"
+            },
+            "lpsaver": {
+                "name": "Lampesparemodus"
+            },
+            "prjlogincode": {
+                "name": "Påloggingskode for projeksjon"
+            },
+            "qas": {
+                "name": "Rask automatisk søk"
+            },
+            "standbymic": {
+                "name": "Kvileinnstillingar mikrofon"
+            },
+            "standbymnt": {
+                "name": "Kvileinnstillingar skjermutgang"
+            },
+            "standbynet": {
+                "name": "Kvileinnstillingar nettverk"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "interval": "Intervall"
+                },
+                "data_description": {}
+            }
+        }
+    }
+}

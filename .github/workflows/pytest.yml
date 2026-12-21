@@ -17,6 +17,9 @@ jobs:
         # minimum: the Home Assistant version in hacs.json, latest: the newest release
         home-assistant: ["minimum", "latest"]
     timeout-minutes: 5
+    env:
+      # minimum or latest, also read by the translation test
+      HOME_ASSISTANT: ${{ matrix.home-assistant }}
 
     steps:
       - uses: actions/checkout@v7

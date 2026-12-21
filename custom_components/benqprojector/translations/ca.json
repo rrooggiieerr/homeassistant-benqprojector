@@ -1,0 +1,344 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "El dispositiu ja està configurat",
+            "reconfigure_successful": "La reconfiguració s'ha completat correctament"
+        },
+        "error": {
+            "cannot_connect": "Ha fallat la connexió",
+            "cannot_detect_model_when_off": "No es pot detectar el model del projector si està apagat. Engega el projector i torna-ho a provar.",
+            "nonexisting_serial_port": "El port sèrie no existeix",
+            "not_same_device": "Aquest és un projector diferent del configurat",
+            "unknown": "Error inesperat"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "baud_rate": "Velocitat en bauds",
+                    "serial_port": "Port sèrie"
+                },
+                "data_description": {
+                    "baud_rate": "La velocitat en bauds configurada del projector.",
+                    "serial_port": "El port sèrie al qual està connectat el projector BenQ."
+                },
+                "description": "He dedicat molt de temps i esforç a desenvolupar i mantenir aquesta integració. Si et resulta útil, considera donar suport al seu desenvolupament [patrocinant-me a GitHub]({github_sponsors_url}) o [convidant-me a un cafè ☕️]({buymeacoffee_url}).\n\nAgraeixo molt el teu suport, que m'ajuda a mantenir la motivació per continuar desenvolupant i mantenint aquesta integració!",
+                "title": "Reconfigura {title}"
+            },
+            "user": {
+                "data": {
+                    "baud_rate": "Velocitat en bauds",
+                    "serial_port": "Port sèrie"
+                },
+                "data_description": {
+                    "baud_rate": "La velocitat en bauds configurada del projector.",
+                    "serial_port": "El port sèrie al qual està connectat el projector BenQ."
+                },
+                "description": "Alguns projectors no es poden detectar quan estan apagats. Si el projector està apagat, engega'l i torna-ho a provar.\n\nHe dedicat molt de temps i esforç a desenvolupar i mantenir aquesta integració. Si et resulta útil, considera donar suport al seu desenvolupament [patrocinant-me a GitHub]({github_sponsors_url}) o [convidant-me a un cafè ☕️]({buymeacoffee_url}).\n\nAgraeixo molt el teu suport, que m'ajuda a mantenir la motivació per continuar desenvolupant i mantenint aquesta integració!",
+                "title": "Projector BenQ"
+            }
+        }
+    },
+    "entity": {
+        "media_player": {
+            "projector": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "dp": "DisplayPort",
+                            "dvia": "DVI-A",
+                            "dvid": "DVI-D",
+                            "hdbaset": "HDBaseT",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "network": "Xarxa",
+                            "rgb": "Ordinador",
+                            "rgb1": "Ordinador 1",
+                            "rgb2": "Ordinador 2",
+                            "rgb3": "Ordinador 3",
+                            "sdi": "3G-SDI",
+                            "smartsystem": "Smart System",
+                            "svid": "S-Video",
+                            "usbdisplay": "Pantalla USB",
+                            "usbreader": "Lector USB",
+                            "vid": "Compost",
+                            "wireless": "Sense fil",
+                            "ypbr": "Components",
+                            "ypbr1": "Components 1",
+                            "ypbr2": "Components 2"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "bgain": {
+                "name": "Guany de blau"
+            },
+            "boffset": {
+                "name": "Desplaçament de blau"
+            },
+            "bri": {
+                "name": "Brillantor"
+            },
+            "color": {
+                "name": "Color"
+            },
+            "con": {
+                "name": "Contrast"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "ggain": {
+                "name": "Guany de verd"
+            },
+            "goffset": {
+                "name": "Desplaçament de verd"
+            },
+            "hdrbri": {
+                "name": "Brillantor HDR"
+            },
+            "hkeystone": {
+                "name": "Correcció trapezoïdal horitzontal"
+            },
+            "keyst": {
+                "name": "Correcció trapezoïdal"
+            },
+            "micvol": {
+                "name": "Volum del micròfon"
+            },
+            "rgain": {
+                "name": "Guany de vermell"
+            },
+            "roffset": {
+                "name": "Desplaçament de vermell"
+            },
+            "sharp": {
+                "name": "Nitidesa"
+            },
+            "vkeystone": {
+                "name": "Correcció trapezoïdal vertical"
+            }
+        },
+        "select": {
+            "3d": {
+                "name": "Sincronització 3D",
+                "state": {
+                    "2d3d": "2D a 3D",
+                    "auto": "Auto",
+                    "da": "Inversió desactivada",
+                    "fp": "Frame Packing",
+                    "fs": "Sync Frame Sequential",
+                    "iv": "Inversió",
+                    "nvidia": "NVIDIA",
+                    "off": "OFF",
+                    "sbs": "Side by Side",
+                    "tb": "Sync Top Bottom"
+                }
+            },
+            "appmod": {
+                "name": "Mode d'imatge",
+                "state": {
+                    "aicine": "AI Cinema",
+                    "bright": "Brillant",
+                    "brightcine": "Bright Cinema",
+                    "cine": "Cinema/Rec.709",
+                    "d_cinema": "D. Cinema",
+                    "dci_p3": "DCI-P3 mode/D. Cinema",
+                    "dicom": "DICOM",
+                    "dynamic": "Dinàmic",
+                    "filmmaker": "FilmMaker",
+                    "filmmakerhdr": "FilmMaker HDR",
+                    "football": "Futbol",
+                    "footballbt": "Futbol brillant",
+                    "game": "Joc",
+                    "hdr": "HDR10",
+                    "hdr10": "HDR10",
+                    "hdraicine": "HDR AI Cinema",
+                    "hdrplus": "HDR+",
+                    "hlg": "HLG",
+                    "infographic": "Infografia",
+                    "isfday": "ISF Day",
+                    "isfnight": "ISF Night",
+                    "livingroom": "Sala d'estar",
+                    "preset": "Presentació",
+                    "silence": "Silenci",
+                    "sport": "Esport",
+                    "srgb": "sRGB",
+                    "std": "Estàndard/Viu",
+                    "threed": "3D",
+                    "thx": "THX",
+                    "user1": "Usuari 1",
+                    "user2": "Usuari 2",
+                    "user3": "Usuari 3",
+                    "vivid": "Viu"
+                }
+            },
+            "asp": {
+                "name": "Relació d'aspecte",
+                "state": {
+                    "2_35": "2.35:1",
+                    "2_4": "2.4:1",
+                    "2_4_1": "2.4:1",
+                    "4_3": "4:3",
+                    "16_10": "16:10",
+                    "16_6": "16:6",
+                    "16_9": "16:9",
+                    "anam": "Anamòrfic",
+                    "anam16_9": "Anamòrfic 16:9",
+                    "anam2_35": "Anamòrfic 2.35:1",
+                    "auto": "Auto",
+                    "lbox": "Letterbox",
+                    "real": "Real",
+                    "wide": "Ample"
+                }
+            },
+            "audiosour": {
+                "name": "Font d'àudio",
+                "state": {
+                    "hdmi": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "off": "OFF",
+                    "rgb": "Ordinador 1",
+                    "rgb2": "Ordinador 2",
+                    "vid": "Vídeo/S-Video",
+                    "ypbr": "Components"
+                }
+            },
+            "ct": {
+                "name": "Temperatura de color",
+                "state": {
+                    "cool": "Fred",
+                    "cooler": "Més fred",
+                    "native": "Natiu",
+                    "normal": "Normal",
+                    "warm": "Càlid",
+                    "warmer": "Més càlid"
+                }
+            },
+            "lampm": {
+                "name": "Mode de làmpada",
+                "state": {
+                    "custom": "Personalitzat",
+                    "dimming": "Atenuació",
+                    "dualbr": "dualbr",
+                    "dualre": "dualre",
+                    "eco": "Econòmic",
+                    "lnor": "Normal",
+                    "seco": "SmartEco",
+                    "seco2": "SmartEco 2",
+                    "seco3": "SmartEco 3",
+                    "single": "single",
+                    "singleeco": "singleeco"
+                }
+            },
+            "menuposition": {
+                "name": "Posició del menú",
+                "state": {
+                    "bl": "A baix a l'esquerra",
+                    "br": "A baix a la dreta",
+                    "cen": "Centre",
+                    "center": "Centre",
+                    "tl": "A dalt a l'esquerra",
+                    "tr": "A dalt a la dreta"
+                }
+            },
+            "pp": {
+                "name": "Posició del projector",
+                "state": {
+                    "fc": "Sostre davant",
+                    "ft": "Taula davant",
+                    "rc": "Sostre darrere",
+                    "re": "Taula darrere"
+                }
+            },
+            "rr": {
+                "name": "Receptor del comandament",
+                "state": {
+                    "f": "Davant",
+                    "fr": "Davant + darrere",
+                    "off": "OFF",
+                    "on": "ON",
+                    "r": "Darrere",
+                    "t": "A dalt",
+                    "tf": "A dalt + davant",
+                    "tr": "A dalt + darrere"
+                }
+            }
+        },
+        "sensor": {
+            "ltim": {
+                "name": "Temps de la làmpada"
+            },
+            "ltim1": {
+                "name": "Temps de la làmpada 1"
+            },
+            "ltim2": {
+                "name": "Temps de la làmpada 2"
+            }
+        },
+        "switch": {
+            "amxdd": {
+                "name": "AMX Device Discovery"
+            },
+            "autopower": {
+                "name": "Encesa per senyal"
+            },
+            "bc": {
+                "name": "Brilliant Color"
+            },
+            "blank": {
+                "name": "Pantalla en blanc"
+            },
+            "broadcasting": {
+                "name": "Difusió"
+            },
+            "directpower": {
+                "name": "Encesa directa"
+            },
+            "freeze": {
+                "name": "Congelar imatge"
+            },
+            "highaltitude": {
+                "name": "Mode d'altitud elevada"
+            },
+            "ins": {
+                "name": "Encesa instantània"
+            },
+            "led": {
+                "name": "Indicador LED"
+            },
+            "lpsaver": {
+                "name": "Mode d'estalvi de làmpada"
+            },
+            "prjlogincode": {
+                "name": "Codi d'inici de sessió de projecció"
+            },
+            "qas": {
+                "name": "Cerca automàtica ràpida"
+            },
+            "standbymic": {
+                "name": "Configuració en espera: micròfon"
+            },
+            "standbymnt": {
+                "name": "Configuració en espera: sortida de monitor"
+            },
+            "standbynet": {
+                "name": "Configuració en espera: xarxa"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "interval": "Interval"
+                },
+                "data_description": {}
+            }
+        }
+    }
+}

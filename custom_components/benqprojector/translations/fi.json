@@ -1,0 +1,344 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Laite on jo määritetty",
+            "reconfigure_successful": "Uudelleenmääritys onnistui"
+        },
+        "error": {
+            "cannot_connect": "Yhteyden muodostaminen epäonnistui",
+            "cannot_detect_model_when_off": "Projektorin mallia ei voi tunnistaa, kun projektori on sammutettu. Käynnistä projektori ja yritä uudelleen.",
+            "nonexisting_serial_port": "Sarjaporttia ei ole olemassa",
+            "not_same_device": "Tämä on eri projektori kuin määritetty",
+            "unknown": "Odottamaton virhe"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "baud_rate": "Baudinopeus",
+                    "serial_port": "Sarjaportti"
+                },
+                "data_description": {
+                    "baud_rate": "Projektorin määritetty baudinopeus.",
+                    "serial_port": "Sarjaportti, johon BenQ-projektori on liitetty."
+                },
+                "description": "Olen käyttänyt paljon aikaa ja vaivaa tämän integraation kehittämiseen ja ylläpitoon. Jos koet sen hyödylliseksi, harkitse sen jatkokehityksen tukemista [sponsoroimalla minua GitHubissa]({github_sponsors_url}) tai [tarjoamalla minulle kahvin ☕️]({buymeacoffee_url}).\n\nArvostan tukeasi suuresti, ja se auttaa minua pysymään motivoituneena jatkamaan tämän integraation kehittämistä ja ylläpitoa!",
+                "title": "Määritä {title} uudelleen"
+            },
+            "user": {
+                "data": {
+                    "baud_rate": "Baudinopeus",
+                    "serial_port": "Sarjaportti"
+                },
+                "data_description": {
+                    "baud_rate": "Projektorin määritetty baudinopeus.",
+                    "serial_port": "Sarjaportti, johon BenQ-projektori on liitetty."
+                },
+                "description": "Joitakin projektoreita ei voi tunnistaa, kun ne ovat sammutettuina. Jos projektori on nyt sammutettu, käynnistä se ja yritä uudelleen.\n\nOlen käyttänyt paljon aikaa ja vaivaa tämän integraation kehittämiseen ja ylläpitoon. Jos koet sen hyödylliseksi, harkitse sen jatkokehityksen tukemista [sponsoroimalla minua GitHubissa]({github_sponsors_url}) tai [tarjoamalla minulle kahvin ☕️]({buymeacoffee_url}).\n\nArvostan tukeasi suuresti, ja se auttaa minua pysymään motivoituneena jatkamaan tämän integraation kehittämistä ja ylläpitoa!",
+                "title": "BenQ-projektori"
+            }
+        }
+    },
+    "entity": {
+        "media_player": {
+            "projector": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "dp": "DisplayPort",
+                            "dvia": "DVI-A",
+                            "dvid": "DVI-D",
+                            "hdbaset": "HDBaseT",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "network": "Verkko",
+                            "rgb": "Tietokone",
+                            "rgb1": "Tietokone 1",
+                            "rgb2": "Tietokone 2",
+                            "rgb3": "Tietokone 3",
+                            "sdi": "3G-SDI",
+                            "smartsystem": "Smart System",
+                            "svid": "S-Video",
+                            "usbdisplay": "USB-näyttö",
+                            "usbreader": "USB-lukija",
+                            "vid": "Komposiitti",
+                            "wireless": "Langaton",
+                            "ypbr": "Komponentti",
+                            "ypbr1": "Komponentti 1",
+                            "ypbr2": "Komponentti 2"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "bgain": {
+                "name": "Sinisen vahvistus"
+            },
+            "boffset": {
+                "name": "Sinisen siirtymä"
+            },
+            "bri": {
+                "name": "Kirkkaus"
+            },
+            "color": {
+                "name": "Väri"
+            },
+            "con": {
+                "name": "Kontrasti"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "ggain": {
+                "name": "Vihreän vahvistus"
+            },
+            "goffset": {
+                "name": "Vihreän siirtymä"
+            },
+            "hdrbri": {
+                "name": "HDR-kirkkaus"
+            },
+            "hkeystone": {
+                "name": "Vaakasuora trapetsikorjaus"
+            },
+            "keyst": {
+                "name": "Trapetsikorjaus"
+            },
+            "micvol": {
+                "name": "Mikrofonin äänenvoimakkuus"
+            },
+            "rgain": {
+                "name": "Punaisen vahvistus"
+            },
+            "roffset": {
+                "name": "Punaisen siirtymä"
+            },
+            "sharp": {
+                "name": "Terävyys"
+            },
+            "vkeystone": {
+                "name": "Pystysuora trapetsikorjaus"
+            }
+        },
+        "select": {
+            "3d": {
+                "name": "3D-synkronointi",
+                "state": {
+                    "2d3d": "2D:stä 3D:ksi",
+                    "auto": "Automaattinen",
+                    "da": "Kääntö pois",
+                    "fp": "Frame Packing",
+                    "fs": "Sync Frame Sequential",
+                    "iv": "Käännä",
+                    "nvidia": "NVIDIA",
+                    "off": "Pois",
+                    "sbs": "Side by Side",
+                    "tb": "Sync Top Bottom"
+                }
+            },
+            "appmod": {
+                "name": "Kuvatila",
+                "state": {
+                    "aicine": "AI Cinema",
+                    "bright": "Kirkas",
+                    "brightcine": "Bright Cinema",
+                    "cine": "Elokuva/Rec.709",
+                    "d_cinema": "D. Cinema",
+                    "dci_p3": "DCI-P3 mode/D. Cinema",
+                    "dicom": "DICOM",
+                    "dynamic": "Dynaaminen",
+                    "filmmaker": "FilmMaker",
+                    "filmmakerhdr": "FilmMaker HDR",
+                    "football": "Jalkapallo",
+                    "footballbt": "Jalkapallo kirkas",
+                    "game": "Peli",
+                    "hdr": "HDR10",
+                    "hdr10": "HDR10",
+                    "hdraicine": "HDR AI Cinema",
+                    "hdrplus": "HDR+",
+                    "hlg": "HLG",
+                    "infographic": "Infografiikka",
+                    "isfday": "ISF Day",
+                    "isfnight": "ISF Night",
+                    "livingroom": "Olohuone",
+                    "preset": "Esitys",
+                    "silence": "Hiljainen",
+                    "sport": "Urheilu",
+                    "srgb": "sRGB",
+                    "std": "Vakio/Eloisa",
+                    "threed": "3D",
+                    "thx": "THX",
+                    "user1": "Käyttäjä 1",
+                    "user2": "Käyttäjä 2",
+                    "user3": "Käyttäjä 3",
+                    "vivid": "Eloisa"
+                }
+            },
+            "asp": {
+                "name": "Kuvasuhde",
+                "state": {
+                    "2_35": "2.35:1",
+                    "2_4": "2.4:1",
+                    "2_4_1": "2.4:1",
+                    "4_3": "4:3",
+                    "16_10": "16:10",
+                    "16_6": "16:6",
+                    "16_9": "16:9",
+                    "anam": "Anamorfinen",
+                    "anam16_9": "Anamorfinen 16:9",
+                    "anam2_35": "Anamorfinen 2.35:1",
+                    "auto": "Automaattinen",
+                    "lbox": "Letterbox",
+                    "real": "Todellinen",
+                    "wide": "Leveä"
+                }
+            },
+            "audiosour": {
+                "name": "Äänilähde",
+                "state": {
+                    "hdmi": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "off": "Pois",
+                    "rgb": "Tietokone 1",
+                    "rgb2": "Tietokone 2",
+                    "vid": "Video/S-Video",
+                    "ypbr": "Komponentti"
+                }
+            },
+            "ct": {
+                "name": "Värilämpötila",
+                "state": {
+                    "cool": "Viileä",
+                    "cooler": "Viileämpi",
+                    "native": "Alkuperäinen",
+                    "normal": "Normaali",
+                    "warm": "Lämmin",
+                    "warmer": "Lämpimämpi"
+                }
+            },
+            "lampm": {
+                "name": "Lampputila",
+                "state": {
+                    "custom": "Mukautettu",
+                    "dimming": "Himmennys",
+                    "dualbr": "dualbr",
+                    "dualre": "dualre",
+                    "eco": "Eko",
+                    "lnor": "Normaali",
+                    "seco": "SmartEco",
+                    "seco2": "SmartEco 2",
+                    "seco3": "SmartEco 3",
+                    "single": "single",
+                    "singleeco": "singleeco"
+                }
+            },
+            "menuposition": {
+                "name": "Valikon sijainti",
+                "state": {
+                    "bl": "Alhaalla vasemmalla",
+                    "br": "Alhaalla oikealla",
+                    "cen": "Keskellä",
+                    "center": "Keskellä",
+                    "tl": "Ylhäällä vasemmalla",
+                    "tr": "Ylhäällä oikealla"
+                }
+            },
+            "pp": {
+                "name": "Projektorin sijainti",
+                "state": {
+                    "fc": "Katto edessä",
+                    "ft": "Pöytä edessä",
+                    "rc": "Katto takana",
+                    "re": "Pöytä takana"
+                }
+            },
+            "rr": {
+                "name": "Kaukosäätimen vastaanotin",
+                "state": {
+                    "f": "Edessä",
+                    "fr": "Edessä + takana",
+                    "off": "Pois",
+                    "on": "Päällä",
+                    "r": "Takana",
+                    "t": "Ylhäällä",
+                    "tf": "Ylhäällä + edessä",
+                    "tr": "Ylhäällä + takana"
+                }
+            }
+        },
+        "sensor": {
+            "ltim": {
+                "name": "Lampun aika"
+            },
+            "ltim1": {
+                "name": "Lampun 1 aika"
+            },
+            "ltim2": {
+                "name": "Lampun 2 aika"
+            }
+        },
+        "switch": {
+            "amxdd": {
+                "name": "AMX Device Discovery"
+            },
+            "autopower": {
+                "name": "Käynnistys signaalista"
+            },
+            "bc": {
+                "name": "Brilliant Color"
+            },
+            "blank": {
+                "name": "Tyhjä näyttö"
+            },
+            "broadcasting": {
+                "name": "Lähetys"
+            },
+            "directpower": {
+                "name": "Suora käynnistys"
+            },
+            "freeze": {
+                "name": "Pysäytä kuva"
+            },
+            "highaltitude": {
+                "name": "Korkean paikan tila"
+            },
+            "ins": {
+                "name": "Pikakäynnistys"
+            },
+            "led": {
+                "name": "LED-merkkivalo"
+            },
+            "lpsaver": {
+                "name": "Lampun säästötila"
+            },
+            "prjlogincode": {
+                "name": "Projisoinnin kirjautumiskoodi"
+            },
+            "qas": {
+                "name": "Nopea automaattihaku"
+            },
+            "standbymic": {
+                "name": "Valmiustila-asetukset: mikrofoni"
+            },
+            "standbymnt": {
+                "name": "Valmiustila-asetukset: näyttölähtö"
+            },
+            "standbynet": {
+                "name": "Valmiustila-asetukset: verkko"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "interval": "Aikaväli"
+                },
+                "data_description": {}
+            }
+        }
+    }
+}

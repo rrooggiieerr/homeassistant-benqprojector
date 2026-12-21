@@ -12,3 +12,8 @@ CONF_SERIAL_PORT: Final = "serial_port"
 CONF_BAUD_RATE: Final = "baud_rate"
 CONF_INTERVAL: Final = "interval"
 CONF_DEFAULT_INTERVAL: Final = 5
+
+SPONSOR_PLACEHOLDERS = {
+    "github_sponsors_url": "https://github.com/sponsors/rrooggiieerr",
+    "buymeacoffee_url": "https://buymeacoffee.com/rrooggiieerr",
+}
