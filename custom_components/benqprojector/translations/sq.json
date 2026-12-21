@@ -1,0 +1,344 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Pajisja është konfiguruar tashmë",
+            "reconfigure_successful": "Rikonfigurimi u krye me sukses"
+        },
+        "error": {
+            "cannot_connect": "Lidhja dështoi",
+            "cannot_detect_model_when_off": "Modeli i projektorit nuk mund të zbulohet kur projektori është i fikur. Ndize projektorin dhe provo përsëri.",
+            "nonexisting_serial_port": "Porta serike nuk ekziston",
+            "not_same_device": "Ky është një projektor tjetër nga ai i konfiguruar",
+            "unknown": "Gabim i papritur"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "baud_rate": "Shpejtësia baud",
+                    "serial_port": "Porta serike"
+                },
+                "data_description": {
+                    "baud_rate": "Shpejtësia baud e konfiguruar e projektorit.",
+                    "serial_port": "Porta serike me të cilën është lidhur projektori BenQ."
+                },
+                "description": "Kam investuar shumë kohë dhe përpjekje në zhvillimin dhe mirëmbajtjen e këtij integrimi. Nëse ju duket i dobishëm, ju lutemi konsideroni ta mbështetni zhvillimin e tij të mëtejshëm duke [më sponsorizuar në GitHub]({github_sponsors_url}) ose [duke më blerë një kafe ☕️]({buymeacoffee_url}).\n\nMbështetja juaj vlerësohet shumë dhe më motivon të vazhdoj zhvillimin dhe mirëmbajtjen e këtij integrimi!",
+                "title": "Rikonfiguro {title}"
+            },
+            "user": {
+                "data": {
+                    "baud_rate": "Shpejtësia baud",
+                    "serial_port": "Porta serike"
+                },
+                "data_description": {
+                    "baud_rate": "Shpejtësia baud e konfiguruar e projektorit.",
+                    "serial_port": "Porta serike me të cilën është lidhur projektori BenQ."
+                },
+                "description": "Disa projektorë nuk mund të zbulohen kur janë të fikur. Nëse projektori është i fikur tani, ndize dhe provo përsëri.\n\nKam investuar shumë kohë dhe përpjekje në zhvillimin dhe mirëmbajtjen e këtij integrimi. Nëse ju duket i dobishëm, ju lutemi konsideroni ta mbështetni zhvillimin e tij të mëtejshëm duke [më sponsorizuar në GitHub]({github_sponsors_url}) ose [duke më blerë një kafe ☕️]({buymeacoffee_url}).\n\nMbështetja juaj vlerësohet shumë dhe më motivon të vazhdoj zhvillimin dhe mirëmbajtjen e këtij integrimi!",
+                "title": "Projektor BenQ"
+            }
+        }
+    },
+    "entity": {
+        "media_player": {
+            "projector": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "dp": "DisplayPort",
+                            "dvia": "DVI-A",
+                            "dvid": "DVI-D",
+                            "hdbaset": "HDBaseT",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "network": "Rrjeti",
+                            "rgb": "Kompjuter",
+                            "rgb1": "Kompjuter 1",
+                            "rgb2": "Kompjuter 2",
+                            "rgb3": "Kompjuter 3",
+                            "sdi": "3G-SDI",
+                            "smartsystem": "Smart System",
+                            "svid": "S-Video",
+                            "usbdisplay": "Ekran USB",
+                            "usbreader": "Lexues USB",
+                            "vid": "Kompozit",
+                            "wireless": "Pa tel",
+                            "ypbr": "Komponent",
+                            "ypbr1": "Komponent 1",
+                            "ypbr2": "Komponent 2"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "bgain": {
+                "name": "Përforcimi i blusë"
+            },
+            "boffset": {
+                "name": "Zhvendosja e blusë"
+            },
+            "bri": {
+                "name": "Ndriçimi"
+            },
+            "color": {
+                "name": "Ngjyra"
+            },
+            "con": {
+                "name": "Kontrasti"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "ggain": {
+                "name": "Përforcimi i gjelbrit"
+            },
+            "goffset": {
+                "name": "Zhvendosja e gjelbrit"
+            },
+            "hdrbri": {
+                "name": "Ndriçimi HDR"
+            },
+            "hkeystone": {
+                "name": "Korrigjimi horizontal i trapezit"
+            },
+            "keyst": {
+                "name": "Korrigjimi i trapezit"
+            },
+            "micvol": {
+                "name": "Volumi i mikrofonit"
+            },
+            "rgain": {
+                "name": "Përforcimi i të kuqes"
+            },
+            "roffset": {
+                "name": "Zhvendosja e të kuqes"
+            },
+            "sharp": {
+                "name": "Mprehtësia"
+            },
+            "vkeystone": {
+                "name": "Korrigjimi vertikal i trapezit"
+            }
+        },
+        "select": {
+            "3d": {
+                "name": "Sinkronizim 3D",
+                "state": {
+                    "2d3d": "2D në 3D",
+                    "auto": "Automatik",
+                    "da": "Përmbysja joaktive",
+                    "fp": "Frame Packing",
+                    "fs": "Sync Frame Sequential",
+                    "iv": "Përmbys",
+                    "nvidia": "NVIDIA",
+                    "off": "Fikur",
+                    "sbs": "Side by Side",
+                    "tb": "Sync Top Bottom"
+                }
+            },
+            "appmod": {
+                "name": "Modaliteti i figurës",
+                "state": {
+                    "aicine": "AI Cinema",
+                    "bright": "I ndritshëm",
+                    "brightcine": "Bright Cinema",
+                    "cine": "Kinema/Rec.709",
+                    "d_cinema": "D. Cinema",
+                    "dci_p3": "DCI-P3 mode/D. Cinema",
+                    "dicom": "DICOM",
+                    "dynamic": "Dinamik",
+                    "filmmaker": "FilmMaker",
+                    "filmmakerhdr": "FilmMaker HDR",
+                    "football": "Futboll",
+                    "footballbt": "Futboll i ndritshëm",
+                    "game": "Lojë",
+                    "hdr": "HDR10",
+                    "hdr10": "HDR10",
+                    "hdraicine": "HDR AI Cinema",
+                    "hdrplus": "HDR+",
+                    "hlg": "HLG",
+                    "infographic": "Infografikë",
+                    "isfday": "ISF Day",
+                    "isfnight": "ISF Night",
+                    "livingroom": "Dhomë ndenjeje",
+                    "preset": "Prezantim",
+                    "silence": "I heshtur",
+                    "sport": "Sport",
+                    "srgb": "sRGB",
+                    "std": "Standard/I gjallë",
+                    "threed": "3D",
+                    "thx": "THX",
+                    "user1": "Përdoruesi 1",
+                    "user2": "Përdoruesi 2",
+                    "user3": "Përdoruesi 3",
+                    "vivid": "I gjallë"
+                }
+            },
+            "asp": {
+                "name": "Raporti i pamjes",
+                "state": {
+                    "2_35": "2.35:1",
+                    "2_4": "2.4:1",
+                    "2_4_1": "2.4:1",
+                    "4_3": "4:3",
+                    "16_10": "16:10",
+                    "16_6": "16:6",
+                    "16_9": "16:9",
+                    "anam": "Anamorfik",
+                    "anam16_9": "Anamorfik 16:9",
+                    "anam2_35": "Anamorfik 2.35:1",
+                    "auto": "Automatik",
+                    "lbox": "Letterbox",
+                    "real": "Real",
+                    "wide": "I gjerë"
+                }
+            },
+            "audiosour": {
+                "name": "Burimi i audios",
+                "state": {
+                    "hdmi": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "off": "Fikur",
+                    "rgb": "Kompjuter 1",
+                    "rgb2": "Kompjuter 2",
+                    "vid": "Video/S-Video",
+                    "ypbr": "Komponent"
+                }
+            },
+            "ct": {
+                "name": "Temperatura e ngjyrës",
+                "state": {
+                    "cool": "I ftohtë",
+                    "cooler": "Më i ftohtë",
+                    "native": "Origjinal",
+                    "normal": "Normal",
+                    "warm": "I ngrohtë",
+                    "warmer": "Më i ngrohtë"
+                }
+            },
+            "lampm": {
+                "name": "Modaliteti i llambës",
+                "state": {
+                    "custom": "I personalizuar",
+                    "dimming": "Zbehje",
+                    "dualbr": "dualbr",
+                    "dualre": "dualre",
+                    "eco": "Eko",
+                    "lnor": "Normal",
+                    "seco": "SmartEco",
+                    "seco2": "SmartEco 2",
+                    "seco3": "SmartEco 3",
+                    "single": "single",
+                    "singleeco": "singleeco"
+                }
+            },
+            "menuposition": {
+                "name": "Pozicioni i menysë",
+                "state": {
+                    "bl": "Poshtë majtas",
+                    "br": "Poshtë djathtas",
+                    "cen": "Qendër",
+                    "center": "Qendër",
+                    "tl": "Lart majtas",
+                    "tr": "Lart djathtas"
+                }
+            },
+            "pp": {
+                "name": "Pozicioni i projektorit",
+                "state": {
+                    "fc": "Tavan para",
+                    "ft": "Tavolinë para",
+                    "rc": "Tavan pas",
+                    "re": "Tavolinë pas"
+                }
+            },
+            "rr": {
+                "name": "Marrësi i telekomandës",
+                "state": {
+                    "f": "Para",
+                    "fr": "Para + pas",
+                    "off": "Fikur",
+                    "on": "Ndezur",
+                    "r": "Pas",
+                    "t": "Lart",
+                    "tf": "Lart + para",
+                    "tr": "Lart + pas"
+                }
+            }
+        },
+        "sensor": {
+            "ltim": {
+                "name": "Koha e llambës"
+            },
+            "ltim1": {
+                "name": "Koha e llambës 1"
+            },
+            "ltim2": {
+                "name": "Koha e llambës 2"
+            }
+        },
+        "switch": {
+            "amxdd": {
+                "name": "AMX Device Discovery"
+            },
+            "autopower": {
+                "name": "Ndezje me sinjal"
+            },
+            "bc": {
+                "name": "Brilliant Color"
+            },
+            "blank": {
+                "name": "Ekran bosh"
+            },
+            "broadcasting": {
+                "name": "Transmetimi"
+            },
+            "directpower": {
+                "name": "Ndezje e drejtpërdrejtë"
+            },
+            "freeze": {
+                "name": "Ngrij imazhin"
+            },
+            "highaltitude": {
+                "name": "Modaliteti i lartësisë së madhe"
+            },
+            "ins": {
+                "name": "Ndezje e menjëhershme"
+            },
+            "led": {
+                "name": "Treguesi LED"
+            },
+            "lpsaver": {
+                "name": "Modaliteti i kursimit të llambës"
+            },
+            "prjlogincode": {
+                "name": "Kodi i hyrjes për projeksionin"
+            },
+            "qas": {
+                "name": "Kërkim automatik i shpejtë"
+            },
+            "standbymic": {
+                "name": "Cilësimet e gatishmërisë: mikrofoni"
+            },
+            "standbymnt": {
+                "name": "Cilësimet e gatishmërisë: dalja e monitorit"
+            },
+            "standbynet": {
+                "name": "Cilësimet e gatishmërisë: rrjeti"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "interval": "Intervali"
+                },
+                "data_description": {}
+            }
+        }
+    }
+}

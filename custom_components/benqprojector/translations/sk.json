@@ -1,0 +1,344 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Zariadenie už je nakonfigurované",
+            "reconfigure_successful": "Opätovná konfigurácia bola úspešná"
+        },
+        "error": {
+            "cannot_connect": "Nepodarilo sa pripojiť",
+            "cannot_detect_model_when_off": "Model projektora nie je možné zistiť, keď je projektor vypnutý. Zapnite projektor a skúste to znova.",
+            "nonexisting_serial_port": "Sériový port neexistuje",
+            "not_same_device": "Toto je iný projektor ako nakonfigurovaný",
+            "unknown": "Neočakávaná chyba"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "baud_rate": "Prenosová rýchlosť",
+                    "serial_port": "Sériový port"
+                },
+                "data_description": {
+                    "baud_rate": "Nakonfigurovaná prenosová rýchlosť projektora.",
+                    "serial_port": "Sériový port, ku ktorému je projektor BenQ pripojený."
+                },
+                "description": "Do vývoja a údržby tejto integrácie som vložil veľa času a úsilia. Ak je pre vás užitočná, zvážte, prosím, podporu jej ďalšieho vývoja tým, že [ma budete sponzorovať na GitHube]({github_sponsors_url}) alebo [mi kúpite kávu ☕️]({buymeacoffee_url}).\n\nVašu podporu si veľmi vážim a pomáha mi zostať motivovaný pokračovať vo vývoji a údržbe tejto integrácie!",
+                "title": "Prekonfigurovať {title}"
+            },
+            "user": {
+                "data": {
+                    "baud_rate": "Prenosová rýchlosť",
+                    "serial_port": "Sériový port"
+                },
+                "data_description": {
+                    "baud_rate": "Nakonfigurovaná prenosová rýchlosť projektora.",
+                    "serial_port": "Sériový port, ku ktorému je projektor BenQ pripojený."
+                },
+                "description": "Niektoré projektory nie je možné zistiť, keď sú vypnuté. Ak je projektor práve vypnutý, zapnite ho a skúste to znova.\n\nDo vývoja a údržby tejto integrácie som vložil veľa času a úsilia. Ak je pre vás užitočná, zvážte, prosím, podporu jej ďalšieho vývoja tým, že [ma budete sponzorovať na GitHube]({github_sponsors_url}) alebo [mi kúpite kávu ☕️]({buymeacoffee_url}).\n\nVašu podporu si veľmi vážim a pomáha mi zostať motivovaný pokračovať vo vývoji a údržbe tejto integrácie!",
+                "title": "Projektor BenQ"
+            }
+        }
+    },
+    "entity": {
+        "media_player": {
+            "projector": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "dp": "DisplayPort",
+                            "dvia": "DVI-A",
+                            "dvid": "DVI-D",
+                            "hdbaset": "HDBaseT",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "network": "Sieť",
+                            "rgb": "Počítač",
+                            "rgb1": "Počítač 1",
+                            "rgb2": "Počítač 2",
+                            "rgb3": "Počítač 3",
+                            "sdi": "3G-SDI",
+                            "smartsystem": "Smart System",
+                            "svid": "S-Video",
+                            "usbdisplay": "USB displej",
+                            "usbreader": "USB čítačka",
+                            "vid": "Kompozitný",
+                            "wireless": "Bezdrôtovo",
+                            "ypbr": "Komponentný",
+                            "ypbr1": "Komponent 1",
+                            "ypbr2": "Komponent 2"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "bgain": {
+                "name": "Zosilnenie modrej"
+            },
+            "boffset": {
+                "name": "Posun modrej"
+            },
+            "bri": {
+                "name": "Jas"
+            },
+            "color": {
+                "name": "Farba"
+            },
+            "con": {
+                "name": "Kontrast"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "ggain": {
+                "name": "Zosilnenie zelenej"
+            },
+            "goffset": {
+                "name": "Posun zelenej"
+            },
+            "hdrbri": {
+                "name": "Jas HDR"
+            },
+            "hkeystone": {
+                "name": "Vodorovná korekcia lichobežníka"
+            },
+            "keyst": {
+                "name": "Korekcia lichobežníka"
+            },
+            "micvol": {
+                "name": "Hlasitosť mikrofónu"
+            },
+            "rgain": {
+                "name": "Zosilnenie červenej"
+            },
+            "roffset": {
+                "name": "Posun červenej"
+            },
+            "sharp": {
+                "name": "Ostrosť"
+            },
+            "vkeystone": {
+                "name": "Zvislá korekcia lichobežníka"
+            }
+        },
+        "select": {
+            "3d": {
+                "name": "3D synchronizácia",
+                "state": {
+                    "2d3d": "2D na 3D",
+                    "auto": "Auto",
+                    "da": "Inverzia vypnutá",
+                    "fp": "Frame Packing",
+                    "fs": "Sync Frame Sequential",
+                    "iv": "Inverzia",
+                    "nvidia": "NVIDIA",
+                    "off": "Neaktívny",
+                    "sbs": "Side by Side",
+                    "tb": "Sync Top Bottom"
+                }
+            },
+            "appmod": {
+                "name": "Režim obrazu",
+                "state": {
+                    "aicine": "AI Cinema",
+                    "bright": "Jas",
+                    "brightcine": "Bright Cinema",
+                    "cine": "Kino/Rec.709",
+                    "d_cinema": "D. Cinema",
+                    "dci_p3": "DCI-P3 mode/D. Cinema",
+                    "dicom": "DICOM",
+                    "dynamic": "Dynamický",
+                    "filmmaker": "FilmMaker",
+                    "filmmakerhdr": "FilmMaker HDR",
+                    "football": "Futbal",
+                    "footballbt": "Futbal jasný",
+                    "game": "Hra",
+                    "hdr": "HDR10",
+                    "hdr10": "HDR10",
+                    "hdraicine": "HDR AI Cinema",
+                    "hdrplus": "HDR+",
+                    "hlg": "HLG",
+                    "infographic": "Infografika",
+                    "isfday": "ISF Day",
+                    "isfnight": "ISF Night",
+                    "livingroom": "Obývačka",
+                    "preset": "Prezentácia",
+                    "silence": "Ticho",
+                    "sport": "Šport",
+                    "srgb": "sRGB",
+                    "std": "Štandardný/Živý",
+                    "threed": "3D",
+                    "thx": "THX",
+                    "user1": "Používateľ 1",
+                    "user2": "Používateľ 2",
+                    "user3": "Používateľ 3",
+                    "vivid": "Živý"
+                }
+            },
+            "asp": {
+                "name": "Pomer strán",
+                "state": {
+                    "2_35": "2.35:1",
+                    "2_4": "2.4:1",
+                    "2_4_1": "2.4:1",
+                    "4_3": "4:3",
+                    "16_10": "16:10",
+                    "16_6": "16:6",
+                    "16_9": "16:9",
+                    "anam": "Anamorfný",
+                    "anam16_9": "Anamorfný 16:9",
+                    "anam2_35": "Anamorfný 2.35:1",
+                    "auto": "Auto",
+                    "lbox": "Letterbox",
+                    "real": "Skutočný",
+                    "wide": "Široký"
+                }
+            },
+            "audiosour": {
+                "name": "Zdroj zvuku",
+                "state": {
+                    "hdmi": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "off": "Neaktívny",
+                    "rgb": "Počítač 1",
+                    "rgb2": "Počítač 2",
+                    "vid": "Video/S-Video",
+                    "ypbr": "Komponentný"
+                }
+            },
+            "ct": {
+                "name": "Teplota farieb",
+                "state": {
+                    "cool": "Studená",
+                    "cooler": "Studenšia",
+                    "native": "Natívna",
+                    "normal": "Normálne",
+                    "warm": "Teplé",
+                    "warmer": "Teplejšia"
+                }
+            },
+            "lampm": {
+                "name": "Režim lampy",
+                "state": {
+                    "custom": "Vlastné",
+                    "dimming": "Stmievanie",
+                    "dualbr": "dualbr",
+                    "dualre": "dualre",
+                    "eco": "Eco",
+                    "lnor": "Normálne",
+                    "seco": "SmartEco",
+                    "seco2": "SmartEco 2",
+                    "seco3": "SmartEco 3",
+                    "single": "single",
+                    "singleeco": "singleeco"
+                }
+            },
+            "menuposition": {
+                "name": "Poloha ponuky",
+                "state": {
+                    "bl": "Vľavo dole",
+                    "br": "Vpravo dole",
+                    "cen": "Stred",
+                    "center": "Stred",
+                    "tl": "Vľavo hore",
+                    "tr": "Vpravo hore"
+                }
+            },
+            "pp": {
+                "name": "Poloha projektora",
+                "state": {
+                    "fc": "Strop vpredu",
+                    "ft": "Stôl vpredu",
+                    "rc": "Strop vzadu",
+                    "re": "Stôl vzadu"
+                }
+            },
+            "rr": {
+                "name": "Prijímač diaľkového ovládača",
+                "state": {
+                    "f": "Vpredu",
+                    "fr": "Vpredu + vzadu",
+                    "off": "Neaktívny",
+                    "on": "Aktívny",
+                    "r": "Vzadu",
+                    "t": "Hore",
+                    "tf": "Hore + vpredu",
+                    "tr": "Hore + vzadu"
+                }
+            }
+        },
+        "sensor": {
+            "ltim": {
+                "name": "Čas lampy"
+            },
+            "ltim1": {
+                "name": "Čas lampy 1"
+            },
+            "ltim2": {
+                "name": "Čas lampy 2"
+            }
+        },
+        "switch": {
+            "amxdd": {
+                "name": "AMX Device Discovery"
+            },
+            "autopower": {
+                "name": "Zapnutie signálom"
+            },
+            "bc": {
+                "name": "Brilliant Color"
+            },
+            "blank": {
+                "name": "Prázdna obrazovka"
+            },
+            "broadcasting": {
+                "name": "Vysielanie"
+            },
+            "directpower": {
+                "name": "Priame zapnutie"
+            },
+            "freeze": {
+                "name": "Zmraziť"
+            },
+            "highaltitude": {
+                "name": "Režim vysokej nadmorskej výšky"
+            },
+            "ins": {
+                "name": "Okamžité zapnutie"
+            },
+            "led": {
+                "name": "LED indikátor"
+            },
+            "lpsaver": {
+                "name": "Režim šetrenia lampy"
+            },
+            "prjlogincode": {
+                "name": "Prihlasovací kód projekcie"
+            },
+            "qas": {
+                "name": "Rýchle automatické vyhľadávanie"
+            },
+            "standbymic": {
+                "name": "Nastavenia pohotovostného režimu: mikrofón"
+            },
+            "standbymnt": {
+                "name": "Nastavenia pohotovostného režimu: výstup monitora"
+            },
+            "standbynet": {
+                "name": "Nastavenia pohotovostného režimu: sieť"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "interval": "Interval"
+                },
+                "data_description": {}
+            }
+        }
+    }
+}

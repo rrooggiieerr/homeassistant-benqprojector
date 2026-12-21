@@ -1,0 +1,344 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "La aparato jam estas agordita",
+            "reconfigure_successful": "Reagordo sukcesis"
+        },
+        "error": {
+            "cannot_connect": "Konekto malsukcesis",
+            "cannot_detect_model_when_off": "Ne eblas detekti la modelon de la projekciilo se ĝi estas malŝaltita. Ŝaltu la projekciilon kaj reprovu.",
+            "nonexisting_serial_port": "La seria pordo ne ekzistas",
+            "not_same_device": "Ĉi tio estas alia projekciilo ol la agordita",
+            "unknown": "Neatendita eraro"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "baud_rate": "Baŭdrapido",
+                    "serial_port": "Seria pordo"
+                },
+                "data_description": {
+                    "baud_rate": "La agordita baŭdrapido de la projekciilo.",
+                    "serial_port": "La seria pordo al kiu la BenQ-projekciilo estas konektita."
+                },
+                "description": "Mi dediĉis multe da tempo kaj penado al la disvolvado kaj prizorgado de ĉi tiu integraĵo. Se ĝi utilas al vi, bonvolu konsideri subteni ĝian plian disvolvadon per [sponsorado de mi ĉe GitHub]({github_sponsors_url}) aŭ [aĉeto de kafo por mi ☕️]({buymeacoffee_url}).\n\nVia subteno estas tre aprezata kaj helpas min resti motivita daŭrigi la disvolvadon kaj prizorgadon de ĉi tiu integraĵo!",
+                "title": "Reagordi {title}"
+            },
+            "user": {
+                "data": {
+                    "baud_rate": "Baŭdrapido",
+                    "serial_port": "Seria pordo"
+                },
+                "data_description": {
+                    "baud_rate": "La agordita baŭdrapido de la projekciilo.",
+                    "serial_port": "La seria pordo al kiu la BenQ-projekciilo estas konektita."
+                },
+                "description": "Kelkaj projekciiloj ne estas detekteblaj kiam ili estas malŝaltitaj. Se la projekciilo nun estas malŝaltita, ŝaltu ĝin kaj reprovu.\n\nMi dediĉis multe da tempo kaj penado al la disvolvado kaj prizorgado de ĉi tiu integraĵo. Se ĝi utilas al vi, bonvolu konsideri subteni ĝian plian disvolvadon per [sponsorado de mi ĉe GitHub]({github_sponsors_url}) aŭ [aĉeto de kafo por mi ☕️]({buymeacoffee_url}).\n\nVia subteno estas tre aprezata kaj helpas min resti motivita daŭrigi la disvolvadon kaj prizorgadon de ĉi tiu integraĵo!",
+                "title": "BenQ-projekciilo"
+            }
+        }
+    },
+    "entity": {
+        "media_player": {
+            "projector": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "dp": "DisplayPort",
+                            "dvia": "DVI-A",
+                            "dvid": "DVI-D",
+                            "hdbaset": "HDBaseT",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "network": "Reto",
+                            "rgb": "Komputilo",
+                            "rgb1": "Komputilo 1",
+                            "rgb2": "Komputilo 2",
+                            "rgb3": "Komputilo 3",
+                            "sdi": "3G-SDI",
+                            "smartsystem": "Smart System",
+                            "svid": "S-Video",
+                            "usbdisplay": "USB-ekrano",
+                            "usbreader": "USB-legilo",
+                            "vid": "Kompozita",
+                            "wireless": "Sendrata",
+                            "ypbr": "Komponanta",
+                            "ypbr1": "Komponanta 1",
+                            "ypbr2": "Komponanta 2"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "bgain": {
+                "name": "Blua plifortigo"
+            },
+            "boffset": {
+                "name": "Blua deŝovo"
+            },
+            "bri": {
+                "name": "Heleco"
+            },
+            "color": {
+                "name": "Koloro"
+            },
+            "con": {
+                "name": "Kontrasto"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "ggain": {
+                "name": "Verda plifortigo"
+            },
+            "goffset": {
+                "name": "Verda deŝovo"
+            },
+            "hdrbri": {
+                "name": "HDR-heleco"
+            },
+            "hkeystone": {
+                "name": "Horizontala trapeza korekto"
+            },
+            "keyst": {
+                "name": "Trapeza korekto"
+            },
+            "micvol": {
+                "name": "Mikrofona laŭteco"
+            },
+            "rgain": {
+                "name": "Ruĝa plifortigo"
+            },
+            "roffset": {
+                "name": "Ruĝa deŝovo"
+            },
+            "sharp": {
+                "name": "Akreco"
+            },
+            "vkeystone": {
+                "name": "Vertikala trapeza korekto"
+            }
+        },
+        "select": {
+            "3d": {
+                "name": "3D-sinkronigo",
+                "state": {
+                    "2d3d": "2D al 3D",
+                    "auto": "Aŭtomata",
+                    "da": "Inversigo malŝaltita",
+                    "fp": "Frame Packing",
+                    "fs": "Sync Frame Sequential",
+                    "iv": "Inversigo",
+                    "nvidia": "NVIDIA",
+                    "off": "Malŝaltita",
+                    "sbs": "Side by Side",
+                    "tb": "Sync Top Bottom"
+                }
+            },
+            "appmod": {
+                "name": "Bilda reĝimo",
+                "state": {
+                    "aicine": "AI Cinema",
+                    "bright": "Hela",
+                    "brightcine": "Bright Cinema",
+                    "cine": "Kinejo/Rec.709",
+                    "d_cinema": "D. Cinema",
+                    "dci_p3": "DCI-P3 mode/D. Cinema",
+                    "dicom": "DICOM",
+                    "dynamic": "Dinamika",
+                    "filmmaker": "FilmMaker",
+                    "filmmakerhdr": "FilmMaker HDR",
+                    "football": "Futbalo",
+                    "footballbt": "Futbalo hela",
+                    "game": "Ludo",
+                    "hdr": "HDR10",
+                    "hdr10": "HDR10",
+                    "hdraicine": "HDR AI Cinema",
+                    "hdrplus": "HDR+",
+                    "hlg": "HLG",
+                    "infographic": "Infografiko",
+                    "isfday": "ISF Day",
+                    "isfnight": "ISF Night",
+                    "livingroom": "Salono",
+                    "preset": "Prezentado",
+                    "silence": "Silenta",
+                    "sport": "Sporto",
+                    "srgb": "sRGB",
+                    "std": "Norma/Vigla",
+                    "threed": "3D",
+                    "thx": "THX",
+                    "user1": "Uzanto 1",
+                    "user2": "Uzanto 2",
+                    "user3": "Uzanto 3",
+                    "vivid": "Vigla"
+                }
+            },
+            "asp": {
+                "name": "Bildoproporcio",
+                "state": {
+                    "2_35": "2.35:1",
+                    "2_4": "2.4:1",
+                    "2_4_1": "2.4:1",
+                    "4_3": "4:3",
+                    "16_10": "16:10",
+                    "16_6": "16:6",
+                    "16_9": "16:9",
+                    "anam": "Anamorfa",
+                    "anam16_9": "Anamorfa 16:9",
+                    "anam2_35": "Anamorfa 2.35:1",
+                    "auto": "Aŭtomata",
+                    "lbox": "Letterbox",
+                    "real": "Reala",
+                    "wide": "Larĝa"
+                }
+            },
+            "audiosour": {
+                "name": "Sonfonto",
+                "state": {
+                    "hdmi": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "off": "Malŝaltita",
+                    "rgb": "Komputilo 1",
+                    "rgb2": "Komputilo 2",
+                    "vid": "Video/S-Video",
+                    "ypbr": "Komponanta"
+                }
+            },
+            "ct": {
+                "name": "Kolortemperaturo",
+                "state": {
+                    "cool": "Malvarma",
+                    "cooler": "Pli malvarma",
+                    "native": "Denaska",
+                    "normal": "Normala",
+                    "warm": "Varma",
+                    "warmer": "Pli varma"
+                }
+            },
+            "lampm": {
+                "name": "Lampa reĝimo",
+                "state": {
+                    "custom": "Propra",
+                    "dimming": "Malheligo",
+                    "dualbr": "dualbr",
+                    "dualre": "dualre",
+                    "eco": "Ekologia",
+                    "lnor": "Normala",
+                    "seco": "SmartEco",
+                    "seco2": "SmartEco 2",
+                    "seco3": "SmartEco 3",
+                    "single": "single",
+                    "singleeco": "singleeco"
+                }
+            },
+            "menuposition": {
+                "name": "Menua pozicio",
+                "state": {
+                    "bl": "Malsupre maldekstre",
+                    "br": "Malsupre dekstre",
+                    "cen": "Centro",
+                    "center": "Centro",
+                    "tl": "Supre maldekstre",
+                    "tr": "Supre dekstre"
+                }
+            },
+            "pp": {
+                "name": "Pozicio de projekciilo",
+                "state": {
+                    "fc": "Plafono antaŭe",
+                    "ft": "Tablo antaŭe",
+                    "rc": "Plafono malantaŭe",
+                    "re": "Tablo malantaŭe"
+                }
+            },
+            "rr": {
+                "name": "Ricevilo de teleregilo",
+                "state": {
+                    "f": "Antaŭe",
+                    "fr": "Antaŭe + malantaŭe",
+                    "off": "Malŝaltita",
+                    "on": "Ŝaltita",
+                    "r": "Malantaŭe",
+                    "t": "Supre",
+                    "tf": "Supre + antaŭe",
+                    "tr": "Supre + malantaŭe"
+                }
+            }
+        },
+        "sensor": {
+            "ltim": {
+                "name": "Lampa tempo"
+            },
+            "ltim1": {
+                "name": "Tempo de lampo 1"
+            },
+            "ltim2": {
+                "name": "Tempo de lampo 2"
+            }
+        },
+        "switch": {
+            "amxdd": {
+                "name": "AMX Device Discovery"
+            },
+            "autopower": {
+                "name": "Ŝalto per signalo"
+            },
+            "bc": {
+                "name": "Brilliant Color"
+            },
+            "blank": {
+                "name": "Malplena ekrano"
+            },
+            "broadcasting": {
+                "name": "Elsendado"
+            },
+            "directpower": {
+                "name": "Rekta ŝalto"
+            },
+            "freeze": {
+                "name": "Frostigi bildon"
+            },
+            "highaltitude": {
+                "name": "Reĝimo por alta altitudo"
+            },
+            "ins": {
+                "name": "Tuja ŝalto"
+            },
+            "led": {
+                "name": "LED-indikilo"
+            },
+            "lpsaver": {
+                "name": "Lampŝpara reĝimo"
+            },
+            "prjlogincode": {
+                "name": "Ensaluta kodo de projekcio"
+            },
+            "qas": {
+                "name": "Rapida aŭtomata serĉo"
+            },
+            "standbymic": {
+                "name": "Atendaj agordoj: mikrofono"
+            },
+            "standbymnt": {
+                "name": "Atendaj agordoj: ekrana eligo"
+            },
+            "standbynet": {
+                "name": "Atendaj agordoj: reto"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "interval": "Intervalo"
+                },
+                "data_description": {}
+            }
+        }
+    }
+}

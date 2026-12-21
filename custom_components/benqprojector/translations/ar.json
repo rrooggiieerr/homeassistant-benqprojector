@@ -1,0 +1,344 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "الجهاز تم إعداده مسبقا",
+            "reconfigure_successful": "تمت إعادة التهيئة بنجاح"
+        },
+        "error": {
+            "cannot_connect": "فشل في الاتصال",
+            "cannot_detect_model_when_off": "لا يمكن اكتشاف طراز جهاز العرض عندما يكون مطفأً. شغّل جهاز العرض وحاول مرة أخرى.",
+            "nonexisting_serial_port": "المنفذ التسلسلي غير موجود",
+            "not_same_device": "هذا جهاز عرض مختلف عن الجهاز المهيأ",
+            "unknown": "خطأ غير متوقع"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "baud_rate": "معدل الباود",
+                    "serial_port": "المنفذ التسلسلي"
+                },
+                "data_description": {
+                    "baud_rate": "معدل الباود المهيأ لجهاز العرض.",
+                    "serial_port": "المنفذ التسلسلي المتصل به جهاز عرض BenQ."
+                },
+                "description": "لقد بذلت الكثير من الوقت والجهد في تطوير هذا التكامل وصيانته. إذا وجدته مفيدًا، فيرجى التفكير في دعم تطويره المستمر عن طريق [رعايتي على GitHub]({github_sponsors_url}) أو [شراء فنجان قهوة لي ☕️]({buymeacoffee_url}).\n\nدعمك محل تقدير كبير ويساعدني على البقاء متحمسًا لمواصلة تطوير هذا التكامل وصيانته!",
+                "title": "إعادة تكوين {title}"
+            },
+            "user": {
+                "data": {
+                    "baud_rate": "معدل الباود",
+                    "serial_port": "المنفذ التسلسلي"
+                },
+                "data_description": {
+                    "baud_rate": "معدل الباود المهيأ لجهاز العرض.",
+                    "serial_port": "المنفذ التسلسلي المتصل به جهاز عرض BenQ."
+                },
+                "description": "لا يمكن اكتشاف بعض أجهزة العرض عندما تكون مطفأة. إذا كان جهاز العرض مطفأً حاليًا، فشغّله وحاول مرة أخرى.\n\nلقد بذلت الكثير من الوقت والجهد في تطوير هذا التكامل وصيانته. إذا وجدته مفيدًا، فيرجى التفكير في دعم تطويره المستمر عن طريق [رعايتي على GitHub]({github_sponsors_url}) أو [شراء فنجان قهوة لي ☕️]({buymeacoffee_url}).\n\nدعمك محل تقدير كبير ويساعدني على البقاء متحمسًا لمواصلة تطوير هذا التكامل وصيانته!",
+                "title": "جهاز عرض BenQ"
+            }
+        }
+    },
+    "entity": {
+        "media_player": {
+            "projector": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "dp": "DisplayPort",
+                            "dvia": "DVI-A",
+                            "dvid": "DVI-D",
+                            "hdbaset": "HDBaseT",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "network": "الشبكة",
+                            "rgb": "كمبيوتر",
+                            "rgb1": "كمبيوتر 1",
+                            "rgb2": "كمبيوتر 2",
+                            "rgb3": "كمبيوتر 3",
+                            "sdi": "3G-SDI",
+                            "smartsystem": "Smart System",
+                            "svid": "S-Video",
+                            "usbdisplay": "شاشة USB",
+                            "usbreader": "قارئ USB",
+                            "vid": "فيديو مركّب",
+                            "wireless": "لاسلكي",
+                            "ypbr": "مكوّن",
+                            "ypbr1": "مكوّن 1",
+                            "ypbr2": "مكوّن 2"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "bgain": {
+                "name": "كسب الأزرق"
+            },
+            "boffset": {
+                "name": "إزاحة الأزرق"
+            },
+            "bri": {
+                "name": "السطوع"
+            },
+            "color": {
+                "name": "اللون"
+            },
+            "con": {
+                "name": "التباين"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "ggain": {
+                "name": "كسب الأخضر"
+            },
+            "goffset": {
+                "name": "إزاحة الأخضر"
+            },
+            "hdrbri": {
+                "name": "سطوع HDR"
+            },
+            "hkeystone": {
+                "name": "تصحيح شبه المنحرف الأفقي"
+            },
+            "keyst": {
+                "name": "تصحيح شبه المنحرف"
+            },
+            "micvol": {
+                "name": "مستوى صوت الميكروفون"
+            },
+            "rgain": {
+                "name": "كسب الأحمر"
+            },
+            "roffset": {
+                "name": "إزاحة الأحمر"
+            },
+            "sharp": {
+                "name": "الحدة"
+            },
+            "vkeystone": {
+                "name": "تصحيح شبه المنحرف العمودي"
+            }
+        },
+        "select": {
+            "3d": {
+                "name": "مزامنة 3D",
+                "state": {
+                    "2d3d": "تحويل 2D إلى 3D",
+                    "auto": "تلقائي",
+                    "da": "إيقاف العكس",
+                    "fp": "Frame Packing",
+                    "fs": "Sync Frame Sequential",
+                    "iv": "عكس",
+                    "nvidia": "NVIDIA",
+                    "off": "إيقاف",
+                    "sbs": "Side by Side",
+                    "tb": "Sync Top Bottom"
+                }
+            },
+            "appmod": {
+                "name": "وضع الصورة",
+                "state": {
+                    "aicine": "AI Cinema",
+                    "bright": "ساطع",
+                    "brightcine": "Bright Cinema",
+                    "cine": "سينما/Rec.709",
+                    "d_cinema": "D. Cinema",
+                    "dci_p3": "DCI-P3 mode/D. Cinema",
+                    "dicom": "DICOM",
+                    "dynamic": "ديناميكي",
+                    "filmmaker": "FilmMaker",
+                    "filmmakerhdr": "FilmMaker HDR",
+                    "football": "كرة القدم",
+                    "footballbt": "كرة القدم ساطع",
+                    "game": "ألعاب",
+                    "hdr": "HDR10",
+                    "hdr10": "HDR10",
+                    "hdraicine": "HDR AI Cinema",
+                    "hdrplus": "HDR+",
+                    "hlg": "HLG",
+                    "infographic": "رسوم معلوماتية",
+                    "isfday": "ISF Day",
+                    "isfnight": "ISF Night",
+                    "livingroom": "غرفة المعيشة",
+                    "preset": "عرض تقديمي",
+                    "silence": "صامت",
+                    "sport": "رياضة",
+                    "srgb": "sRGB",
+                    "std": "قياسي/حيوي",
+                    "threed": "3D",
+                    "thx": "THX",
+                    "user1": "المستخدم 1",
+                    "user2": "المستخدم 2",
+                    "user3": "المستخدم 3",
+                    "vivid": "حيوي"
+                }
+            },
+            "asp": {
+                "name": "نسبة العرض إلى الارتفاع",
+                "state": {
+                    "2_35": "2.35:1",
+                    "2_4": "2.4:1",
+                    "2_4_1": "2.4:1",
+                    "4_3": "4:3",
+                    "16_10": "16:10",
+                    "16_6": "16:6",
+                    "16_9": "16:9",
+                    "anam": "أنامورفي",
+                    "anam16_9": "أنامورفي 16:9",
+                    "anam2_35": "أنامورفي 2.35:1",
+                    "auto": "تلقائي",
+                    "lbox": "Letterbox",
+                    "real": "حقيقي",
+                    "wide": "عريض"
+                }
+            },
+            "audiosour": {
+                "name": "مصدر الصوت",
+                "state": {
+                    "hdmi": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "off": "إيقاف",
+                    "rgb": "كمبيوتر 1",
+                    "rgb2": "كمبيوتر 2",
+                    "vid": "فيديو/S-Video",
+                    "ypbr": "مكوّن"
+                }
+            },
+            "ct": {
+                "name": "درجة حرارة اللون",
+                "state": {
+                    "cool": "بارد",
+                    "cooler": "أبرد",
+                    "native": "أصلي",
+                    "normal": "عادي",
+                    "warm": "دافئ",
+                    "warmer": "أدفأ"
+                }
+            },
+            "lampm": {
+                "name": "وضع المصباح",
+                "state": {
+                    "custom": "مخصص",
+                    "dimming": "التعتيم",
+                    "dualbr": "dualbr",
+                    "dualre": "dualre",
+                    "eco": "اقتصادي",
+                    "lnor": "عادي",
+                    "seco": "SmartEco",
+                    "seco2": "SmartEco 2",
+                    "seco3": "SmartEco 3",
+                    "single": "single",
+                    "singleeco": "singleeco"
+                }
+            },
+            "menuposition": {
+                "name": "موضع القائمة",
+                "state": {
+                    "bl": "أسفل اليسار",
+                    "br": "أسفل اليمين",
+                    "cen": "الوسط",
+                    "center": "الوسط",
+                    "tl": "أعلى اليسار",
+                    "tr": "أعلى اليمين"
+                }
+            },
+            "pp": {
+                "name": "موضع جهاز العرض",
+                "state": {
+                    "fc": "سقف أمامي",
+                    "ft": "طاولة أمامية",
+                    "rc": "سقف خلفي",
+                    "re": "طاولة خلفية"
+                }
+            },
+            "rr": {
+                "name": "مستقبل جهاز التحكم عن بعد",
+                "state": {
+                    "f": "أمامي",
+                    "fr": "أمامي + خلفي",
+                    "off": "إيقاف",
+                    "on": "تشغيل",
+                    "r": "خلفي",
+                    "t": "علوي",
+                    "tf": "علوي + أمامي",
+                    "tr": "علوي + خلفي"
+                }
+            }
+        },
+        "sensor": {
+            "ltim": {
+                "name": "وقت المصباح"
+            },
+            "ltim1": {
+                "name": "وقت المصباح 1"
+            },
+            "ltim2": {
+                "name": "وقت المصباح 2"
+            }
+        },
+        "switch": {
+            "amxdd": {
+                "name": "AMX Device Discovery"
+            },
+            "autopower": {
+                "name": "التشغيل بالإشارة"
+            },
+            "bc": {
+                "name": "Brilliant Color"
+            },
+            "blank": {
+                "name": "شاشة فارغة"
+            },
+            "broadcasting": {
+                "name": "البث"
+            },
+            "directpower": {
+                "name": "تشغيل مباشر"
+            },
+            "freeze": {
+                "name": "تجميد الصورة"
+            },
+            "highaltitude": {
+                "name": "وضع الارتفاعات العالية"
+            },
+            "ins": {
+                "name": "تشغيل فوري"
+            },
+            "led": {
+                "name": "مؤشر LED"
+            },
+            "lpsaver": {
+                "name": "وضع توفير المصباح"
+            },
+            "prjlogincode": {
+                "name": "رمز تسجيل الدخول للعرض"
+            },
+            "qas": {
+                "name": "بحث تلقائي سريع"
+            },
+            "standbymic": {
+                "name": "إعدادات الاستعداد الميكروفون"
+            },
+            "standbymnt": {
+                "name": "إعدادات الاستعداد خرج الشاشة"
+            },
+            "standbynet": {
+                "name": "إعدادات الاستعداد الشبكة"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "interval": "الفاصل الزمني"
+                },
+                "data_description": {}
+            }
+        }
+    }
+}

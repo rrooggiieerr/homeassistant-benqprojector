@@ -1,0 +1,344 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Device is already configured",
+            "reconfigure_successful": "Re-configuration was successful"
+        },
+        "error": {
+            "cannot_connect": "Failed to connect",
+            "cannot_detect_model_when_off": "Cannot detect projector model if projector is powered off. Power on the projector and try again.",
+            "nonexisting_serial_port": "Serial port does not exist",
+            "not_same_device": "This is another projector than the configured one",
+            "unknown": "Unexpected error"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "baud_rate": "Baud rate",
+                    "serial_port": "Serial port"
+                },
+                "data_description": {
+                    "baud_rate": "The configured baud rate of the projector.",
+                    "serial_port": "The serial port the BenQ projector is connected to."
+                },
+                "description": "I’ve put a lot of time and effort into developing and maintaining this integration. If you find it useful, please consider supporting its continued development by [sponsoring me on GitHub]({github_sponsors_url}) or [buying me a coffee ☕️]({buymeacoffee_url}).\n\nYour support is greatly appreciated and helps keep me motivated to continue developing and maintaining this integration!",
+                "title": "Reconfigure {title}"
+            },
+            "user": {
+                "data": {
+                    "baud_rate": "Baud rate",
+                    "serial_port": "Serial port"
+                },
+                "data_description": {
+                    "baud_rate": "The configured baud rate of the projector.",
+                    "serial_port": "The serial port the BenQ projector is connected to."
+                },
+                "description": "Some projectors can't be detected when they're turned off. If the projector is currently off, turn it on and try again.\n\nI’ve put a lot of time and effort into developing and maintaining this integration. If you find it useful, please consider supporting its continued development by [sponsoring me on GitHub]({github_sponsors_url}) or [buying me a coffee ☕️]({buymeacoffee_url}).\n\nYour support is greatly appreciated and helps keep me motivated to continue developing and maintaining this integration!",
+                "title": "BenQ Projector"
+            }
+        }
+    },
+    "entity": {
+        "media_player": {
+            "projector": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "dp": "DisplayPort",
+                            "dvia": "DVI-A",
+                            "dvid": "DVI-D",
+                            "hdbaset": "HDBaseT",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "network": "Network",
+                            "rgb": "Computer",
+                            "rgb1": "Computer 1",
+                            "rgb2": "Computer 2",
+                            "rgb3": "Computer 3",
+                            "sdi": "3G-SDI",
+                            "smartsystem": "Smart System",
+                            "svid": "S-Video",
+                            "usbdisplay": "USB Display",
+                            "usbreader": "USB Reader",
+                            "vid": "Composite",
+                            "wireless": "Wireless",
+                            "ypbr": "Component",
+                            "ypbr1": "Component 1",
+                            "ypbr2": "Component 2"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "bgain": {
+                "name": "Blue Gain"
+            },
+            "boffset": {
+                "name": "Blue Offset"
+            },
+            "bri": {
+                "name": "Brightness"
+            },
+            "color": {
+                "name": "Colour"
+            },
+            "con": {
+                "name": "Contrast"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "ggain": {
+                "name": "Green Gain"
+            },
+            "goffset": {
+                "name": "Green Offset"
+            },
+            "hdrbri": {
+                "name": "HDR Brightness"
+            },
+            "hkeystone": {
+                "name": "Horizontal Keystone"
+            },
+            "keyst": {
+                "name": "Keystone"
+            },
+            "micvol": {
+                "name": "Microphone Volume"
+            },
+            "rgain": {
+                "name": "Red Gain"
+            },
+            "roffset": {
+                "name": "Red Offset"
+            },
+            "sharp": {
+                "name": "Sharpness"
+            },
+            "vkeystone": {
+                "name": "Vertical Keystone"
+            }
+        },
+        "select": {
+            "3d": {
+                "name": "3D Sync",
+                "state": {
+                    "2d3d": "2D to 3D",
+                    "auto": "Auto",
+                    "da": "Inverter Disable",
+                    "fp": "Frame Packing",
+                    "fs": "Sync Frame Sequential",
+                    "iv": "Inverter",
+                    "nvidia": "NVIDIA",
+                    "off": "Off",
+                    "sbs": "Side by Side",
+                    "tb": "Sync Top Bottom"
+                }
+            },
+            "appmod": {
+                "name": "Picture Mode",
+                "state": {
+                    "aicine": "AI Cinema",
+                    "bright": "Bright",
+                    "brightcine": "Bright Cinema",
+                    "cine": "Cinema/Rec.709",
+                    "d_cinema": "D. Cinema",
+                    "dci_p3": "DCI-P3 mode/D. Cinema",
+                    "dicom": "DICOM",
+                    "dynamic": "Dynamic",
+                    "filmmaker": "FilmMaker",
+                    "filmmakerhdr": "FilmMaker HDR",
+                    "football": "Football",
+                    "footballbt": "Football Bright",
+                    "game": "Game",
+                    "hdr": "HDR10",
+                    "hdr10": "HDR10",
+                    "hdraicine": "HDR AI Cinema",
+                    "hdrplus": "HDR+",
+                    "hlg": "HLG",
+                    "infographic": "Infographic",
+                    "isfday": "ISF Day",
+                    "isfnight": "ISF Night",
+                    "livingroom": "Living Room",
+                    "preset": "Presentation",
+                    "silence": "Silence",
+                    "sport": "Sport",
+                    "srgb": "sRGB",
+                    "std": "Standard/Vivid",
+                    "threed": "3D",
+                    "thx": "THX",
+                    "user1": "User 1",
+                    "user2": "User 2",
+                    "user3": "User 3",
+                    "vivid": "Vivid"
+                }
+            },
+            "asp": {
+                "name": "Aspect Ratio",
+                "state": {
+                    "2_35": "2.35:1",
+                    "2_4": "2.4:1",
+                    "2_4_1": "2.4:1",
+                    "4_3": "4:3",
+                    "16_10": "16:10",
+                    "16_6": "16:6",
+                    "16_9": "16:9",
+                    "anam": "Anamorphic",
+                    "anam16_9": "Anamorphic 16:9",
+                    "anam2_35": "Anamorphic 2.35:1",
+                    "auto": "Auto",
+                    "lbox": "Letterbox",
+                    "real": "Real",
+                    "wide": "Wide"
+                }
+            },
+            "audiosour": {
+                "name": "Audio Source",
+                "state": {
+                    "hdmi": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "off": "Off",
+                    "rgb": "Computer 1",
+                    "rgb2": "Computer 2",
+                    "vid": "Video/S-Video",
+                    "ypbr": "Component"
+                }
+            },
+            "ct": {
+                "name": "Colour Temperature",
+                "state": {
+                    "cool": "Cool",
+                    "cooler": "Cooler",
+                    "native": "Native",
+                    "normal": "Normal",
+                    "warm": "Warm",
+                    "warmer": "Warmer"
+                }
+            },
+            "lampm": {
+                "name": "Lamp Mode",
+                "state": {
+                    "custom": "Custom",
+                    "dimming": "Dimming",
+                    "dualbr": "dualbr",
+                    "dualre": "dualre",
+                    "eco": "Eco",
+                    "lnor": "Normal",
+                    "seco": "SmartEco",
+                    "seco2": "SmartEco 2",
+                    "seco3": "SmartEco 3",
+                    "single": "single",
+                    "singleeco": "singleeco"
+                }
+            },
+            "menuposition": {
+                "name": "Menu Position",
+                "state": {
+                    "bl": "Bottom Left",
+                    "br": "Bottom Right",
+                    "cen": "Centre",
+                    "center": "Centre",
+                    "tl": "Top Left",
+                    "tr": "Top Right"
+                }
+            },
+            "pp": {
+                "name": "Projector Position",
+                "state": {
+                    "fc": "Front Ceiling",
+                    "ft": "Front Table",
+                    "rc": "Rear Ceiling",
+                    "re": "Rear Table"
+                }
+            },
+            "rr": {
+                "name": "Remote Receiver",
+                "state": {
+                    "f": "Front",
+                    "fr": "Front + Rear",
+                    "off": "Off",
+                    "on": "On",
+                    "r": "Rear",
+                    "t": "Top",
+                    "tf": "Top + Front",
+                    "tr": "Top + Rear"
+                }
+            }
+        },
+        "sensor": {
+            "ltim": {
+                "name": "Lamp Time"
+            },
+            "ltim1": {
+                "name": "Lamp 1 Time"
+            },
+            "ltim2": {
+                "name": "Lamp 2 Time"
+            }
+        },
+        "switch": {
+            "amxdd": {
+                "name": "AMX Device Discovery"
+            },
+            "autopower": {
+                "name": "Signal Power"
+            },
+            "bc": {
+                "name": "Brilliant Color"
+            },
+            "blank": {
+                "name": "Blank"
+            },
+            "broadcasting": {
+                "name": "Broadcasting"
+            },
+            "directpower": {
+                "name": "Direct Power"
+            },
+            "freeze": {
+                "name": "Freeze"
+            },
+            "highaltitude": {
+                "name": "High Altitude Mode"
+            },
+            "ins": {
+                "name": "Instant On"
+            },
+            "led": {
+                "name": "LED Indicator"
+            },
+            "lpsaver": {
+                "name": "Lamp Saver Mode"
+            },
+            "prjlogincode": {
+                "name": "Projection Log In Code"
+            },
+            "qas": {
+                "name": "Quick Auto Search"
+            },
+            "standbymic": {
+                "name": "Standby Settings Microphone"
+            },
+            "standbymnt": {
+                "name": "Standby Settings Monitor Out"
+            },
+            "standbynet": {
+                "name": "Standby Settings Network"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "interval": "Interval"
+                },
+                "data_description": {}
+            }
+        }
+    }
+}

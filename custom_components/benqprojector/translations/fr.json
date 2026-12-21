@@ -6,6 +6,7 @@
         },
         "error": {
             "cannot_connect": "Échec de la connexion",
+            "cannot_detect_model_when_off": "Impossible de détecter le modèle du projecteur s'il est éteint. Allumez le projecteur et réessayez.",
             "nonexisting_serial_port": "Le port série n'existe pas",
             "not_same_device": "Ce projecteur n'est pas celui qui est configuré",
             "unknown": "Erreur inattendue"
@@ -14,29 +15,63 @@
             "reconfigure": {
                 "data": {
                     "baud_rate": "Débit en bauds",
-                    "serial_port": "Port Série"
+                    "serial_port": "Port série"
                 },
                 "data_description": {
                     "baud_rate": "Le débit en bauds configuré du projecteur.",
                     "serial_port": "Le port série auquel le projecteur BenQ est connecté."
                 },
+                "description": "J'ai consacré beaucoup de temps et d'efforts au développement et à la maintenance de cette intégration. Si elle vous est utile, pensez à soutenir son développement en [me sponsorisant sur GitHub]({github_sponsors_url}) ou en [m'offrant un café ☕️]({buymeacoffee_url}).\n\nVotre soutien est très apprécié et m'aide à rester motivé pour continuer à développer et à maintenir cette intégration !",
                 "title": "Reconfigurer {title}"
             },
             "user": {
                 "data": {
                     "baud_rate": "Débit en bauds",
-                    "serial_port": "Port Série"
+                    "serial_port": "Port série"
                 },
                 "data_description": {
                     "baud_rate": "Le débit en bauds configuré du projecteur.",
                     "serial_port": "Le port série auquel le projecteur BenQ est connecté."
                 },
-                "description": "Certains projecteurs ne peuvent pas être détectés lorsqu'ils sont éteints. Si le projecteur est actuellement éteint, allumez le projecteur et réessayez.",
+                "description": "Certains projecteurs ne peuvent pas être détectés lorsqu'ils sont éteints. Si le projecteur est actuellement éteint, allumez le projecteur et réessayez.\n\nJ'ai consacré beaucoup de temps et d'efforts au développement et à la maintenance de cette intégration. Si elle vous est utile, pensez à soutenir son développement en [me sponsorisant sur GitHub]({github_sponsors_url}) ou en [m'offrant un café ☕️]({buymeacoffee_url}).\n\nVotre soutien est très apprécié et m'aide à rester motivé pour continuer à développer et à maintenir cette intégration !",
                 "title": "Projecteur BenQ"
             }
         }
     },
     "entity": {
+        "media_player": {
+            "projector": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "dp": "DisplayPort",
+                            "dvia": "DVI-A",
+                            "dvid": "DVI-D",
+                            "hdbaset": "HDBaseT",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "network": "Réseau",
+                            "rgb": "Ordinateur",
+                            "rgb1": "Ordinateur 1",
+                            "rgb2": "Ordinateur 2",
+                            "rgb3": "Ordinateur 3",
+                            "sdi": "3G-SDI",
+                            "smartsystem": "Smart System",
+                            "svid": "S-Video",
+                            "usbdisplay": "Affichage USB",
+                            "usbreader": "Lecteur USB",
+                            "vid": "Composite",
+                            "wireless": "Sans fil",
+                            "ypbr": "Composantes",
+                            "ypbr1": "Composant 1",
+                            "ypbr2": "Composant 2"
+                        }
+                    }
+                }
+            }
+        },
         "number": {
             "bgain": {
                 "name": "Gain Bleu"

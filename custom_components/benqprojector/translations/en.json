@@ -7,7 +7,7 @@
         "error": {
             "cannot_connect": "Failed to connect",
             "cannot_detect_model_when_off": "Cannot detect projector model if projector is powered off. Power on the projector and try again.",
-            "nonexisting_serial_port": "Serial poort does not exist",
+            "nonexisting_serial_port": "Serial port does not exist",
             "not_same_device": "This is another projector than the configured one",
             "unknown": "Unexpected error"
         },
@@ -15,23 +15,25 @@
             "reconfigure": {
                 "data": {
                     "baud_rate": "Baud rate",
-                    "serial_port": "Serial Port"
+                    "serial_port": "Serial port"
                 },
                 "data_description": {
                     "baud_rate": "The configured baud rate of the projector.",
                     "serial_port": "The serial port the BenQ projector is connected to."
                 },
+                "description": "I’ve put a lot of time and effort into developing and maintaining this integration. If you find it useful, please consider supporting its continued development by [sponsoring me on GitHub]({github_sponsors_url}) or [buying me a coffee ☕️]({buymeacoffee_url}).\n\nYour support is greatly appreciated and helps keep me motivated to continue developing and maintaining this integration!",
                 "title": "Reconfigure {title}"
             },
             "user": {
                 "data": {
                     "baud_rate": "Baud rate",
-                    "serial_port": "Serial Port"
+                    "serial_port": "Serial port"
                 },
                 "data_description": {
                     "baud_rate": "The configured baud rate of the projector.",
                     "serial_port": "The serial port the BenQ projector is connected to."
                 },
+                "description": "Some projectors can't be detected when they're turned off. If the projector is currently off, turn it on and try again.\n\nI’ve put a lot of time and effort into developing and maintaining this integration. If you find it useful, please consider supporting its continued development by [sponsoring me on GitHub]({github_sponsors_url}) or [buying me a coffee ☕️]({buymeacoffee_url}).\n\nYour support is greatly appreciated and helps keep me motivated to continue developing and maintaining this integration!",
                 "title": "BenQ Projector"
             }
         }

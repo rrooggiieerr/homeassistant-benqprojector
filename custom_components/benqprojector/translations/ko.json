@@ -1,0 +1,344 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "기기가 이미 구성되었습니다",
+            "reconfigure_successful": "재구성에 성공했습니다"
+        },
+        "error": {
+            "cannot_connect": "연결하지 못했습니다",
+            "cannot_detect_model_when_off": "프로젝터가 꺼져 있으면 모델을 감지할 수 없습니다. 프로젝터를 켜고 다시 시도하세요.",
+            "nonexisting_serial_port": "직렬 포트가 없습니다",
+            "not_same_device": "구성된 프로젝터와 다른 프로젝터입니다",
+            "unknown": "예상치 못한 오류가 발생했습니다"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "baud_rate": "전송 속도",
+                    "serial_port": "직렬 포트"
+                },
+                "data_description": {
+                    "baud_rate": "프로젝터에 구성된 전송 속도입니다.",
+                    "serial_port": "BenQ 프로젝터가 연결된 직렬 포트입니다."
+                },
+                "description": "이 통합구성요소를 개발하고 유지 관리하는 데 많은 시간과 노력을 들였습니다. 유용하다고 생각되시면 [GitHub에서 후원하기]({github_sponsors_url}) 또는 [커피 한 잔 사주기 ☕️]({buymeacoffee_url})로 지속적인 개발을 지원해 주세요.\n\n여러분의 지원에 깊이 감사드리며, 이 통합구성요소를 계속 개발하고 유지 관리하는 데 큰 힘이 됩니다!",
+                "title": "{title} 재구성"
+            },
+            "user": {
+                "data": {
+                    "baud_rate": "전송 속도",
+                    "serial_port": "직렬 포트"
+                },
+                "data_description": {
+                    "baud_rate": "프로젝터에 구성된 전송 속도입니다.",
+                    "serial_port": "BenQ 프로젝터가 연결된 직렬 포트입니다."
+                },
+                "description": "일부 프로젝터는 꺼져 있으면 감지할 수 없습니다. 프로젝터가 꺼져 있으면 켠 후 다시 시도하세요.\n\n이 통합구성요소를 개발하고 유지 관리하는 데 많은 시간과 노력을 들였습니다. 유용하다고 생각되시면 [GitHub에서 후원하기]({github_sponsors_url}) 또는 [커피 한 잔 사주기 ☕️]({buymeacoffee_url})로 지속적인 개발을 지원해 주세요.\n\n여러분의 지원에 깊이 감사드리며, 이 통합구성요소를 계속 개발하고 유지 관리하는 데 큰 힘이 됩니다!",
+                "title": "BenQ 프로젝터"
+            }
+        }
+    },
+    "entity": {
+        "media_player": {
+            "projector": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "dp": "DisplayPort",
+                            "dvia": "DVI-A",
+                            "dvid": "DVI-D",
+                            "hdbaset": "HDBaseT",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "network": "회로망",
+                            "rgb": "컴퓨터",
+                            "rgb1": "컴퓨터 1",
+                            "rgb2": "컴퓨터 2",
+                            "rgb3": "컴퓨터 3",
+                            "sdi": "3G-SDI",
+                            "smartsystem": "Smart System",
+                            "svid": "S-Video",
+                            "usbdisplay": "USB 디스플레이",
+                            "usbreader": "USB 리더",
+                            "vid": "컴포지트",
+                            "wireless": "무선",
+                            "ypbr": "컴포넌트",
+                            "ypbr1": "컴포넌트 1",
+                            "ypbr2": "컴포넌트 2"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "bgain": {
+                "name": "파랑 게인"
+            },
+            "boffset": {
+                "name": "파랑 오프셋"
+            },
+            "bri": {
+                "name": "밝기"
+            },
+            "color": {
+                "name": "색상"
+            },
+            "con": {
+                "name": "명암"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "ggain": {
+                "name": "초록 게인"
+            },
+            "goffset": {
+                "name": "초록 오프셋"
+            },
+            "hdrbri": {
+                "name": "HDR 밝기"
+            },
+            "hkeystone": {
+                "name": "수평 키스톤"
+            },
+            "keyst": {
+                "name": "키스톤"
+            },
+            "micvol": {
+                "name": "마이크 볼륨"
+            },
+            "rgain": {
+                "name": "빨강 게인"
+            },
+            "roffset": {
+                "name": "빨강 오프셋"
+            },
+            "sharp": {
+                "name": "선명도"
+            },
+            "vkeystone": {
+                "name": "수직 키스톤"
+            }
+        },
+        "select": {
+            "3d": {
+                "name": "3D 동기화",
+                "state": {
+                    "2d3d": "2D를 3D로",
+                    "auto": "자동",
+                    "da": "반전 끄기",
+                    "fp": "Frame Packing",
+                    "fs": "Sync Frame Sequential",
+                    "iv": "반전",
+                    "nvidia": "NVIDIA",
+                    "off": "꺼짐",
+                    "sbs": "Side by Side",
+                    "tb": "Sync Top Bottom"
+                }
+            },
+            "appmod": {
+                "name": "사진 모드",
+                "state": {
+                    "aicine": "AI Cinema",
+                    "bright": "밝음",
+                    "brightcine": "Bright Cinema",
+                    "cine": "시네마/Rec.709",
+                    "d_cinema": "D. Cinema",
+                    "dci_p3": "DCI-P3 mode/D. Cinema",
+                    "dicom": "DICOM",
+                    "dynamic": "동적",
+                    "filmmaker": "FilmMaker",
+                    "filmmakerhdr": "FilmMaker HDR",
+                    "football": "축구",
+                    "footballbt": "축구 밝게",
+                    "game": "게임",
+                    "hdr": "HDR10",
+                    "hdr10": "HDR10",
+                    "hdraicine": "HDR AI Cinema",
+                    "hdrplus": "HDR+",
+                    "hlg": "HLG",
+                    "infographic": "인포그래픽",
+                    "isfday": "ISF Day",
+                    "isfnight": "ISF Night",
+                    "livingroom": "거실",
+                    "preset": "프레젠테이션",
+                    "silence": "고요",
+                    "sport": "스포츠",
+                    "srgb": "sRGB",
+                    "std": "표준/선명",
+                    "threed": "3D",
+                    "thx": "THX",
+                    "user1": "사용자 1",
+                    "user2": "사용자 2",
+                    "user3": "사용자 3",
+                    "vivid": "선명"
+                }
+            },
+            "asp": {
+                "name": "화면 비율",
+                "state": {
+                    "2_35": "2.35:1",
+                    "2_4": "2.4:1",
+                    "2_4_1": "2.4:1",
+                    "4_3": "4:3",
+                    "16_10": "16:10",
+                    "16_6": "16:6",
+                    "16_9": "16:9",
+                    "anam": "아나모픽",
+                    "anam16_9": "아나모픽 16:9",
+                    "anam2_35": "아나모픽 2.35:1",
+                    "auto": "자동",
+                    "lbox": "Letterbox",
+                    "real": "실제",
+                    "wide": "와이드"
+                }
+            },
+            "audiosour": {
+                "name": "오디오 소스",
+                "state": {
+                    "hdmi": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "off": "꺼짐",
+                    "rgb": "컴퓨터 1",
+                    "rgb2": "컴퓨터 2",
+                    "vid": "비디오/S-Video",
+                    "ypbr": "컴포넌트"
+                }
+            },
+            "ct": {
+                "name": "색 온도",
+                "state": {
+                    "cool": "차갑게",
+                    "cooler": "더 차갑게",
+                    "native": "네이티브",
+                    "normal": "정상",
+                    "warm": "따뜻한",
+                    "warmer": "더 따뜻하게"
+                }
+            },
+            "lampm": {
+                "name": "램프 모드",
+                "state": {
+                    "custom": "사용자 지정",
+                    "dimming": "디밍",
+                    "dualbr": "dualbr",
+                    "dualre": "dualre",
+                    "eco": "에코",
+                    "lnor": "정상",
+                    "seco": "SmartEco",
+                    "seco2": "SmartEco 2",
+                    "seco3": "SmartEco 3",
+                    "single": "single",
+                    "singleeco": "singleeco"
+                }
+            },
+            "menuposition": {
+                "name": "메뉴 위치",
+                "state": {
+                    "bl": "왼쪽 아래",
+                    "br": "오른쪽 아래",
+                    "cen": "가운데",
+                    "center": "가운데",
+                    "tl": "왼쪽 위",
+                    "tr": "오른쪽 위"
+                }
+            },
+            "pp": {
+                "name": "프로젝터 위치",
+                "state": {
+                    "fc": "천장 앞",
+                    "ft": "테이블 앞",
+                    "rc": "천장 뒤",
+                    "re": "테이블 뒤"
+                }
+            },
+            "rr": {
+                "name": "리모컨 수신부",
+                "state": {
+                    "f": "앞",
+                    "fr": "앞 + 뒤",
+                    "off": "꺼짐",
+                    "on": "켜짐",
+                    "r": "뒤",
+                    "t": "위",
+                    "tf": "위 + 앞",
+                    "tr": "위 + 뒤"
+                }
+            }
+        },
+        "sensor": {
+            "ltim": {
+                "name": "램프 사용 시간"
+            },
+            "ltim1": {
+                "name": "램프 1 사용 시간"
+            },
+            "ltim2": {
+                "name": "램프 2 사용 시간"
+            }
+        },
+        "switch": {
+            "amxdd": {
+                "name": "AMX Device Discovery"
+            },
+            "autopower": {
+                "name": "신호로 전원 켜기"
+            },
+            "bc": {
+                "name": "Brilliant Color"
+            },
+            "blank": {
+                "name": "화면 끄기"
+            },
+            "broadcasting": {
+                "name": "브로드캐스팅"
+            },
+            "directpower": {
+                "name": "직접 전원 켜기"
+            },
+            "freeze": {
+                "name": "꼭 매달리게 하다"
+            },
+            "highaltitude": {
+                "name": "고지대 모드"
+            },
+            "ins": {
+                "name": "즉시 켜기"
+            },
+            "led": {
+                "name": "LED 표시등"
+            },
+            "lpsaver": {
+                "name": "램프 절약 모드"
+            },
+            "prjlogincode": {
+                "name": "투사 로그인 코드"
+            },
+            "qas": {
+                "name": "빠른 자동 검색"
+            },
+            "standbymic": {
+                "name": "대기 설정 마이크"
+            },
+            "standbymnt": {
+                "name": "대기 설정 모니터 출력"
+            },
+            "standbynet": {
+                "name": "대기 설정 네트워크"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "interval": "간격"
+                },
+                "data_description": {}
+            }
+        }
+    }
+}

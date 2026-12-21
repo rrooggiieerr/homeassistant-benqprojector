@@ -1,0 +1,344 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Seade on juba häälestatud",
+            "reconfigure_successful": "Ümberseadistamine õnnestus"
+        },
+        "error": {
+            "cannot_connect": "Ühendamine nurjus",
+            "cannot_detect_model_when_off": "Projektori mudelit ei saa tuvastada, kui projektor on välja lülitatud. Lülita projektor sisse ja proovi uuesti.",
+            "nonexisting_serial_port": "Jadaporti ei ole olemas",
+            "not_same_device": "See on teine projektor kui seadistatu",
+            "unknown": "Ootamatu tõrge"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "baud_rate": "Andmeedastuskiirus",
+                    "serial_port": "Jadaport"
+                },
+                "data_description": {
+                    "baud_rate": "Projektori seadistatud boodikiirus.",
+                    "serial_port": "Jadaport, millega BenQ projektor on ühendatud."
+                },
+                "description": "Olen selle sidumise arendamisse ja hooldamisse panustanud palju aega ja vaeva. Kui pead seda kasulikuks, kaalu selle edasise arenduse toetamist, [sponsoreerides mind GitHubis]({github_sponsors_url}) või [ostes mulle kohvi ☕️]({buymeacoffee_url}).\n\nSinu toetust hinnatakse väga ja see motiveerib mind seda sidumist edasi arendama ja hooldama!",
+                "title": "Seadista {title} uuesti"
+            },
+            "user": {
+                "data": {
+                    "baud_rate": "Andmeedastuskiirus",
+                    "serial_port": "Jadaport"
+                },
+                "data_description": {
+                    "baud_rate": "Projektori seadistatud boodikiirus.",
+                    "serial_port": "Jadaport, millega BenQ projektor on ühendatud."
+                },
+                "description": "Mõnda projektorit ei saa tuvastada, kui see on välja lülitatud. Kui projektor on praegu välja lülitatud, lülita see sisse ja proovi uuesti.\n\nOlen selle sidumise arendamisse ja hooldamisse panustanud palju aega ja vaeva. Kui pead seda kasulikuks, kaalu selle edasise arenduse toetamist, [sponsoreerides mind GitHubis]({github_sponsors_url}) või [ostes mulle kohvi ☕️]({buymeacoffee_url}).\n\nSinu toetust hinnatakse väga ja see motiveerib mind seda sidumist edasi arendama ja hooldama!",
+                "title": "BenQ projektor"
+            }
+        }
+    },
+    "entity": {
+        "media_player": {
+            "projector": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "dp": "DisplayPort",
+                            "dvia": "DVI-A",
+                            "dvid": "DVI-D",
+                            "hdbaset": "HDBaseT",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "network": "Võrk",
+                            "rgb": "Arvuti",
+                            "rgb1": "Arvuti 1",
+                            "rgb2": "Arvuti 2",
+                            "rgb3": "Arvuti 3",
+                            "sdi": "3G-SDI",
+                            "smartsystem": "Smart System",
+                            "svid": "S-Video",
+                            "usbdisplay": "USB-ekraan",
+                            "usbreader": "USB-lugeja",
+                            "vid": "Komposiit",
+                            "wireless": "Juhtmeta",
+                            "ypbr": "Komponent",
+                            "ypbr1": "Component 1",
+                            "ypbr2": "Component 2"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "bgain": {
+                "name": "Sinise võimendus"
+            },
+            "boffset": {
+                "name": "Sinise nihe"
+            },
+            "bri": {
+                "name": "Heledus"
+            },
+            "color": {
+                "name": "Värv"
+            },
+            "con": {
+                "name": "Kontrast"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "ggain": {
+                "name": "Rohelise võimendus"
+            },
+            "goffset": {
+                "name": "Rohelise nihe"
+            },
+            "hdrbri": {
+                "name": "HDR heledus"
+            },
+            "hkeystone": {
+                "name": "Horisontaalne trapetsikorrektsioon"
+            },
+            "keyst": {
+                "name": "Trapetsikorrektsioon"
+            },
+            "micvol": {
+                "name": "Mikrofoni helitugevus"
+            },
+            "rgain": {
+                "name": "Punase võimendus"
+            },
+            "roffset": {
+                "name": "Punase nihe"
+            },
+            "sharp": {
+                "name": "Teravus"
+            },
+            "vkeystone": {
+                "name": "Vertikaalne trapetsikorrektsioon"
+            }
+        },
+        "select": {
+            "3d": {
+                "name": "3D sünkroonimine",
+                "state": {
+                    "2d3d": "2D-st 3D-ks",
+                    "auto": "Automaatne",
+                    "da": "Pööramine väljas",
+                    "fp": "Frame Packing",
+                    "fs": "Sync Frame Sequential",
+                    "iv": "Pööramine",
+                    "nvidia": "NVIDIA",
+                    "off": "Väljas",
+                    "sbs": "Side by Side",
+                    "tb": "Sync Top Bottom"
+                }
+            },
+            "appmod": {
+                "name": "Pildirežiim",
+                "state": {
+                    "aicine": "AI Cinema",
+                    "bright": "Hele",
+                    "brightcine": "Bright Cinema",
+                    "cine": "Kino/Rec.709",
+                    "d_cinema": "D. Cinema",
+                    "dci_p3": "DCI-P3 mode/D. Cinema",
+                    "dicom": "DICOM",
+                    "dynamic": "Dünaamiline",
+                    "filmmaker": "FilmMaker",
+                    "filmmakerhdr": "FilmMaker HDR",
+                    "football": "Jalgpall",
+                    "footballbt": "Jalgpall hele",
+                    "game": "Mäng",
+                    "hdr": "HDR10",
+                    "hdr10": "HDR10",
+                    "hdraicine": "HDR AI Cinema",
+                    "hdrplus": "HDR+",
+                    "hlg": "HLG",
+                    "infographic": "Infograafika",
+                    "isfday": "ISF Day",
+                    "isfnight": "ISF Night",
+                    "livingroom": "Elutuba",
+                    "preset": "Esitlus",
+                    "silence": "Vaikne",
+                    "sport": "Sport",
+                    "srgb": "sRGB",
+                    "std": "Standardne/Erk",
+                    "threed": "3D",
+                    "thx": "THX",
+                    "user1": "Kasutaja 1",
+                    "user2": "Kasutaja 2",
+                    "user3": "Kasutaja 3",
+                    "vivid": "Erk"
+                }
+            },
+            "asp": {
+                "name": "Kuvasuhe",
+                "state": {
+                    "2_35": "2.35:1",
+                    "2_4": "2.4:1",
+                    "2_4_1": "2.4:1",
+                    "4_3": "4:3",
+                    "16_10": "16:10",
+                    "16_6": "16:6",
+                    "16_9": "16:9",
+                    "anam": "Anamorfne",
+                    "anam16_9": "Anamorfne 16:9",
+                    "anam2_35": "Anamorfne 2.35:1",
+                    "auto": "Automaatne",
+                    "lbox": "Letterbox",
+                    "real": "Tegelik",
+                    "wide": "Lai"
+                }
+            },
+            "audiosour": {
+                "name": "Heliallikas",
+                "state": {
+                    "hdmi": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "off": "Väljas",
+                    "rgb": "Arvuti 1",
+                    "rgb2": "Arvuti 2",
+                    "vid": "Video/S-Video",
+                    "ypbr": "Komponent"
+                }
+            },
+            "ct": {
+                "name": "Värvitemperatuur",
+                "state": {
+                    "cool": "Jahe",
+                    "cooler": "Jahedam",
+                    "native": "Algne",
+                    "normal": "Tavaline",
+                    "warm": "Soe",
+                    "warmer": "Soojem"
+                }
+            },
+            "lampm": {
+                "name": "Lambirežiim",
+                "state": {
+                    "custom": "Kohandatud",
+                    "dimming": "Hämardamine",
+                    "dualbr": "dualbr",
+                    "dualre": "dualre",
+                    "eco": "Öko",
+                    "lnor": "Tavaline",
+                    "seco": "SmartEco",
+                    "seco2": "SmartEco 2",
+                    "seco3": "SmartEco 3",
+                    "single": "single",
+                    "singleeco": "singleeco"
+                }
+            },
+            "menuposition": {
+                "name": "Menüü asukoht",
+                "state": {
+                    "bl": "All vasakul",
+                    "br": "All paremal",
+                    "cen": "Keskel",
+                    "center": "Keskel",
+                    "tl": "Üleval vasakul",
+                    "tr": "Üleval paremal"
+                }
+            },
+            "pp": {
+                "name": "Projektori asend",
+                "state": {
+                    "fc": "Lagi ees",
+                    "ft": "Laud ees",
+                    "rc": "Lagi taga",
+                    "re": "Laud taga"
+                }
+            },
+            "rr": {
+                "name": "Kaugjuhtimispuldi vastuvõtja",
+                "state": {
+                    "f": "Ees",
+                    "fr": "Ees + taga",
+                    "off": "Väljas",
+                    "on": "Sees",
+                    "r": "Taga",
+                    "t": "Üleval",
+                    "tf": "Üleval + ees",
+                    "tr": "Üleval + taga"
+                }
+            }
+        },
+        "sensor": {
+            "ltim": {
+                "name": "Lambi aeg"
+            },
+            "ltim1": {
+                "name": "Lambi 1 aeg"
+            },
+            "ltim2": {
+                "name": "Lambi 2 aeg"
+            }
+        },
+        "switch": {
+            "amxdd": {
+                "name": "AMX Device Discovery"
+            },
+            "autopower": {
+                "name": "Sisselülitus signaaliga"
+            },
+            "bc": {
+                "name": "Brilliant Color"
+            },
+            "blank": {
+                "name": "Tühi ekraan"
+            },
+            "broadcasting": {
+                "name": "Edastus"
+            },
+            "directpower": {
+                "name": "Otsene sisselülitus"
+            },
+            "freeze": {
+                "name": "Külmuta"
+            },
+            "highaltitude": {
+                "name": "Kõrgmäestiku režiim"
+            },
+            "ins": {
+                "name": "Kiire sisselülitus"
+            },
+            "led": {
+                "name": "LED-tuli"
+            },
+            "lpsaver": {
+                "name": "Lambi säästurežiim"
+            },
+            "prjlogincode": {
+                "name": "Projektsiooni sisselogimiskood"
+            },
+            "qas": {
+                "name": "Kiire automaatotsing"
+            },
+            "standbymic": {
+                "name": "Ooterežiimi sätted: mikrofon"
+            },
+            "standbymnt": {
+                "name": "Ooterežiimi sätted: monitori väljund"
+            },
+            "standbynet": {
+                "name": "Ooterežiimi sätted: võrk"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "interval": "Intervall"
+                },
+                "data_description": {}
+            }
+        }
+    }
+}

@@ -1,0 +1,344 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Cihaz zaten yapılandırılmış",
+            "reconfigure_successful": "Yeniden yapılandırma başarılı oldu"
+        },
+        "error": {
+            "cannot_connect": "Bağlanma hatası",
+            "cannot_detect_model_when_off": "Projektör kapalıyken modeli algılanamıyor. Projektörü açın ve tekrar deneyin.",
+            "nonexisting_serial_port": "Seri bağlantı noktası mevcut değil",
+            "not_same_device": "Bu, yapılandırılandan farklı bir projektör",
+            "unknown": "Beklenmeyen hata"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "baud_rate": "Baud hızı",
+                    "serial_port": "Seri bağlantı noktası"
+                },
+                "data_description": {
+                    "baud_rate": "Projektörün yapılandırılmış baud hızı.",
+                    "serial_port": "BenQ projektörün bağlı olduğu seri bağlantı noktası."
+                },
+                "description": "Bu entegrasyonu geliştirmek ve sürdürmek için çok zaman ve emek harcadım. Faydalı buluyorsanız, [beni GitHub'da sponsorlayarak]({github_sponsors_url}) ya da [bana bir kahve ısmarlayarak ☕️]({buymeacoffee_url}) gelişimini desteklemeyi düşünebilirsiniz.\n\nDesteğiniz için çok teşekkür ederim; bu entegrasyonu geliştirmeye ve sürdürmeye devam etmem için beni motive ediyor!",
+                "title": "{title} yeniden yapılandır"
+            },
+            "user": {
+                "data": {
+                    "baud_rate": "Baud hızı",
+                    "serial_port": "Seri bağlantı noktası"
+                },
+                "data_description": {
+                    "baud_rate": "Projektörün yapılandırılmış baud hızı.",
+                    "serial_port": "BenQ projektörün bağlı olduğu seri bağlantı noktası."
+                },
+                "description": "Bazı projektörler kapalıyken algılanamaz. Projektör şu anda kapalıysa açın ve tekrar deneyin.\n\nBu entegrasyonu geliştirmek ve sürdürmek için çok zaman ve emek harcadım. Faydalı buluyorsanız, [beni GitHub'da sponsorlayarak]({github_sponsors_url}) ya da [bana bir kahve ısmarlayarak ☕️]({buymeacoffee_url}) gelişimini desteklemeyi düşünebilirsiniz.\n\nDesteğiniz için çok teşekkür ederim; bu entegrasyonu geliştirmeye ve sürdürmeye devam etmem için beni motive ediyor!",
+                "title": "BenQ projektör"
+            }
+        }
+    },
+    "entity": {
+        "media_player": {
+            "projector": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "dp": "DisplayPort",
+                            "dvia": "DVI-A",
+                            "dvid": "DVI-D",
+                            "hdbaset": "HDBaseT",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "network": "Ağ",
+                            "rgb": "Bilgisayar",
+                            "rgb1": "Bilgisayar 1",
+                            "rgb2": "Bilgisayar 2",
+                            "rgb3": "Bilgisayar 3",
+                            "sdi": "3G-SDI",
+                            "smartsystem": "Smart System",
+                            "svid": "S-Video",
+                            "usbdisplay": "USB ekran",
+                            "usbreader": "USB okuyucu",
+                            "vid": "Kompozit",
+                            "wireless": "Kablosuz",
+                            "ypbr": "Komponent",
+                            "ypbr1": "Bileşen 1",
+                            "ypbr2": "Bileşen 2"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "bgain": {
+                "name": "Mavi kazancı"
+            },
+            "boffset": {
+                "name": "Mavi ofseti"
+            },
+            "bri": {
+                "name": "Parlaklık"
+            },
+            "color": {
+                "name": "Renk"
+            },
+            "con": {
+                "name": "Kontrast"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "ggain": {
+                "name": "Yeşil kazancı"
+            },
+            "goffset": {
+                "name": "Yeşil ofseti"
+            },
+            "hdrbri": {
+                "name": "HDR parlaklığı"
+            },
+            "hkeystone": {
+                "name": "Yatay keystone düzeltmesi"
+            },
+            "keyst": {
+                "name": "Keystone düzeltmesi"
+            },
+            "micvol": {
+                "name": "Mikrofon ses seviyesi"
+            },
+            "rgain": {
+                "name": "Kırmızı kazancı"
+            },
+            "roffset": {
+                "name": "Kırmızı ofseti"
+            },
+            "sharp": {
+                "name": "Keskinlik"
+            },
+            "vkeystone": {
+                "name": "Dikey keystone düzeltmesi"
+            }
+        },
+        "select": {
+            "3d": {
+                "name": "3D senkronizasyonu",
+                "state": {
+                    "2d3d": "2D'den 3D'ye",
+                    "auto": "Otomatik",
+                    "da": "Ters çevirme kapalı",
+                    "fp": "Frame Packing",
+                    "fs": "Sync Frame Sequential",
+                    "iv": "Ters çevir",
+                    "nvidia": "NVIDIA",
+                    "off": "Kapalı",
+                    "sbs": "Side by Side",
+                    "tb": "Sync Top Bottom"
+                }
+            },
+            "appmod": {
+                "name": "Resim Modu",
+                "state": {
+                    "aicine": "AI Cinema",
+                    "bright": "Aydınlık",
+                    "brightcine": "Bright Cinema",
+                    "cine": "Sinema/Rec.709",
+                    "d_cinema": "D. Cinema",
+                    "dci_p3": "DCI-P3 mode/D. Cinema",
+                    "dicom": "DICOM",
+                    "dynamic": "Dinamik",
+                    "filmmaker": "FilmMaker",
+                    "filmmakerhdr": "FilmMaker HDR",
+                    "football": "Futbol",
+                    "footballbt": "Futbol parlak",
+                    "game": "Oyun",
+                    "hdr": "HDR10",
+                    "hdr10": "HDR10",
+                    "hdraicine": "HDR AI Cinema",
+                    "hdrplus": "HDR+",
+                    "hlg": "HLG",
+                    "infographic": "İnfografik",
+                    "isfday": "ISF Day",
+                    "isfnight": "ISF Night",
+                    "livingroom": "Oturma odası",
+                    "preset": "Sunum",
+                    "silence": "Sessizlik",
+                    "sport": "Spor",
+                    "srgb": "sRGB",
+                    "std": "Standart/Canlı",
+                    "threed": "3D",
+                    "thx": "THX",
+                    "user1": "Kullanıcı 1",
+                    "user2": "Kullanıcı 2",
+                    "user3": "Kullanıcı 3",
+                    "vivid": "Canlı"
+                }
+            },
+            "asp": {
+                "name": "En boy oranı",
+                "state": {
+                    "2_35": "2.35:1",
+                    "2_4": "2.4:1",
+                    "2_4_1": "2.4:1",
+                    "4_3": "4:3",
+                    "16_10": "16:10",
+                    "16_6": "16:6",
+                    "16_9": "16:9",
+                    "anam": "Anamorfik",
+                    "anam16_9": "Anamorfik 16:9",
+                    "anam2_35": "Anamorfik 2.35:1",
+                    "auto": "Otomatik",
+                    "lbox": "Letterbox",
+                    "real": "Gerçek",
+                    "wide": "Geniş"
+                }
+            },
+            "audiosour": {
+                "name": "Ses kaynağı",
+                "state": {
+                    "hdmi": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "off": "Kapalı",
+                    "rgb": "Bilgisayar 1",
+                    "rgb2": "Bilgisayar 2",
+                    "vid": "Video/S-Video",
+                    "ypbr": "Komponent"
+                }
+            },
+            "ct": {
+                "name": "Renk sıcaklığı",
+                "state": {
+                    "cool": "Soğuk",
+                    "cooler": "Daha soğuk",
+                    "native": "Doğal",
+                    "normal": "Normal",
+                    "warm": "Sıcak",
+                    "warmer": "Daha sıcak"
+                }
+            },
+            "lampm": {
+                "name": "Lamba modu",
+                "state": {
+                    "custom": "Kişiselleştirilmiş",
+                    "dimming": "Karartma",
+                    "dualbr": "dualbr",
+                    "dualre": "dualre",
+                    "eco": "Eko",
+                    "lnor": "Normal",
+                    "seco": "SmartEco",
+                    "seco2": "SmartEco 2",
+                    "seco3": "SmartEco 3",
+                    "single": "single",
+                    "singleeco": "singleeco"
+                }
+            },
+            "menuposition": {
+                "name": "Menü konumu",
+                "state": {
+                    "bl": "Sol alt",
+                    "br": "Sağ alt",
+                    "cen": "Orta",
+                    "center": "Orta",
+                    "tl": "Sol üst",
+                    "tr": "Sağ üst"
+                }
+            },
+            "pp": {
+                "name": "Projektör konumu",
+                "state": {
+                    "fc": "Ön tavan",
+                    "ft": "Ön masa",
+                    "rc": "Arka tavan",
+                    "re": "Arka masa"
+                }
+            },
+            "rr": {
+                "name": "Uzaktan kumanda alıcısı",
+                "state": {
+                    "f": "Ön",
+                    "fr": "Ön + arka",
+                    "off": "Kapalı",
+                    "on": "Açık",
+                    "r": "Arka",
+                    "t": "Üst",
+                    "tf": "Üst + ön",
+                    "tr": "Üst + arka"
+                }
+            }
+        },
+        "sensor": {
+            "ltim": {
+                "name": "Lamba süresi"
+            },
+            "ltim1": {
+                "name": "Lamba 1 süresi"
+            },
+            "ltim2": {
+                "name": "Lamba 2 süresi"
+            }
+        },
+        "switch": {
+            "amxdd": {
+                "name": "AMX Device Discovery"
+            },
+            "autopower": {
+                "name": "Sinyalle açılma"
+            },
+            "bc": {
+                "name": "Brilliant Color"
+            },
+            "blank": {
+                "name": "Boş ekran"
+            },
+            "broadcasting": {
+                "name": "Yayın"
+            },
+            "directpower": {
+                "name": "Doğrudan açılma"
+            },
+            "freeze": {
+                "name": "Dondur"
+            },
+            "highaltitude": {
+                "name": "Yüksek rakım modu"
+            },
+            "ins": {
+                "name": "Anında açılma"
+            },
+            "led": {
+                "name": "LED göstergesi"
+            },
+            "lpsaver": {
+                "name": "Lamba tasarruf modu"
+            },
+            "prjlogincode": {
+                "name": "Projeksiyon giriş kodu"
+            },
+            "qas": {
+                "name": "Hızlı otomatik arama"
+            },
+            "standbymic": {
+                "name": "Bekleme ayarları mikrofon"
+            },
+            "standbymnt": {
+                "name": "Bekleme ayarları monitör çıkışı"
+            },
+            "standbynet": {
+                "name": "Bekleme ayarları ağ"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "interval": "Aralık"
+                },
+                "data_description": {}
+            }
+        }
+    }
+}

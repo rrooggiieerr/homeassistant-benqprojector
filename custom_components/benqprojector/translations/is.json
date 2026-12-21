@@ -1,0 +1,344 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Tækið er þegar skráð",
+            "reconfigure_successful": "Endurstilling tókst"
+        },
+        "error": {
+            "cannot_connect": "Tókst ekki að tengjast",
+            "cannot_detect_model_when_off": "Ekki er hægt að greina gerð skjávarpans þegar slökkt er á honum. Kveiktu á skjávarpanum og reyndu aftur.",
+            "nonexisting_serial_port": "Raðtengið er ekki til",
+            "not_same_device": "Þetta er annar skjávarpi en sá sem er stilltur",
+            "unknown": "Óvænt villa"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "baud_rate": "Baudhraði",
+                    "serial_port": "Raðtengi"
+                },
+                "data_description": {
+                    "baud_rate": "Stilltur baudhraði skjávarpans.",
+                    "serial_port": "Raðtengið sem BenQ-skjávarpinn er tengdur við."
+                },
+                "description": "Ég hef lagt mikinn tíma og vinnu í að þróa og viðhalda þessari samþættingu. Ef þér finnst hún gagnleg skaltu íhuga að styðja áframhaldandi þróun hennar með því að [styrkja mig á GitHub]({github_sponsors_url}) eða [kaupa handa mér kaffibolla ☕️]({buymeacoffee_url}).\n\nStuðningur þinn er mjög vel þeginn og hvetur mig til að halda áfram að þróa og viðhalda þessari samþættingu!",
+                "title": "Endurstilla {title}"
+            },
+            "user": {
+                "data": {
+                    "baud_rate": "Baudhraði",
+                    "serial_port": "Raðtengi"
+                },
+                "data_description": {
+                    "baud_rate": "Stilltur baudhraði skjávarpans.",
+                    "serial_port": "Raðtengið sem BenQ-skjávarpinn er tengdur við."
+                },
+                "description": "Ekki er hægt að greina suma skjávarpa þegar slökkt er á þeim. Ef slökkt er á skjávarpanum skaltu kveikja á honum og reyna aftur.\n\nÉg hef lagt mikinn tíma og vinnu í að þróa og viðhalda þessari samþættingu. Ef þér finnst hún gagnleg skaltu íhuga að styðja áframhaldandi þróun hennar með því að [styrkja mig á GitHub]({github_sponsors_url}) eða [kaupa handa mér kaffibolla ☕️]({buymeacoffee_url}).\n\nStuðningur þinn er mjög vel þeginn og hvetur mig til að halda áfram að þróa og viðhalda þessari samþættingu!",
+                "title": "BenQ-skjávarpi"
+            }
+        }
+    },
+    "entity": {
+        "media_player": {
+            "projector": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "dp": "DisplayPort",
+                            "dvia": "DVI-A",
+                            "dvid": "DVI-D",
+                            "hdbaset": "HDBaseT",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "network": "Netkerfi",
+                            "rgb": "Tölva",
+                            "rgb1": "Tölva 1",
+                            "rgb2": "Tölva 2",
+                            "rgb3": "Tölva 3",
+                            "sdi": "3G-SDI",
+                            "smartsystem": "Smart System",
+                            "svid": "S-Video",
+                            "usbdisplay": "USB-skjár",
+                            "usbreader": "USB-lesari",
+                            "vid": "Samsett",
+                            "wireless": "Þráðlaust",
+                            "ypbr": "Íhlutir",
+                            "ypbr1": "Íhlutir 1",
+                            "ypbr2": "Íhlutir 2"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "bgain": {
+                "name": "Blá mögnun"
+            },
+            "boffset": {
+                "name": "Blá hliðrun"
+            },
+            "bri": {
+                "name": "Birtustig"
+            },
+            "color": {
+                "name": "Litur"
+            },
+            "con": {
+                "name": "Birtuskil"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "ggain": {
+                "name": "Græn mögnun"
+            },
+            "goffset": {
+                "name": "Græn hliðrun"
+            },
+            "hdrbri": {
+                "name": "HDR-birtustig"
+            },
+            "hkeystone": {
+                "name": "Lárétt trapisuleiðrétting"
+            },
+            "keyst": {
+                "name": "Trapisuleiðrétting"
+            },
+            "micvol": {
+                "name": "Hljóðstyrkur hljóðnema"
+            },
+            "rgain": {
+                "name": "Rauð mögnun"
+            },
+            "roffset": {
+                "name": "Rauð hliðrun"
+            },
+            "sharp": {
+                "name": "Skerpa"
+            },
+            "vkeystone": {
+                "name": "Lóðrétt trapisuleiðrétting"
+            }
+        },
+        "select": {
+            "3d": {
+                "name": "3D-samstilling",
+                "state": {
+                    "2d3d": "2D í 3D",
+                    "auto": "Sjálfvirkt",
+                    "da": "Viðsnúningur af",
+                    "fp": "Frame Packing",
+                    "fs": "Sync Frame Sequential",
+                    "iv": "Snúa við",
+                    "nvidia": "NVIDIA",
+                    "off": "Slökkt",
+                    "sbs": "Side by Side",
+                    "tb": "Sync Top Bottom"
+                }
+            },
+            "appmod": {
+                "name": "Myndhamur",
+                "state": {
+                    "aicine": "AI Cinema",
+                    "bright": "Bjart",
+                    "brightcine": "Bright Cinema",
+                    "cine": "Kvikmynd/Rec.709",
+                    "d_cinema": "D. Cinema",
+                    "dci_p3": "DCI-P3 mode/D. Cinema",
+                    "dicom": "DICOM",
+                    "dynamic": "Kvikt",
+                    "filmmaker": "FilmMaker",
+                    "filmmakerhdr": "FilmMaker HDR",
+                    "football": "Fótbolti",
+                    "footballbt": "Fótbolti bjart",
+                    "game": "Leikur",
+                    "hdr": "HDR10",
+                    "hdr10": "HDR10",
+                    "hdraicine": "HDR AI Cinema",
+                    "hdrplus": "HDR+",
+                    "hlg": "HLG",
+                    "infographic": "Upplýsingagrafík",
+                    "isfday": "ISF Day",
+                    "isfnight": "ISF Night",
+                    "livingroom": "Stofa",
+                    "preset": "Kynning",
+                    "silence": "Hljóðlátt",
+                    "sport": "Íþróttir",
+                    "srgb": "sRGB",
+                    "std": "Staðlað/Líflegt",
+                    "threed": "3D",
+                    "thx": "THX",
+                    "user1": "Notandi 1",
+                    "user2": "Notandi 2",
+                    "user3": "Notandi 3",
+                    "vivid": "Líflegt"
+                }
+            },
+            "asp": {
+                "name": "Myndhlutfall",
+                "state": {
+                    "2_35": "2.35:1",
+                    "2_4": "2.4:1",
+                    "2_4_1": "2.4:1",
+                    "4_3": "4:3",
+                    "16_10": "16:10",
+                    "16_6": "16:6",
+                    "16_9": "16:9",
+                    "anam": "Anamorfískt",
+                    "anam16_9": "Anamorfískt 16:9",
+                    "anam2_35": "Anamorfískt 2.35:1",
+                    "auto": "Sjálfvirkt",
+                    "lbox": "Letterbox",
+                    "real": "Raunverulegt",
+                    "wide": "Breitt"
+                }
+            },
+            "audiosour": {
+                "name": "Hljóðgjafi",
+                "state": {
+                    "hdmi": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "off": "Slökkt",
+                    "rgb": "Tölva 1",
+                    "rgb2": "Tölva 2",
+                    "vid": "Myndband/S-Video",
+                    "ypbr": "Íhlutir"
+                }
+            },
+            "ct": {
+                "name": "Litahiti",
+                "state": {
+                    "cool": "Kalt",
+                    "cooler": "Kaldara",
+                    "native": "Upprunalegt",
+                    "normal": "Venjulegt",
+                    "warm": "Hlýtt",
+                    "warmer": "Hlýrra"
+                }
+            },
+            "lampm": {
+                "name": "Peruhamur",
+                "state": {
+                    "custom": "Sérsniðið",
+                    "dimming": "Deyfing",
+                    "dualbr": "dualbr",
+                    "dualre": "dualre",
+                    "eco": "Spar",
+                    "lnor": "Venjulegt",
+                    "seco": "SmartEco",
+                    "seco2": "SmartEco 2",
+                    "seco3": "SmartEco 3",
+                    "single": "single",
+                    "singleeco": "singleeco"
+                }
+            },
+            "menuposition": {
+                "name": "Staðsetning valmyndar",
+                "state": {
+                    "bl": "Neðst til vinstri",
+                    "br": "Neðst til hægri",
+                    "cen": "Miðja",
+                    "center": "Miðja",
+                    "tl": "Efst til vinstri",
+                    "tr": "Efst til hægri"
+                }
+            },
+            "pp": {
+                "name": "Staðsetning skjávarpa",
+                "state": {
+                    "fc": "Loft að framan",
+                    "ft": "Borð að framan",
+                    "rc": "Loft að aftan",
+                    "re": "Borð að aftan"
+                }
+            },
+            "rr": {
+                "name": "Móttakari fjarstýringar",
+                "state": {
+                    "f": "Framan",
+                    "fr": "Framan + aftan",
+                    "off": "Slökkt",
+                    "on": "Í gangi",
+                    "r": "Aftan",
+                    "t": "Efst",
+                    "tf": "Efst + framan",
+                    "tr": "Efst + aftan"
+                }
+            }
+        },
+        "sensor": {
+            "ltim": {
+                "name": "Perutími"
+            },
+            "ltim1": {
+                "name": "Tími peru 1"
+            },
+            "ltim2": {
+                "name": "Tími peru 2"
+            }
+        },
+        "switch": {
+            "amxdd": {
+                "name": "AMX Device Discovery"
+            },
+            "autopower": {
+                "name": "Ræsing við merki"
+            },
+            "bc": {
+                "name": "Brilliant Color"
+            },
+            "blank": {
+                "name": "Auður skjár"
+            },
+            "broadcasting": {
+                "name": "Útsending"
+            },
+            "directpower": {
+                "name": "Bein ræsing"
+            },
+            "freeze": {
+                "name": "Frysta mynd"
+            },
+            "highaltitude": {
+                "name": "Háfjallahamur"
+            },
+            "ins": {
+                "name": "Tafarlaus ræsing"
+            },
+            "led": {
+                "name": "LED-ljós"
+            },
+            "lpsaver": {
+                "name": "Perusparnaðarhamur"
+            },
+            "prjlogincode": {
+                "name": "Innskráningarkóði vörpunar"
+            },
+            "qas": {
+                "name": "Hröð sjálfvirk leit"
+            },
+            "standbymic": {
+                "name": "Biðstöðustillingar hljóðnemi"
+            },
+            "standbymnt": {
+                "name": "Biðstöðustillingar skjáúttak"
+            },
+            "standbynet": {
+                "name": "Biðstöðustillingar netkerfi"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "interval": "Bil"
+                },
+                "data_description": {}
+            }
+        }
+    }
+}

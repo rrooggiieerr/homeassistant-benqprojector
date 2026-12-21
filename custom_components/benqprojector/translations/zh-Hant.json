@@ -1,0 +1,344 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "裝置已經設定完成",
+            "reconfigure_successful": "重新設定成功"
+        },
+        "error": {
+            "cannot_connect": "連線失敗",
+            "cannot_detect_model_when_off": "投影機關閉時無法偵測其型號。請開啟投影機後再試一次。",
+            "nonexisting_serial_port": "序列埠不存在",
+            "not_same_device": "這不是已設定的投影機",
+            "unknown": "未預期錯誤"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "baud_rate": "傳輸率",
+                    "serial_port": "序列埠"
+                },
+                "data_description": {
+                    "baud_rate": "投影機設定的鮑率。",
+                    "serial_port": "BenQ 投影機所連接的序列埠。"
+                },
+                "description": "我在開發與維護此整合上投入了大量時間與心力。如果您覺得它實用，請考慮透過[在 GitHub 上贊助我]({github_sponsors_url})或[請我喝杯咖啡 ☕️]({buymeacoffee_url})來支持它的持續開發。\n\n非常感謝您的支持，這讓我有動力繼續開發與維護此整合！",
+                "title": "重新設定 {title}"
+            },
+            "user": {
+                "data": {
+                    "baud_rate": "傳輸率",
+                    "serial_port": "序列埠"
+                },
+                "data_description": {
+                    "baud_rate": "投影機設定的鮑率。",
+                    "serial_port": "BenQ 投影機所連接的序列埠。"
+                },
+                "description": "部分投影機關閉時無法被偵測到。如果投影機目前處於關閉狀態，請開啟投影機後再試一次。\n\n我在開發與維護此整合上投入了大量時間與心力。如果您覺得它實用，請考慮透過[在 GitHub 上贊助我]({github_sponsors_url})或[請我喝杯咖啡 ☕️]({buymeacoffee_url})來支持它的持續開發。\n\n非常感謝您的支持，這讓我有動力繼續開發與維護此整合！",
+                "title": "BenQ 投影機"
+            }
+        }
+    },
+    "entity": {
+        "media_player": {
+            "projector": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "dp": "DisplayPort",
+                            "dvia": "DVI-A",
+                            "dvid": "DVI-D",
+                            "hdbaset": "HDBaseT",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "network": "網路",
+                            "rgb": "電腦",
+                            "rgb1": "電腦 1",
+                            "rgb2": "電腦 2",
+                            "rgb3": "電腦 3",
+                            "sdi": "3G-SDI",
+                            "smartsystem": "Smart System",
+                            "svid": "S-Video",
+                            "usbdisplay": "USB 顯示",
+                            "usbreader": "USB 讀卡機",
+                            "vid": "複合視訊",
+                            "wireless": "無線",
+                            "ypbr": "色差端子",
+                            "ypbr1": "色差 1",
+                            "ypbr2": "色差 2"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "bgain": {
+                "name": "藍色增益"
+            },
+            "boffset": {
+                "name": "藍色偏移"
+            },
+            "bri": {
+                "name": "亮度"
+            },
+            "color": {
+                "name": "色彩"
+            },
+            "con": {
+                "name": "對比"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "ggain": {
+                "name": "綠色增益"
+            },
+            "goffset": {
+                "name": "綠色偏移"
+            },
+            "hdrbri": {
+                "name": "HDR 亮度"
+            },
+            "hkeystone": {
+                "name": "水平梯形修正"
+            },
+            "keyst": {
+                "name": "梯形修正"
+            },
+            "micvol": {
+                "name": "麥克風音量"
+            },
+            "rgain": {
+                "name": "紅色增益"
+            },
+            "roffset": {
+                "name": "紅色偏移"
+            },
+            "sharp": {
+                "name": "銳利度"
+            },
+            "vkeystone": {
+                "name": "垂直梯形修正"
+            }
+        },
+        "select": {
+            "3d": {
+                "name": "3D 同步",
+                "state": {
+                    "2d3d": "2D 轉 3D",
+                    "auto": "自動",
+                    "da": "關閉反轉",
+                    "fp": "Frame Packing",
+                    "fs": "Sync Frame Sequential",
+                    "iv": "反轉",
+                    "nvidia": "NVIDIA",
+                    "off": "關閉",
+                    "sbs": "Side by Side",
+                    "tb": "Sync Top Bottom"
+                }
+            },
+            "appmod": {
+                "name": "圖片模式",
+                "state": {
+                    "aicine": "AI Cinema",
+                    "bright": "明亮",
+                    "brightcine": "Bright Cinema",
+                    "cine": "劇院/Rec.709",
+                    "d_cinema": "D. Cinema",
+                    "dci_p3": "DCI-P3 mode/D. Cinema",
+                    "dicom": "DICOM",
+                    "dynamic": "動態",
+                    "filmmaker": "FilmMaker",
+                    "filmmakerhdr": "FilmMaker HDR",
+                    "football": "足球",
+                    "footballbt": "足球明亮",
+                    "game": "遊戲",
+                    "hdr": "HDR10",
+                    "hdr10": "HDR10",
+                    "hdraicine": "HDR AI Cinema",
+                    "hdrplus": "HDR+",
+                    "hlg": "HLG",
+                    "infographic": "資訊圖表",
+                    "isfday": "ISF Day",
+                    "isfnight": "ISF Night",
+                    "livingroom": "客廳",
+                    "preset": "簡報",
+                    "silence": "靜音",
+                    "sport": "運動",
+                    "srgb": "sRGB",
+                    "std": "標準/鮮豔",
+                    "threed": "3D",
+                    "thx": "THX",
+                    "user1": "使用者 1",
+                    "user2": "使用者 2",
+                    "user3": "使用者 3",
+                    "vivid": "鮮豔"
+                }
+            },
+            "asp": {
+                "name": "長寬比",
+                "state": {
+                    "2_35": "2.35:1",
+                    "2_4": "2.4:1",
+                    "2_4_1": "2.4:1",
+                    "4_3": "4:3",
+                    "16_10": "16:10",
+                    "16_6": "16:6",
+                    "16_9": "16:9",
+                    "anam": "變形寬銀幕",
+                    "anam16_9": "變形寬銀幕 16:9",
+                    "anam2_35": "變形寬銀幕 2.35:1",
+                    "auto": "自動",
+                    "lbox": "Letterbox",
+                    "real": "真實",
+                    "wide": "寬螢幕"
+                }
+            },
+            "audiosour": {
+                "name": "音訊來源",
+                "state": {
+                    "hdmi": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "off": "關閉",
+                    "rgb": "電腦 1",
+                    "rgb2": "電腦 2",
+                    "vid": "視訊/S-Video",
+                    "ypbr": "色差端子"
+                }
+            },
+            "ct": {
+                "name": "色溫",
+                "state": {
+                    "cool": "冷色",
+                    "cooler": "更冷",
+                    "native": "原生",
+                    "normal": "正常",
+                    "warm": "溫暖",
+                    "warmer": "更暖"
+                }
+            },
+            "lampm": {
+                "name": "燈泡模式",
+                "state": {
+                    "custom": "自訂",
+                    "dimming": "調光",
+                    "dualbr": "dualbr",
+                    "dualre": "dualre",
+                    "eco": "節能",
+                    "lnor": "正常",
+                    "seco": "SmartEco",
+                    "seco2": "SmartEco 2",
+                    "seco3": "SmartEco 3",
+                    "single": "single",
+                    "singleeco": "singleeco"
+                }
+            },
+            "menuposition": {
+                "name": "選單位置",
+                "state": {
+                    "bl": "左下",
+                    "br": "右下",
+                    "cen": "置中",
+                    "center": "置中",
+                    "tl": "左上",
+                    "tr": "右上"
+                }
+            },
+            "pp": {
+                "name": "投影機位置",
+                "state": {
+                    "fc": "前方吊掛",
+                    "ft": "前方桌面",
+                    "rc": "後方吊掛",
+                    "re": "後方桌面"
+                }
+            },
+            "rr": {
+                "name": "遙控接收器",
+                "state": {
+                    "f": "前方",
+                    "fr": "前方 + 後方",
+                    "off": "關閉",
+                    "on": "開啟",
+                    "r": "後方",
+                    "t": "頂部",
+                    "tf": "頂部 + 前方",
+                    "tr": "頂部 + 後方"
+                }
+            }
+        },
+        "sensor": {
+            "ltim": {
+                "name": "燈泡時數"
+            },
+            "ltim1": {
+                "name": "燈泡 1 時數"
+            },
+            "ltim2": {
+                "name": "燈泡 2 時數"
+            }
+        },
+        "switch": {
+            "amxdd": {
+                "name": "AMX Device Discovery"
+            },
+            "autopower": {
+                "name": "訊號開機"
+            },
+            "bc": {
+                "name": "Brilliant Color"
+            },
+            "blank": {
+                "name": "黑畫面"
+            },
+            "broadcasting": {
+                "name": "廣播"
+            },
+            "directpower": {
+                "name": "直接開機"
+            },
+            "freeze": {
+                "name": "結凍"
+            },
+            "highaltitude": {
+                "name": "高海拔模式"
+            },
+            "ins": {
+                "name": "即時開機"
+            },
+            "led": {
+                "name": "LED 指示燈"
+            },
+            "lpsaver": {
+                "name": "燈泡節能模式"
+            },
+            "prjlogincode": {
+                "name": "投影登入碼"
+            },
+            "qas": {
+                "name": "快速自動搜尋"
+            },
+            "standbymic": {
+                "name": "待機設定 麥克風"
+            },
+            "standbymnt": {
+                "name": "待機設定 顯示器輸出"
+            },
+            "standbynet": {
+                "name": "待機設定 網路"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "interval": "間隔"
+                },
+                "data_description": {}
+            }
+        }
+    }
+}

@@ -1,7 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "设备已经配置",
+            "already_configured": "设备已配置",
             "reconfigure_successful": "重新配置成功"
         },
         "error": {
@@ -21,6 +21,7 @@
                     "baud_rate": "投影仪配置使用的波特率",
                     "serial_port": "连接至投影仪的串口"
                 },
+                "description": "我在开发和维护这个集成上投入了大量的时间和精力。如果你觉得它有用，请考虑通过[在 GitHub 上赞助我]({github_sponsors_url})或[请我喝杯咖啡 ☕️]({buymeacoffee_url})来支持它的持续开发。\n\n非常感谢你的支持，这让我有动力继续开发和维护这个集成！",
                 "title": "重新配置 {title}"
             },
             "user": {
@@ -32,6 +33,7 @@
                     "baud_rate": "投影仪配置使用的波特率",
                     "serial_port": "连接至投影仪的串口"
                 },
+                "description": "部分投影仪关闭时无法被检测到。如果投影仪当前处于关闭状态，请打开投影仪后重试。\n\n我在开发和维护这个集成上投入了大量的时间和精力。如果你觉得它有用，请考虑通过[在 GitHub 上赞助我]({github_sponsors_url})或[请我喝杯咖啡 ☕️]({buymeacoffee_url})来支持它的持续开发。\n\n非常感谢你的支持，这让我有动力继续开发和维护这个集成！",
                 "title": "BenQ 投影仪"
             }
         }

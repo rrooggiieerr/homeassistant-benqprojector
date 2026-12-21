@@ -1,0 +1,344 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Toestel is reeds gekonfigureer",
+            "reconfigure_successful": "Heropstelling was suksesvol"
+        },
+        "error": {
+            "cannot_connect": "Kon nie koppel nie",
+            "cannot_detect_model_when_off": "Kan nie die projektormodel bespeur as die projektor afgeskakel is nie. Skakel die projektor aan en probeer weer.",
+            "nonexisting_serial_port": "Seriële poort bestaan nie",
+            "not_same_device": "Dit is 'n ander projektor as die opgestelde een",
+            "unknown": "Váratlan hiba"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "baud_rate": "Baudtempo",
+                    "serial_port": "Seriële poort"
+                },
+                "data_description": {
+                    "baud_rate": "Die opgestelde baudtempo van die projektor.",
+                    "serial_port": "Die seriële poort waaraan die BenQ-projektor gekoppel is."
+                },
+                "description": "Ek het baie tyd en moeite in die ontwikkeling en instandhouding van hierdie integrasie gesit. As jy dit nuttig vind, oorweeg dit asseblief om die verdere ontwikkeling te ondersteun deur [my op GitHub te borg]({github_sponsors_url}) of [vir my 'n koffie te koop ☕️]({buymeacoffee_url}).\n\nJou ondersteuning word baie waardeer en hou my gemotiveer om hierdie integrasie verder te ontwikkel en in stand te hou!",
+                "title": "Herkonfigureer {title}"
+            },
+            "user": {
+                "data": {
+                    "baud_rate": "Baudtempo",
+                    "serial_port": "Seriële poort"
+                },
+                "data_description": {
+                    "baud_rate": "Die opgestelde baudtempo van die projektor.",
+                    "serial_port": "Die seriële poort waaraan die BenQ-projektor gekoppel is."
+                },
+                "description": "Sommige projektors kan nie bespeur word wanneer hulle afgeskakel is nie. As die projektor tans af is, skakel dit aan en probeer weer.\n\nEk het baie tyd en moeite in die ontwikkeling en instandhouding van hierdie integrasie gesit. As jy dit nuttig vind, oorweeg dit asseblief om die verdere ontwikkeling te ondersteun deur [my op GitHub te borg]({github_sponsors_url}) of [vir my 'n koffie te koop ☕️]({buymeacoffee_url}).\n\nJou ondersteuning word baie waardeer en hou my gemotiveer om hierdie integrasie verder te ontwikkel en in stand te hou!",
+                "title": "BenQ-projektor"
+            }
+        }
+    },
+    "entity": {
+        "media_player": {
+            "projector": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "dp": "DisplayPort",
+                            "dvia": "DVI-A",
+                            "dvid": "DVI-D",
+                            "hdbaset": "HDBaseT",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "network": "Netwerk",
+                            "rgb": "Rekenaar",
+                            "rgb1": "Rekenaar 1",
+                            "rgb2": "Rekenaar 2",
+                            "rgb3": "Rekenaar 3",
+                            "sdi": "3G-SDI",
+                            "smartsystem": "Smart System",
+                            "svid": "S-Video",
+                            "usbdisplay": "USB-skerm",
+                            "usbreader": "USB-leser",
+                            "vid": "Saamgestelde video",
+                            "wireless": "Draadloos",
+                            "ypbr": "Komponent",
+                            "ypbr1": "Komponent 1",
+                            "ypbr2": "Komponent 2"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "bgain": {
+                "name": "Blou versterking"
+            },
+            "boffset": {
+                "name": "Blou verskuiwing"
+            },
+            "bri": {
+                "name": "Helderheid"
+            },
+            "color": {
+                "name": "Kleur"
+            },
+            "con": {
+                "name": "Kontras"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "ggain": {
+                "name": "Groen versterking"
+            },
+            "goffset": {
+                "name": "Groen verskuiwing"
+            },
+            "hdrbri": {
+                "name": "HDR-helderheid"
+            },
+            "hkeystone": {
+                "name": "Horisontale trapeesiumkorreksie"
+            },
+            "keyst": {
+                "name": "Trapeesiumkorreksie"
+            },
+            "micvol": {
+                "name": "Mikrofoonvolume"
+            },
+            "rgain": {
+                "name": "Rooi versterking"
+            },
+            "roffset": {
+                "name": "Rooi verskuiwing"
+            },
+            "sharp": {
+                "name": "Skerpte"
+            },
+            "vkeystone": {
+                "name": "Vertikale trapeesiumkorreksie"
+            }
+        },
+        "select": {
+            "3d": {
+                "name": "3D-sinkronisasie",
+                "state": {
+                    "2d3d": "2D na 3D",
+                    "auto": "Outomaties",
+                    "da": "Omkeer af",
+                    "fp": "Frame Packing",
+                    "fs": "Sync Frame Sequential",
+                    "iv": "Omkeer",
+                    "nvidia": "NVIDIA",
+                    "off": "Af",
+                    "sbs": "Side by Side",
+                    "tb": "Sync Top Bottom"
+                }
+            },
+            "appmod": {
+                "name": "Beeldmodus",
+                "state": {
+                    "aicine": "AI Cinema",
+                    "bright": "Helder",
+                    "brightcine": "Bright Cinema",
+                    "cine": "Bioskoop/Rec.709",
+                    "d_cinema": "D. Cinema",
+                    "dci_p3": "DCI-P3 mode/D. Cinema",
+                    "dicom": "DICOM",
+                    "dynamic": "Dinamies",
+                    "filmmaker": "FilmMaker",
+                    "filmmakerhdr": "FilmMaker HDR",
+                    "football": "Sokker",
+                    "footballbt": "Sokker helder",
+                    "game": "Speletjie",
+                    "hdr": "HDR10",
+                    "hdr10": "HDR10",
+                    "hdraicine": "HDR AI Cinema",
+                    "hdrplus": "HDR+",
+                    "hlg": "HLG",
+                    "infographic": "Infografika",
+                    "isfday": "ISF Day",
+                    "isfnight": "ISF Night",
+                    "livingroom": "Sitkamer",
+                    "preset": "Aanbieding",
+                    "silence": "Stil",
+                    "sport": "Sport",
+                    "srgb": "sRGB",
+                    "std": "Standaard/Helder",
+                    "threed": "3D",
+                    "thx": "THX",
+                    "user1": "Gebruiker 1",
+                    "user2": "Gebruiker 2",
+                    "user3": "Gebruiker 3",
+                    "vivid": "Lewendig"
+                }
+            },
+            "asp": {
+                "name": "Beeldverhouding",
+                "state": {
+                    "2_35": "2.35:1",
+                    "2_4": "2.4:1",
+                    "2_4_1": "2.4:1",
+                    "4_3": "4:3",
+                    "16_10": "16:10",
+                    "16_6": "16:6",
+                    "16_9": "16:9",
+                    "anam": "Anamorfies",
+                    "anam16_9": "Anamorfies 16:9",
+                    "anam2_35": "Anamorfies 2.35:1",
+                    "auto": "Outomaties",
+                    "lbox": "Letterbox",
+                    "real": "Werklik",
+                    "wide": "Wyd"
+                }
+            },
+            "audiosour": {
+                "name": "Klankbron",
+                "state": {
+                    "hdmi": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "off": "Af",
+                    "rgb": "Rekenaar 1",
+                    "rgb2": "Rekenaar 2",
+                    "vid": "Video/S-Video",
+                    "ypbr": "Komponent"
+                }
+            },
+            "ct": {
+                "name": "Kleurtemperatuur",
+                "state": {
+                    "cool": "Koel",
+                    "cooler": "Koeler",
+                    "native": "Oorspronklik",
+                    "normal": "Normaal",
+                    "warm": "Warm",
+                    "warmer": "Warmer"
+                }
+            },
+            "lampm": {
+                "name": "Lampmodus",
+                "state": {
+                    "custom": "Pasgemaak",
+                    "dimming": "Verdowwing",
+                    "dualbr": "dualbr",
+                    "dualre": "dualre",
+                    "eco": "Eko",
+                    "lnor": "Normaal",
+                    "seco": "SmartEco",
+                    "seco2": "SmartEco 2",
+                    "seco3": "SmartEco 3",
+                    "single": "single",
+                    "singleeco": "singleeco"
+                }
+            },
+            "menuposition": {
+                "name": "Kieslysposisie",
+                "state": {
+                    "bl": "Links onder",
+                    "br": "Regs onder",
+                    "cen": "Middel",
+                    "center": "Middel",
+                    "tl": "Links bo",
+                    "tr": "Regs bo"
+                }
+            },
+            "pp": {
+                "name": "Projektorposisie",
+                "state": {
+                    "fc": "Voor plafon",
+                    "ft": "Voor tafel",
+                    "rc": "Agter plafon",
+                    "re": "Agter tafel"
+                }
+            },
+            "rr": {
+                "name": "Afstandbeheerontvanger",
+                "state": {
+                    "f": "Voor",
+                    "fr": "Voor + agter",
+                    "off": "Af",
+                    "on": "Aan",
+                    "r": "Agter",
+                    "t": "Bo",
+                    "tf": "Bo + voor",
+                    "tr": "Bo + agter"
+                }
+            }
+        },
+        "sensor": {
+            "ltim": {
+                "name": "Lamptyd"
+            },
+            "ltim1": {
+                "name": "Lamp 1-tyd"
+            },
+            "ltim2": {
+                "name": "Lamp 2-tyd"
+            }
+        },
+        "switch": {
+            "amxdd": {
+                "name": "AMX Device Discovery"
+            },
+            "autopower": {
+                "name": "Aanskakel met sein"
+            },
+            "bc": {
+                "name": "Brilliant Color"
+            },
+            "blank": {
+                "name": "Leë skerm"
+            },
+            "broadcasting": {
+                "name": "Uitsending"
+            },
+            "directpower": {
+                "name": "Direkte aanskakeling"
+            },
+            "freeze": {
+                "name": "Vries beeld"
+            },
+            "highaltitude": {
+                "name": "Hoë-hoogte-modus"
+            },
+            "ins": {
+                "name": "Onmiddellik aan"
+            },
+            "led": {
+                "name": "LED-aanwyser"
+            },
+            "lpsaver": {
+                "name": "Lampbesparingsmodus"
+            },
+            "prjlogincode": {
+                "name": "Projeksie-aantekenkode"
+            },
+            "qas": {
+                "name": "Vinnige outomatiese soektog"
+            },
+            "standbymic": {
+                "name": "Bystand-instellings mikrofoon"
+            },
+            "standbymnt": {
+                "name": "Bystand-instellings monitoruitset"
+            },
+            "standbynet": {
+                "name": "Bystand-instellings netwerk"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "interval": "Interval"
+                },
+                "data_description": {}
+            }
+        }
+    }
+}

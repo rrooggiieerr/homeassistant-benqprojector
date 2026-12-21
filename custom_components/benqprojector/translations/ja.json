@@ -1,0 +1,344 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "デバイスはすでに設定されています",
+            "reconfigure_successful": "再設定に成功しました"
+        },
+        "error": {
+            "cannot_connect": "接続に失敗しました",
+            "cannot_detect_model_when_off": "プロジェクターの電源がオフの場合、モデルを検出できません。プロジェクターの電源を入れて、もう一度お試しください。",
+            "nonexisting_serial_port": "シリアルポートが存在しません",
+            "not_same_device": "設定済みのプロジェクターとは別のプロジェクターです",
+            "unknown": "予期しないエラー"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "baud_rate": "ボーレート",
+                    "serial_port": "シリアルポート"
+                },
+                "data_description": {
+                    "baud_rate": "プロジェクターに設定されたボーレート。",
+                    "serial_port": "BenQ プロジェクターが接続されているシリアルポート。"
+                },
+                "description": "この統合の開発とメンテナンスには多くの時間と労力を費やしてきました。役に立つと感じていただけたら、[GitHubでスポンサーになる]({github_sponsors_url})か[コーヒーをおごる ☕️]({buymeacoffee_url})ことで、今後の開発を支援していただけると幸いです。\n\nご支援に心から感謝しています。この統合の開発とメンテナンスを続けるための大きな励みになります！",
+                "title": "{title} を再設定"
+            },
+            "user": {
+                "data": {
+                    "baud_rate": "ボーレート",
+                    "serial_port": "シリアルポート"
+                },
+                "data_description": {
+                    "baud_rate": "プロジェクターに設定されたボーレート。",
+                    "serial_port": "BenQ プロジェクターが接続されているシリアルポート。"
+                },
+                "description": "一部のプロジェクターは電源がオフのときに検出できません。プロジェクターの電源がオフの場合は、電源を入れてもう一度お試しください。\n\nこの統合の開発とメンテナンスには多くの時間と労力を費やしてきました。役に立つと感じていただけたら、[GitHubでスポンサーになる]({github_sponsors_url})か[コーヒーをおごる ☕️]({buymeacoffee_url})ことで、今後の開発を支援していただけると幸いです。\n\nご支援に心から感謝しています。この統合の開発とメンテナンスを続けるための大きな励みになります！",
+                "title": "BenQ プロジェクター"
+            }
+        }
+    },
+    "entity": {
+        "media_player": {
+            "projector": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "dp": "DisplayPort",
+                            "dvia": "DVI-A",
+                            "dvid": "DVI-D",
+                            "hdbaset": "HDBaseT",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "network": "ネットワーク",
+                            "rgb": "コンピューター",
+                            "rgb1": "コンピューター 1",
+                            "rgb2": "コンピューター 2",
+                            "rgb3": "コンピューター 3",
+                            "sdi": "3G-SDI",
+                            "smartsystem": "Smart System",
+                            "svid": "S-Video",
+                            "usbdisplay": "USB ディスプレイ",
+                            "usbreader": "USB リーダー",
+                            "vid": "コンポジット",
+                            "wireless": "ワイヤレス",
+                            "ypbr": "コンポーネント",
+                            "ypbr1": "コンポーネント 1",
+                            "ypbr2": "コンポーネント 2"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "bgain": {
+                "name": "青ゲイン"
+            },
+            "boffset": {
+                "name": "青オフセット"
+            },
+            "bri": {
+                "name": "明るさ"
+            },
+            "color": {
+                "name": "色"
+            },
+            "con": {
+                "name": "コントラスト"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "ggain": {
+                "name": "緑ゲイン"
+            },
+            "goffset": {
+                "name": "緑オフセット"
+            },
+            "hdrbri": {
+                "name": "HDR 明るさ"
+            },
+            "hkeystone": {
+                "name": "水平台形補正"
+            },
+            "keyst": {
+                "name": "台形補正"
+            },
+            "micvol": {
+                "name": "マイク音量"
+            },
+            "rgain": {
+                "name": "赤ゲイン"
+            },
+            "roffset": {
+                "name": "赤オフセット"
+            },
+            "sharp": {
+                "name": "シャープネス"
+            },
+            "vkeystone": {
+                "name": "垂直台形補正"
+            }
+        },
+        "select": {
+            "3d": {
+                "name": "3D同期",
+                "state": {
+                    "2d3d": "2Dから3D",
+                    "auto": "自動",
+                    "da": "反転オフ",
+                    "fp": "Frame Packing",
+                    "fs": "Sync Frame Sequential",
+                    "iv": "反転",
+                    "nvidia": "NVIDIA",
+                    "off": "オフ",
+                    "sbs": "Side by Side",
+                    "tb": "Sync Top Bottom"
+                }
+            },
+            "appmod": {
+                "name": "ピクチャーモード",
+                "state": {
+                    "aicine": "AI Cinema",
+                    "bright": "明るい",
+                    "brightcine": "Bright Cinema",
+                    "cine": "シネマ/Rec.709",
+                    "d_cinema": "D. Cinema",
+                    "dci_p3": "DCI-P3 mode/D. Cinema",
+                    "dicom": "DICOM",
+                    "dynamic": "ダイナミック",
+                    "filmmaker": "FilmMaker",
+                    "filmmakerhdr": "FilmMaker HDR",
+                    "football": "サッカー",
+                    "footballbt": "サッカー ブライト",
+                    "game": "ゲーム",
+                    "hdr": "HDR10",
+                    "hdr10": "HDR10",
+                    "hdraicine": "HDR AI Cinema",
+                    "hdrplus": "HDR+",
+                    "hlg": "HLG",
+                    "infographic": "インフォグラフィック",
+                    "isfday": "ISF Day",
+                    "isfnight": "ISF Night",
+                    "livingroom": "リビングルーム",
+                    "preset": "プレゼンテーション",
+                    "silence": "静か",
+                    "sport": "スポーツ",
+                    "srgb": "sRGB",
+                    "std": "標準/ビビッド",
+                    "threed": "3D",
+                    "thx": "THX",
+                    "user1": "ユーザー 1",
+                    "user2": "ユーザー 2",
+                    "user3": "ユーザー 3",
+                    "vivid": "ビビッド"
+                }
+            },
+            "asp": {
+                "name": "アスペクト比",
+                "state": {
+                    "2_35": "2.35:1",
+                    "2_4": "2.4:1",
+                    "2_4_1": "2.4:1",
+                    "4_3": "4:3",
+                    "16_10": "16:10",
+                    "16_6": "16:6",
+                    "16_9": "16:9",
+                    "anam": "アナモフィック",
+                    "anam16_9": "アナモフィック 16:9",
+                    "anam2_35": "アナモフィック 2.35:1",
+                    "auto": "自動",
+                    "lbox": "Letterbox",
+                    "real": "リアル",
+                    "wide": "ワイド"
+                }
+            },
+            "audiosour": {
+                "name": "音声ソース",
+                "state": {
+                    "hdmi": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "off": "オフ",
+                    "rgb": "コンピューター 1",
+                    "rgb2": "コンピューター 2",
+                    "vid": "ビデオ/S-Video",
+                    "ypbr": "コンポーネント"
+                }
+            },
+            "ct": {
+                "name": "色温度",
+                "state": {
+                    "cool": "クール",
+                    "cooler": "よりクール",
+                    "native": "ネイティブ",
+                    "normal": "ノーマル",
+                    "warm": "暖",
+                    "warmer": "よりウォーム"
+                }
+            },
+            "lampm": {
+                "name": "ランプモード",
+                "state": {
+                    "custom": "カスタム",
+                    "dimming": "調光",
+                    "dualbr": "dualbr",
+                    "dualre": "dualre",
+                    "eco": "エコ",
+                    "lnor": "ノーマル",
+                    "seco": "SmartEco",
+                    "seco2": "SmartEco 2",
+                    "seco3": "SmartEco 3",
+                    "single": "single",
+                    "singleeco": "singleeco"
+                }
+            },
+            "menuposition": {
+                "name": "メニュー位置",
+                "state": {
+                    "bl": "左下",
+                    "br": "右下",
+                    "cen": "中央",
+                    "center": "中央",
+                    "tl": "左上",
+                    "tr": "右上"
+                }
+            },
+            "pp": {
+                "name": "設置方法",
+                "state": {
+                    "fc": "天井 前面",
+                    "ft": "床置き 前面",
+                    "rc": "天井 背面",
+                    "re": "床置き 背面"
+                }
+            },
+            "rr": {
+                "name": "リモコン受光部",
+                "state": {
+                    "f": "前面",
+                    "fr": "前面 + 背面",
+                    "off": "オフ",
+                    "on": "オン",
+                    "r": "背面",
+                    "t": "上部",
+                    "tf": "上部 + 前面",
+                    "tr": "上部 + 背面"
+                }
+            }
+        },
+        "sensor": {
+            "ltim": {
+                "name": "ランプ使用時間"
+            },
+            "ltim1": {
+                "name": "ランプ1使用時間"
+            },
+            "ltim2": {
+                "name": "ランプ2使用時間"
+            }
+        },
+        "switch": {
+            "amxdd": {
+                "name": "AMX Device Discovery"
+            },
+            "autopower": {
+                "name": "信号で電源オン"
+            },
+            "bc": {
+                "name": "Brilliant Color"
+            },
+            "blank": {
+                "name": "ブランク"
+            },
+            "broadcasting": {
+                "name": "ブロードキャスト"
+            },
+            "directpower": {
+                "name": "ダイレクト電源オン"
+            },
+            "freeze": {
+                "name": "凍結"
+            },
+            "highaltitude": {
+                "name": "高地モード"
+            },
+            "ins": {
+                "name": "インスタントオン"
+            },
+            "led": {
+                "name": "LED インジケーター"
+            },
+            "lpsaver": {
+                "name": "ランプセーバーモード"
+            },
+            "prjlogincode": {
+                "name": "投写ログインコード"
+            },
+            "qas": {
+                "name": "クイック自動検索"
+            },
+            "standbymic": {
+                "name": "スタンバイ設定 マイク"
+            },
+            "standbymnt": {
+                "name": "スタンバイ設定 モニター出力"
+            },
+            "standbynet": {
+                "name": "スタンバイ設定 ネットワーク"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "interval": "間隔"
+                },
+                "data_description": {}
+            }
+        }
+    }
+}

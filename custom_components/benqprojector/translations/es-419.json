@@ -1,0 +1,344 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "El dispositivo ya está configurado",
+            "reconfigure_successful": "La reconfiguración se ha realizado correctamente"
+        },
+        "error": {
+            "cannot_connect": "No se pudo conectar",
+            "cannot_detect_model_when_off": "No se puede detectar el modelo del proyector si está apagado. Enciende el proyector e inténtalo de nuevo.",
+            "nonexisting_serial_port": "El puerto serie no existe",
+            "not_same_device": "Este es un proyector distinto del configurado",
+            "unknown": "Error inesperado"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "baud_rate": "Velocidad en baudios",
+                    "serial_port": "Puerto serial"
+                },
+                "data_description": {
+                    "baud_rate": "La velocidad en baudios configurada del proyector.",
+                    "serial_port": "El puerto serie al que está conectado el proyector BenQ."
+                },
+                "description": "He dedicado mucho tiempo y esfuerzo a desarrollar y mantener esta integración. Si te resulta útil, considera apoyar su desarrollo continuo [patrocinándome en GitHub]({github_sponsors_url}) o [invitándome un café ☕️]({buymeacoffee_url}).\n\n¡Agradezco mucho tu apoyo, que me ayuda a mantenerme motivado para seguir desarrollando y manteniendo esta integración!",
+                "title": "Reconfigurar {title}"
+            },
+            "user": {
+                "data": {
+                    "baud_rate": "Velocidad en baudios",
+                    "serial_port": "Puerto serial"
+                },
+                "data_description": {
+                    "baud_rate": "La velocidad en baudios configurada del proyector.",
+                    "serial_port": "El puerto serie al que está conectado el proyector BenQ."
+                },
+                "description": "Algunos proyectores no se pueden detectar cuando están apagados. Si el proyector está apagado, enciéndelo e inténtalo de nuevo.\n\nHe dedicado mucho tiempo y esfuerzo a desarrollar y mantener esta integración. Si te resulta útil, considera apoyar su desarrollo continuo [patrocinándome en GitHub]({github_sponsors_url}) o [invitándome un café ☕️]({buymeacoffee_url}).\n\n¡Agradezco mucho tu apoyo, que me ayuda a mantenerme motivado para seguir desarrollando y manteniendo esta integración!",
+                "title": "Proyector BenQ"
+            }
+        }
+    },
+    "entity": {
+        "media_player": {
+            "projector": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "dp": "DisplayPort",
+                            "dvia": "DVI-A",
+                            "dvid": "DVI-D",
+                            "hdbaset": "HDBaseT",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "network": "Red",
+                            "rgb": "Computadora",
+                            "rgb1": "Computadora 1",
+                            "rgb2": "Computadora 2",
+                            "rgb3": "Computadora 3",
+                            "sdi": "3G-SDI",
+                            "smartsystem": "Smart System",
+                            "svid": "S-Video",
+                            "usbdisplay": "Pantalla USB",
+                            "usbreader": "Lector USB",
+                            "vid": "Compuesto",
+                            "wireless": "Inalámbrico",
+                            "ypbr": "Componentes",
+                            "ypbr1": "Componentes 1",
+                            "ypbr2": "Componentes 2"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "bgain": {
+                "name": "Ganancia de azul"
+            },
+            "boffset": {
+                "name": "Desplazamiento de azul"
+            },
+            "bri": {
+                "name": "Brillo"
+            },
+            "color": {
+                "name": "Color"
+            },
+            "con": {
+                "name": "Contraste"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "ggain": {
+                "name": "Ganancia de verde"
+            },
+            "goffset": {
+                "name": "Desplazamiento de verde"
+            },
+            "hdrbri": {
+                "name": "Brillo HDR"
+            },
+            "hkeystone": {
+                "name": "Corrección trapezoidal horizontal"
+            },
+            "keyst": {
+                "name": "Corrección trapezoidal"
+            },
+            "micvol": {
+                "name": "Volumen del micrófono"
+            },
+            "rgain": {
+                "name": "Ganancia de rojo"
+            },
+            "roffset": {
+                "name": "Desplazamiento de rojo"
+            },
+            "sharp": {
+                "name": "Nitidez"
+            },
+            "vkeystone": {
+                "name": "Corrección trapezoidal vertical"
+            }
+        },
+        "select": {
+            "3d": {
+                "name": "Sincronización 3D",
+                "state": {
+                    "2d3d": "2D a 3D",
+                    "auto": "Automático",
+                    "da": "Inversión desactivada",
+                    "fp": "Frame Packing",
+                    "fs": "Sync Frame Sequential",
+                    "iv": "Inversión",
+                    "nvidia": "NVIDIA",
+                    "off": "Apagado",
+                    "sbs": "Side by Side",
+                    "tb": "Sync Top Bottom"
+                }
+            },
+            "appmod": {
+                "name": "Modo de imagen",
+                "state": {
+                    "aicine": "AI Cinema",
+                    "bright": "Brillante",
+                    "brightcine": "Bright Cinema",
+                    "cine": "Cine/Rec.709",
+                    "d_cinema": "D. Cinema",
+                    "dci_p3": "DCI-P3 mode/D. Cinema",
+                    "dicom": "DICOM",
+                    "dynamic": "Dinámico",
+                    "filmmaker": "FilmMaker",
+                    "filmmakerhdr": "FilmMaker HDR",
+                    "football": "Fútbol",
+                    "footballbt": "Fútbol brillante",
+                    "game": "Juego",
+                    "hdr": "HDR10",
+                    "hdr10": "HDR10",
+                    "hdraicine": "HDR AI Cinema",
+                    "hdrplus": "HDR+",
+                    "hlg": "HLG",
+                    "infographic": "Infografía",
+                    "isfday": "ISF Day",
+                    "isfnight": "ISF Night",
+                    "livingroom": "Sala de estar",
+                    "preset": "Presentación",
+                    "silence": "Silencio",
+                    "sport": "Deporte",
+                    "srgb": "sRGB",
+                    "std": "Estándar/Vívido",
+                    "threed": "3D",
+                    "thx": "THX",
+                    "user1": "Usuario 1",
+                    "user2": "Usuario 2",
+                    "user3": "Usuario 3",
+                    "vivid": "Vívido"
+                }
+            },
+            "asp": {
+                "name": "Relación de aspecto",
+                "state": {
+                    "2_35": "2.35:1",
+                    "2_4": "2.4:1",
+                    "2_4_1": "2.4:1",
+                    "4_3": "4:3",
+                    "16_10": "16:10",
+                    "16_6": "16:6",
+                    "16_9": "16:9",
+                    "anam": "Anamórfico",
+                    "anam16_9": "Anamórfico 16:9",
+                    "anam2_35": "Anamórfico 2.35:1",
+                    "auto": "Automático",
+                    "lbox": "Letterbox",
+                    "real": "Real",
+                    "wide": "Ancho"
+                }
+            },
+            "audiosour": {
+                "name": "Fuente de audio",
+                "state": {
+                    "hdmi": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "off": "Apagado",
+                    "rgb": "Computadora 1",
+                    "rgb2": "Computadora 2",
+                    "vid": "Video/S-Video",
+                    "ypbr": "Componentes"
+                }
+            },
+            "ct": {
+                "name": "Temperatura de color",
+                "state": {
+                    "cool": "Frío",
+                    "cooler": "Más frío",
+                    "native": "Nativo",
+                    "normal": "Normal",
+                    "warm": "Cálido",
+                    "warmer": "Más cálido"
+                }
+            },
+            "lampm": {
+                "name": "Modo de lámpara",
+                "state": {
+                    "custom": "Personalizado",
+                    "dimming": "Atenuación",
+                    "dualbr": "dualbr",
+                    "dualre": "dualre",
+                    "eco": "Eco",
+                    "lnor": "Normal",
+                    "seco": "SmartEco",
+                    "seco2": "SmartEco 2",
+                    "seco3": "SmartEco 3",
+                    "single": "single",
+                    "singleeco": "singleeco"
+                }
+            },
+            "menuposition": {
+                "name": "Posición del menú",
+                "state": {
+                    "bl": "Abajo a la izquierda",
+                    "br": "Abajo a la derecha",
+                    "cen": "Centro",
+                    "center": "Centro",
+                    "tl": "Arriba a la izquierda",
+                    "tr": "Arriba a la derecha"
+                }
+            },
+            "pp": {
+                "name": "Posición del proyector",
+                "state": {
+                    "fc": "Techo delante",
+                    "ft": "Mesa delante",
+                    "rc": "Techo detrás",
+                    "re": "Mesa detrás"
+                }
+            },
+            "rr": {
+                "name": "Receptor del control remoto",
+                "state": {
+                    "f": "Delante",
+                    "fr": "Delante + detrás",
+                    "off": "Apagado",
+                    "on": "Encendido",
+                    "r": "Detrás",
+                    "t": "Arriba",
+                    "tf": "Arriba + delante",
+                    "tr": "Arriba + detrás"
+                }
+            }
+        },
+        "sensor": {
+            "ltim": {
+                "name": "Tiempo de la lámpara"
+            },
+            "ltim1": {
+                "name": "Tiempo de la lámpara 1"
+            },
+            "ltim2": {
+                "name": "Tiempo de la lámpara 2"
+            }
+        },
+        "switch": {
+            "amxdd": {
+                "name": "AMX Device Discovery"
+            },
+            "autopower": {
+                "name": "Encendido por señal"
+            },
+            "bc": {
+                "name": "Brilliant Color"
+            },
+            "blank": {
+                "name": "Pantalla en blanco"
+            },
+            "broadcasting": {
+                "name": "Difusión"
+            },
+            "directpower": {
+                "name": "Encendido directo"
+            },
+            "freeze": {
+                "name": "Congelar imagen"
+            },
+            "highaltitude": {
+                "name": "Modo de gran altitud"
+            },
+            "ins": {
+                "name": "Encendido instantáneo"
+            },
+            "led": {
+                "name": "Indicador LED"
+            },
+            "lpsaver": {
+                "name": "Modo de ahorro de lámpara"
+            },
+            "prjlogincode": {
+                "name": "Código de inicio de sesión de proyección"
+            },
+            "qas": {
+                "name": "Búsqueda automática rápida"
+            },
+            "standbymic": {
+                "name": "Configuración en espera: micrófono"
+            },
+            "standbymnt": {
+                "name": "Configuración en espera: salida de monitor"
+            },
+            "standbynet": {
+                "name": "Configuración en espera: red"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "interval": "Intervalo"
+                },
+                "data_description": {}
+            }
+        }
+    }
+}

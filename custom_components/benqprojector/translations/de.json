@@ -1,12 +1,12 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Gerät ist bereits eingerichtet",
+            "already_configured": "Gerät ist bereits konfiguriert",
             "reconfigure_successful": "Die Neukonfiguration war erfolgreich"
         },
         "error": {
-            "cannot_connect": "Verbindung nicht möglich",
-            "cannot_detect_model_when_off": "Projektormodell kann nicht erkannt werden, wenn der Projektor ausgeschaltet ist. Schalten Sie den Projektor wieder ein und versuchen Sie es erneut.",
+            "cannot_connect": "Verbindung fehlgeschlagen",
+            "cannot_detect_model_when_off": "Das Projektormodell kann nicht erkannt werden, wenn der Projektor ausgeschaltet ist. Schalte den Projektor ein und versuche es erneut.",
             "nonexisting_serial_port": "Serieller Port nicht vorhanden",
             "not_same_device": "Dies ist ein anderer Projektor als der konfigurierte",
             "unknown": "Unerwarteter Fehler"
@@ -15,23 +15,25 @@
             "reconfigure": {
                 "data": {
                     "baud_rate": "Baudrate",
-                    "serial_port": "Serieller Port"
+                    "serial_port": "Serieller Anschluss"
                 },
                 "data_description": {
                     "baud_rate": "Die Baudrate des Projektors.",
                     "serial_port": "Der serielle Anschluss, an dem der BenQ projektor angeschlossen ist."
                 },
+                "description": "Ich habe viel Zeit und Mühe in die Entwicklung und Pflege dieser Integration gesteckt. Wenn du sie nützlich findest, unterstütze bitte ihre Weiterentwicklung, indem du [mich auf GitHub sponserst]({github_sponsors_url}) oder [mir einen Kaffee spendierst ☕️]({buymeacoffee_url}).\n\nDeine Unterstützung wird sehr geschätzt und hilft mir, motiviert zu bleiben, diese Integration weiterzuentwickeln und zu pflegen!",
                 "title": "{title} neu konfigurieren"
             },
             "user": {
                 "data": {
                     "baud_rate": "Baudrate",
-                    "serial_port": "Serieller Port"
+                    "serial_port": "Serieller Anschluss"
                 },
                 "data_description": {
                     "baud_rate": "Die Baudrate des Projektors.",
                     "serial_port": "Der serielle Anschluss, an dem der BenQ projektor angeschlossen ist."
                 },
+                "description": "Einige Projektoren können nicht erkannt werden, wenn sie ausgeschaltet sind. Wenn der Projektor gerade ausgeschaltet ist, schalte ihn ein und versuche es erneut.\n\nIch habe viel Zeit und Mühe in die Entwicklung und Pflege dieser Integration gesteckt. Wenn du sie nützlich findest, unterstütze bitte ihre Weiterentwicklung, indem du [mich auf GitHub sponserst]({github_sponsors_url}) oder [mir einen Kaffee spendierst ☕️]({buymeacoffee_url}).\n\nDeine Unterstützung wird sehr geschätzt und hilft mir, motiviert zu bleiben, diese Integration weiterzuentwickeln und zu pflegen!",
                 "title": "BenQ Projektor"
             }
         }
@@ -58,13 +60,13 @@
                             "sdi": "3G-SDI",
                             "smartsystem": "Smart System",
                             "svid": "S-Video",
-                            "usbdisplay": "USB Display",
-                            "usbreader": "USB Reader",
+                            "usbdisplay": "USB-Anzeige",
+                            "usbreader": "USB-Lesegerät",
                             "vid": "Composite",
-                            "wireless": "Wireless",
-                            "ypbr": "Component",
-                            "ypbr1": "Component 1",
-                            "ypbr2": "Component 2"
+                            "wireless": "Drahtlos",
+                            "ypbr": "Komponente",
+                            "ypbr1": "Komponente 1",
+                            "ypbr2": "Komponente 2"
                         }
                     }
                 }
@@ -96,7 +98,7 @@
                 "name": "Offset Grün"
             },
             "hdrbri": {
-                "name": "HDR Helligkeit"
+                "name": "HDR-Helligkeit"
             },
             "hkeystone": {
                 "name": "Horizontale Trapezkorrektur"
@@ -122,14 +124,14 @@
         },
         "select": {
             "3d": {
-                "name": "3D Modus",
+                "name": "3D-Modus",
                 "state": {
-                    "2d3d": "2D to 3D",
-                    "auto": "Auto",
-                    "da": "Inverter Disable",
+                    "2d3d": "2D nach 3D",
+                    "auto": "Automatisch",
+                    "da": "3D-Sync umkehren aus",
                     "fp": "Frame-Packing",
                     "fs": "Frame Sequential",
-                    "iv": "Inverter",
+                    "iv": "3D-Sync umkehren",
                     "nvidia": "NVIDIA",
                     "off": "Aus",
                     "sbs": "Seite an Seite",
@@ -143,8 +145,8 @@
                     "bright": "Hell",
                     "brightcine": "Bright Cinema",
                     "cine": "Kino/Rec.709",
-                    "d_cinema": "D. Kino",
-                    "dci_p3": "DCI-P3 mode/D. Kino",
+                    "d_cinema": "D. Cinema",
+                    "dci_p3": "DCI-P3-Modus/D. Cinema",
                     "dicom": "DICOM",
                     "dynamic": "Dynamisch",
                     "filmmaker": "FilmMaker",
@@ -154,7 +156,6 @@
                     "game": "Spiel",
                     "hdr": "HDR10",
                     "hdr10": "HDR10",
-                    "hdr10plus": "HDR10+",
                     "hdraicine": "HDR AI Cinema",
                     "hdrplus": "HDR+",
                     "hlg": "HLG",
@@ -162,16 +163,16 @@
                     "isfday": "ISF Day",
                     "isfnight": "ISF Night",
                     "livingroom": "Wohnzimmer",
-                    "preset": "Presentation",
-                    "silence": "Stille",
+                    "preset": "Präsentation",
+                    "silence": "Leise",
                     "sport": "Sport",
                     "srgb": "sRGB",
                     "std": "Standard/Lebendig",
                     "threed": "3D",
                     "thx": "THX",
-                    "user1": "User 1",
-                    "user2": "User 2",
-                    "user3": "User 3",
+                    "user1": "Benutzer 1",
+                    "user2": "Benutzer 2",
+                    "user3": "Benutzer 3",
                     "vivid": "Lebendig"
                 }
             },
@@ -185,17 +186,17 @@
                     "16_10": "16:10",
                     "16_6": "16:6",
                     "16_9": "16:9",
-                    "anam": "Anamorphic",
+                    "anam": "Anamorph",
                     "anam16_9": "Anamorph 16:9",
                     "anam2_35": "Anamorph 2.35:1",
-                    "auto": "Auto",
+                    "auto": "Automatisch",
                     "lbox": "Letterbox",
                     "real": "Real",
-                    "wide": "Wide"
+                    "wide": "Breit"
                 }
             },
             "audiosour": {
-                "name": "Audio Quelle",
+                "name": "Audioquelle",
                 "state": {
                     "hdmi": "HDMI 1",
                     "hdmi2": "HDMI 2",
@@ -204,7 +205,7 @@
                     "rgb": "Computer 1",
                     "rgb2": "Computer 2",
                     "vid": "Video/S-Video",
-                    "ypbr": "Component"
+                    "ypbr": "Komponente"
                 }
             },
             "ct": {
@@ -222,7 +223,7 @@
                 "name": "Lichtquellenmodus",
                 "state": {
                     "custom": "Benutzerdefiniert",
-                    "dimming": "Dimming",
+                    "dimming": "Dimmen",
                     "dualbr": "dualbr",
                     "dualre": "dualre",
                     "eco": "Öko",
@@ -248,23 +249,23 @@
             "pp": {
                 "name": "Projektorposition",
                 "state": {
-                    "fc": "Decke hinten",
+                    "fc": "Decke vorne",
                     "ft": "Tisch vorne",
-                    "rc": "Tisch hinten",
-                    "re": "Decke vorne"
+                    "rc": "Decke hinten",
+                    "re": "Tisch hinten"
                 }
             },
             "rr": {
-                "name": "Remote Receiver",
+                "name": "Fernbedienungsempfänger",
                 "state": {
-                    "f": "Front",
-                    "fr": "Front + Rear",
+                    "f": "Vorne",
+                    "fr": "Vorne + hinten",
                     "off": "Aus",
                     "on": "An",
-                    "r": "Rear",
-                    "t": "Top",
-                    "tf": "Top + Front",
-                    "tr": "Top + Rear"
+                    "r": "Hinten",
+                    "t": "Oben",
+                    "tf": "Oben + vorne",
+                    "tr": "Oben + hinten"
                 }
             }
         },
@@ -284,19 +285,19 @@
                 "name": "AMX Device Discovery"
             },
             "autopower": {
-                "name": "Signal Power On "
+                "name": "Einschalten bei Signal"
             },
             "bc": {
-                "name": "Brilliante Farben"
+                "name": "Brilliant Color"
             },
             "blank": {
-                "name": "Leer"
+                "name": "Bild ausblenden"
             },
             "broadcasting": {
-                "name": "Broadcasting"
+                "name": "Übertragung"
             },
             "directpower": {
-                "name": "Direct Power On"
+                "name": "Direktes Einschalten"
             },
             "freeze": {
                 "name": "Einfrieren"
@@ -308,25 +309,25 @@
                 "name": "Schnelles Einschalten"
             },
             "led": {
-                "name": "LED Indikator"
+                "name": "LED-Anzeige"
             },
             "lpsaver": {
-                "name": "Lichtquellen Sparmodus"
+                "name": "Lichtquellensparmodus"
             },
             "prjlogincode": {
-                "name": "Projektor Log-In Code"
+                "name": "Anmeldecode für Projektion"
             },
             "qas": {
-                "name": "Schnelle Auto Suche"
+                "name": "Schnelle automatische Suche"
             },
             "standbymic": {
-                "name": "Standby Einstellungen Mikrofon"
+                "name": "Standby-Einstellungen Mikrofon"
             },
             "standbymnt": {
-                "name": "Standby Einstellungen Monitor Out"
+                "name": "Standby-Einstellungen Monitorausgang"
             },
             "standbynet": {
-                "name": "Standby Einstellungen Netzwerk"
+                "name": "Standby-Einstellungen Netzwerk"
             }
         }
     },

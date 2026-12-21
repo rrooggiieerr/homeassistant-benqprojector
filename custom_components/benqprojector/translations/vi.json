@@ -1,0 +1,344 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Thiết bị đã được cấu hình",
+            "reconfigure_successful": "Cấu hình lại thành công"
+        },
+        "error": {
+            "cannot_connect": "Kết nối thất bại",
+            "cannot_detect_model_when_off": "Không thể phát hiện kiểu máy chiếu khi máy chiếu đang tắt. Hãy bật máy chiếu và thử lại.",
+            "nonexisting_serial_port": "Cổng nối tiếp không tồn tại",
+            "not_same_device": "Đây là một máy chiếu khác với máy đã cấu hình",
+            "unknown": "Lỗi không mong đợi"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "baud_rate": "Tốc độ baud",
+                    "serial_port": "Cổng nối tiếp"
+                },
+                "data_description": {
+                    "baud_rate": "Tốc độ baud đã cấu hình của máy chiếu.",
+                    "serial_port": "Cổng nối tiếp mà máy chiếu BenQ được kết nối."
+                },
+                "description": "Tôi đã dành rất nhiều thời gian và công sức để phát triển và duy trì tích hợp này. Nếu bạn thấy nó hữu ích, hãy cân nhắc ủng hộ việc tiếp tục phát triển bằng cách [tài trợ cho tôi trên GitHub]({github_sponsors_url}) hoặc [mời tôi một ly cà phê ☕️]({buymeacoffee_url}).\n\nSự ủng hộ của bạn rất đáng quý và giúp tôi có thêm động lực để tiếp tục phát triển và duy trì tích hợp này!",
+                "title": "Cấu hình lại {title}"
+            },
+            "user": {
+                "data": {
+                    "baud_rate": "Tốc độ baud",
+                    "serial_port": "Cổng nối tiếp"
+                },
+                "data_description": {
+                    "baud_rate": "Tốc độ baud đã cấu hình của máy chiếu.",
+                    "serial_port": "Cổng nối tiếp mà máy chiếu BenQ được kết nối."
+                },
+                "description": "Một số máy chiếu không thể được phát hiện khi đang tắt. Nếu máy chiếu đang tắt, hãy bật nó lên và thử lại.\n\nTôi đã dành rất nhiều thời gian và công sức để phát triển và duy trì tích hợp này. Nếu bạn thấy nó hữu ích, hãy cân nhắc ủng hộ việc tiếp tục phát triển bằng cách [tài trợ cho tôi trên GitHub]({github_sponsors_url}) hoặc [mời tôi một ly cà phê ☕️]({buymeacoffee_url}).\n\nSự ủng hộ của bạn rất đáng quý và giúp tôi có thêm động lực để tiếp tục phát triển và duy trì tích hợp này!",
+                "title": "Máy chiếu BenQ"
+            }
+        }
+    },
+    "entity": {
+        "media_player": {
+            "projector": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "dp": "DisplayPort",
+                            "dvia": "DVI-A",
+                            "dvid": "DVI-D",
+                            "hdbaset": "HDBaseT",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "network": "Mạng",
+                            "rgb": "Máy tính",
+                            "rgb1": "Máy tính 1",
+                            "rgb2": "Máy tính 2",
+                            "rgb3": "Máy tính 3",
+                            "sdi": "3G-SDI",
+                            "smartsystem": "Smart System",
+                            "svid": "S-Video",
+                            "usbdisplay": "Màn hình USB",
+                            "usbreader": "Đầu đọc USB",
+                            "vid": "Composite",
+                            "wireless": "Không dây",
+                            "ypbr": "Component",
+                            "ypbr1": "Component 1",
+                            "ypbr2": "Component 2"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "bgain": {
+                "name": "Độ lợi xanh dương"
+            },
+            "boffset": {
+                "name": "Độ lệch xanh dương"
+            },
+            "bri": {
+                "name": "Độ sáng"
+            },
+            "color": {
+                "name": "Màu"
+            },
+            "con": {
+                "name": "Độ tương phản"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "ggain": {
+                "name": "Độ lợi xanh lá"
+            },
+            "goffset": {
+                "name": "Độ lệch xanh lá"
+            },
+            "hdrbri": {
+                "name": "Độ sáng HDR"
+            },
+            "hkeystone": {
+                "name": "Chỉnh hình thang ngang"
+            },
+            "keyst": {
+                "name": "Chỉnh hình thang"
+            },
+            "micvol": {
+                "name": "Âm lượng micrô"
+            },
+            "rgain": {
+                "name": "Độ lợi đỏ"
+            },
+            "roffset": {
+                "name": "Độ lệch đỏ"
+            },
+            "sharp": {
+                "name": "Độ sắc nét"
+            },
+            "vkeystone": {
+                "name": "Chỉnh hình thang dọc"
+            }
+        },
+        "select": {
+            "3d": {
+                "name": "Đồng bộ 3D",
+                "state": {
+                    "2d3d": "2D sang 3D",
+                    "auto": "Tự động",
+                    "da": "Tắt đảo ngược",
+                    "fp": "Frame Packing",
+                    "fs": "Sync Frame Sequential",
+                    "iv": "Đảo ngược",
+                    "nvidia": "NVIDIA",
+                    "off": "Tắt",
+                    "sbs": "Side by Side",
+                    "tb": "Sync Top Bottom"
+                }
+            },
+            "appmod": {
+                "name": "Chế độ hình ảnh",
+                "state": {
+                    "aicine": "AI Cinema",
+                    "bright": "Sáng",
+                    "brightcine": "Bright Cinema",
+                    "cine": "Điện ảnh/Rec.709",
+                    "d_cinema": "D. Cinema",
+                    "dci_p3": "DCI-P3 mode/D. Cinema",
+                    "dicom": "DICOM",
+                    "dynamic": "Sống động",
+                    "filmmaker": "FilmMaker",
+                    "filmmakerhdr": "FilmMaker HDR",
+                    "football": "Bóng đá",
+                    "footballbt": "Bóng đá sáng",
+                    "game": "Trò chơi",
+                    "hdr": "HDR10",
+                    "hdr10": "HDR10",
+                    "hdraicine": "HDR AI Cinema",
+                    "hdrplus": "HDR+",
+                    "hlg": "HLG",
+                    "infographic": "Đồ họa thông tin",
+                    "isfday": "ISF Day",
+                    "isfnight": "ISF Night",
+                    "livingroom": "Phòng khách",
+                    "preset": "Trình chiếu",
+                    "silence": "Yên tĩnh",
+                    "sport": "Thể thao",
+                    "srgb": "sRGB",
+                    "std": "Tiêu chuẩn/Rực rỡ",
+                    "threed": "3D",
+                    "thx": "THX",
+                    "user1": "Người dùng 1",
+                    "user2": "Người dùng 2",
+                    "user3": "Người dùng 3",
+                    "vivid": "Rực rỡ"
+                }
+            },
+            "asp": {
+                "name": "Tỷ lệ khung hình",
+                "state": {
+                    "2_35": "2.35:1",
+                    "2_4": "2.4:1",
+                    "2_4_1": "2.4:1",
+                    "4_3": "4:3",
+                    "16_10": "16:10",
+                    "16_6": "16:6",
+                    "16_9": "16:9",
+                    "anam": "Anamorphic",
+                    "anam16_9": "Anamorphic 16:9",
+                    "anam2_35": "Anamorphic 2.35:1",
+                    "auto": "Tự động",
+                    "lbox": "Letterbox",
+                    "real": "Thực",
+                    "wide": "Rộng"
+                }
+            },
+            "audiosour": {
+                "name": "Nguồn âm thanh",
+                "state": {
+                    "hdmi": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "off": "Tắt",
+                    "rgb": "Máy tính 1",
+                    "rgb2": "Máy tính 2",
+                    "vid": "Video/S-Video",
+                    "ypbr": "Component"
+                }
+            },
+            "ct": {
+                "name": "Nhiệt độ màu",
+                "state": {
+                    "cool": "Lạnh",
+                    "cooler": "Lạnh hơn",
+                    "native": "Gốc",
+                    "normal": "Bình thường",
+                    "warm": "Ấm",
+                    "warmer": "Ấm hơn"
+                }
+            },
+            "lampm": {
+                "name": "Chế độ đèn",
+                "state": {
+                    "custom": "Tùy chỉnh",
+                    "dimming": "Giảm sáng",
+                    "dualbr": "dualbr",
+                    "dualre": "dualre",
+                    "eco": "Tiết kiệm",
+                    "lnor": "Bình thường",
+                    "seco": "SmartEco",
+                    "seco2": "SmartEco 2",
+                    "seco3": "SmartEco 3",
+                    "single": "single",
+                    "singleeco": "singleeco"
+                }
+            },
+            "menuposition": {
+                "name": "Vị trí menu",
+                "state": {
+                    "bl": "Dưới bên trái",
+                    "br": "Dưới bên phải",
+                    "cen": "Giữa",
+                    "center": "Giữa",
+                    "tl": "Trên bên trái",
+                    "tr": "Trên bên phải"
+                }
+            },
+            "pp": {
+                "name": "Vị trí máy chiếu",
+                "state": {
+                    "fc": "Trần phía trước",
+                    "ft": "Bàn phía trước",
+                    "rc": "Trần phía sau",
+                    "re": "Bàn phía sau"
+                }
+            },
+            "rr": {
+                "name": "Bộ thu điều khiển từ xa",
+                "state": {
+                    "f": "Phía trước",
+                    "fr": "Phía trước + phía sau",
+                    "off": "Tắt",
+                    "on": "Bật",
+                    "r": "Phía sau",
+                    "t": "Trên",
+                    "tf": "Trên + phía trước",
+                    "tr": "Trên + phía sau"
+                }
+            }
+        },
+        "sensor": {
+            "ltim": {
+                "name": "Thời gian đèn"
+            },
+            "ltim1": {
+                "name": "Thời gian đèn 1"
+            },
+            "ltim2": {
+                "name": "Thời gian đèn 2"
+            }
+        },
+        "switch": {
+            "amxdd": {
+                "name": "AMX Device Discovery"
+            },
+            "autopower": {
+                "name": "Bật khi có tín hiệu"
+            },
+            "bc": {
+                "name": "Brilliant Color"
+            },
+            "blank": {
+                "name": "Màn hình trống"
+            },
+            "broadcasting": {
+                "name": "Phát sóng"
+            },
+            "directpower": {
+                "name": "Bật trực tiếp"
+            },
+            "freeze": {
+                "name": "Đóng băng hình ảnh"
+            },
+            "highaltitude": {
+                "name": "Chế độ độ cao lớn"
+            },
+            "ins": {
+                "name": "Bật tức thì"
+            },
+            "led": {
+                "name": "Đèn báo LED"
+            },
+            "lpsaver": {
+                "name": "Chế độ tiết kiệm đèn"
+            },
+            "prjlogincode": {
+                "name": "Mã đăng nhập trình chiếu"
+            },
+            "qas": {
+                "name": "Tìm kiếm tự động nhanh"
+            },
+            "standbymic": {
+                "name": "Cài đặt chờ micrô"
+            },
+            "standbymnt": {
+                "name": "Cài đặt chờ đầu ra màn hình"
+            },
+            "standbynet": {
+                "name": "Cài đặt chờ mạng"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "interval": "Khoảng thời gian"
+                },
+                "data_description": {}
+            }
+        }
+    }
+}

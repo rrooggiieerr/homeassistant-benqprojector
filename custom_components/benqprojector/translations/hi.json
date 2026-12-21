@@ -1,0 +1,344 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "डिवाइस पहले से कॉन्फ़िगर है",
+            "reconfigure_successful": "पुनः कॉन्फ़िगरेशन सफल रहा"
+        },
+        "error": {
+            "cannot_connect": "कनेक्ट करने में विफल",
+            "cannot_detect_model_when_off": "प्रोजेक्टर बंद होने पर उसका मॉडल पता नहीं लगाया जा सकता। प्रोजेक्टर चालू करें और फिर से प्रयास करें।",
+            "nonexisting_serial_port": "सीरियल पोर्ट मौजूद नहीं है",
+            "not_same_device": "यह कॉन्फ़िगर किए गए प्रोजेक्टर से अलग प्रोजेक्टर है",
+            "unknown": "अप्रत्याशित त्रुटि"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "baud_rate": "बॉड दर",
+                    "serial_port": "सीरियल पोर्ट"
+                },
+                "data_description": {
+                    "baud_rate": "प्रोजेक्टर की कॉन्फ़िगर की गई बॉड दर।",
+                    "serial_port": "वह सीरियल पोर्ट जिससे BenQ प्रोजेक्टर जुड़ा है।"
+                },
+                "description": "मैंने इस इंटीग्रेशन को विकसित करने और बनाए रखने में बहुत समय और मेहनत लगाई है। यदि यह आपके लिए उपयोगी है, तो कृपया [GitHub पर मुझे प्रायोजित करके]({github_sponsors_url}) या [मुझे एक कॉफ़ी पिलाकर ☕️]({buymeacoffee_url}) इसके निरंतर विकास में सहयोग करने पर विचार करें।\n\nमैं आपके सहयोग की बहुत सराहना करता हूँ, और यह मुझे इस इंटीग्रेशन को विकसित करते रहने और बनाए रखने के लिए प्रेरित रखता है!",
+                "title": "{title} को फिर से कॉन्फ़िगर करें"
+            },
+            "user": {
+                "data": {
+                    "baud_rate": "बॉड दर",
+                    "serial_port": "सीरियल पोर्ट"
+                },
+                "data_description": {
+                    "baud_rate": "प्रोजेक्टर की कॉन्फ़िगर की गई बॉड दर।",
+                    "serial_port": "वह सीरियल पोर्ट जिससे BenQ प्रोजेक्टर जुड़ा है।"
+                },
+                "description": "कुछ प्रोजेक्टर बंद होने पर पता नहीं लगाए जा सकते। यदि प्रोजेक्टर अभी बंद है, तो उसे चालू करें और फिर से प्रयास करें।\n\nमैंने इस इंटीग्रेशन को विकसित करने और बनाए रखने में बहुत समय और मेहनत लगाई है। यदि यह आपके लिए उपयोगी है, तो कृपया [GitHub पर मुझे प्रायोजित करके]({github_sponsors_url}) या [मुझे एक कॉफ़ी पिलाकर ☕️]({buymeacoffee_url}) इसके निरंतर विकास में सहयोग करने पर विचार करें।\n\nमैं आपके सहयोग की बहुत सराहना करता हूँ, और यह मुझे इस इंटीग्रेशन को विकसित करते रहने और बनाए रखने के लिए प्रेरित रखता है!",
+                "title": "BenQ प्रोजेक्टर"
+            }
+        }
+    },
+    "entity": {
+        "media_player": {
+            "projector": {
+                "state_attributes": {
+                    "source": {
+                        "state": {
+                            "dp": "DisplayPort",
+                            "dvia": "DVI-A",
+                            "dvid": "DVI-D",
+                            "hdbaset": "HDBaseT",
+                            "hdmi": "HDMI",
+                            "hdmi1": "HDMI 1",
+                            "hdmi2": "HDMI 2",
+                            "hdmi3": "HDMI 3",
+                            "network": "नेटवर्क",
+                            "rgb": "कंप्यूटर",
+                            "rgb1": "कंप्यूटर 1",
+                            "rgb2": "कंप्यूटर 2",
+                            "rgb3": "कंप्यूटर 3",
+                            "sdi": "3G-SDI",
+                            "smartsystem": "Smart System",
+                            "svid": "S-Video",
+                            "usbdisplay": "USB डिस्प्ले",
+                            "usbreader": "USB रीडर",
+                            "vid": "कंपोज़िट",
+                            "wireless": "वायरलेस",
+                            "ypbr": "कंपोनेंट",
+                            "ypbr1": "कंपोनेंट 1",
+                            "ypbr2": "कंपोनेंट 2"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "bgain": {
+                "name": "नीला गेन"
+            },
+            "boffset": {
+                "name": "नीला ऑफ़सेट"
+            },
+            "bri": {
+                "name": "चमक"
+            },
+            "color": {
+                "name": "रंग"
+            },
+            "con": {
+                "name": "कंट्रास्ट"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "ggain": {
+                "name": "हरा गेन"
+            },
+            "goffset": {
+                "name": "हरा ऑफ़सेट"
+            },
+            "hdrbri": {
+                "name": "HDR चमक"
+            },
+            "hkeystone": {
+                "name": "क्षैतिज कीस्टोन"
+            },
+            "keyst": {
+                "name": "कीस्टोन"
+            },
+            "micvol": {
+                "name": "माइक्रोफ़ोन वॉल्यूम"
+            },
+            "rgain": {
+                "name": "लाल गेन"
+            },
+            "roffset": {
+                "name": "लाल ऑफ़सेट"
+            },
+            "sharp": {
+                "name": "तीक्ष्णता"
+            },
+            "vkeystone": {
+                "name": "ऊर्ध्वाधर कीस्टोन"
+            }
+        },
+        "select": {
+            "3d": {
+                "name": "3D सिंक",
+                "state": {
+                    "2d3d": "2D से 3D",
+                    "auto": "स्वचालित",
+                    "da": "उलटना बंद",
+                    "fp": "Frame Packing",
+                    "fs": "Sync Frame Sequential",
+                    "iv": "उलटें",
+                    "nvidia": "NVIDIA",
+                    "off": "बंद",
+                    "sbs": "Side by Side",
+                    "tb": "Sync Top Bottom"
+                }
+            },
+            "appmod": {
+                "name": "चित्र मोड",
+                "state": {
+                    "aicine": "AI Cinema",
+                    "bright": "उज्ज्वल",
+                    "brightcine": "Bright Cinema",
+                    "cine": "सिनेमा/Rec.709",
+                    "d_cinema": "D. Cinema",
+                    "dci_p3": "DCI-P3 mode/D. Cinema",
+                    "dicom": "DICOM",
+                    "dynamic": "डायनामिक",
+                    "filmmaker": "FilmMaker",
+                    "filmmakerhdr": "FilmMaker HDR",
+                    "football": "फ़ुटबॉल",
+                    "footballbt": "फ़ुटबॉल उज्ज्वल",
+                    "game": "गेम",
+                    "hdr": "HDR10",
+                    "hdr10": "HDR10",
+                    "hdraicine": "HDR AI Cinema",
+                    "hdrplus": "HDR+",
+                    "hlg": "HLG",
+                    "infographic": "इन्फ़ोग्राफ़िक",
+                    "isfday": "ISF Day",
+                    "isfnight": "ISF Night",
+                    "livingroom": "लिविंग रूम",
+                    "preset": "प्रस्तुति",
+                    "silence": "शांत",
+                    "sport": "खेल",
+                    "srgb": "sRGB",
+                    "std": "मानक/जीवंत",
+                    "threed": "3D",
+                    "thx": "THX",
+                    "user1": "उपयोगकर्ता 1",
+                    "user2": "उपयोगकर्ता 2",
+                    "user3": "उपयोगकर्ता 3",
+                    "vivid": "जीवंत"
+                }
+            },
+            "asp": {
+                "name": "आस्पेक्ट रेशियो",
+                "state": {
+                    "2_35": "2.35:1",
+                    "2_4": "2.4:1",
+                    "2_4_1": "2.4:1",
+                    "4_3": "4:3",
+                    "16_10": "16:10",
+                    "16_6": "16:6",
+                    "16_9": "16:9",
+                    "anam": "एनामॉर्फ़िक",
+                    "anam16_9": "एनामॉर्फ़िक 16:9",
+                    "anam2_35": "एनामॉर्फ़िक 2.35:1",
+                    "auto": "स्वचालित",
+                    "lbox": "Letterbox",
+                    "real": "वास्तविक",
+                    "wide": "चौड़ा"
+                }
+            },
+            "audiosour": {
+                "name": "ऑडियो स्रोत",
+                "state": {
+                    "hdmi": "HDMI 1",
+                    "hdmi2": "HDMI 2",
+                    "hdmi3": "HDMI 3",
+                    "off": "बंद",
+                    "rgb": "कंप्यूटर 1",
+                    "rgb2": "कंप्यूटर 2",
+                    "vid": "वीडियो/S-Video",
+                    "ypbr": "कंपोनेंट"
+                }
+            },
+            "ct": {
+                "name": "रंग तापमान",
+                "state": {
+                    "cool": "ठंडा",
+                    "cooler": "अधिक ठंडा",
+                    "native": "मूल",
+                    "normal": "सामान्य",
+                    "warm": "गर्म",
+                    "warmer": "अधिक गर्म"
+                }
+            },
+            "lampm": {
+                "name": "लैंप मोड",
+                "state": {
+                    "custom": "कस्टम",
+                    "dimming": "मंद करना",
+                    "dualbr": "dualbr",
+                    "dualre": "dualre",
+                    "eco": "इको",
+                    "lnor": "सामान्य",
+                    "seco": "SmartEco",
+                    "seco2": "SmartEco 2",
+                    "seco3": "SmartEco 3",
+                    "single": "single",
+                    "singleeco": "singleeco"
+                }
+            },
+            "menuposition": {
+                "name": "मेनू की स्थिति",
+                "state": {
+                    "bl": "नीचे बाएँ",
+                    "br": "नीचे दाएँ",
+                    "cen": "बीच में",
+                    "center": "बीच में",
+                    "tl": "ऊपर बाएँ",
+                    "tr": "ऊपर दाएँ"
+                }
+            },
+            "pp": {
+                "name": "प्रोजेक्टर की स्थिति",
+                "state": {
+                    "fc": "सामने छत",
+                    "ft": "सामने मेज़",
+                    "rc": "पीछे छत",
+                    "re": "पीछे मेज़"
+                }
+            },
+            "rr": {
+                "name": "रिमोट रिसीवर",
+                "state": {
+                    "f": "सामने",
+                    "fr": "सामने + पीछे",
+                    "off": "बंद",
+                    "on": "चालू",
+                    "r": "पीछे",
+                    "t": "ऊपर",
+                    "tf": "ऊपर + सामने",
+                    "tr": "ऊपर + पीछे"
+                }
+            }
+        },
+        "sensor": {
+            "ltim": {
+                "name": "लैंप समय"
+            },
+            "ltim1": {
+                "name": "लैंप 1 समय"
+            },
+            "ltim2": {
+                "name": "लैंप 2 समय"
+            }
+        },
+        "switch": {
+            "amxdd": {
+                "name": "AMX Device Discovery"
+            },
+            "autopower": {
+                "name": "सिग्नल पर चालू"
+            },
+            "bc": {
+                "name": "Brilliant Color"
+            },
+            "blank": {
+                "name": "खाली स्क्रीन"
+            },
+            "broadcasting": {
+                "name": "प्रसारण"
+            },
+            "directpower": {
+                "name": "सीधे चालू"
+            },
+            "freeze": {
+                "name": "चित्र स्थिर करें"
+            },
+            "highaltitude": {
+                "name": "अधिक ऊँचाई मोड"
+            },
+            "ins": {
+                "name": "तुरंत चालू"
+            },
+            "led": {
+                "name": "LED संकेतक"
+            },
+            "lpsaver": {
+                "name": "लैंप बचत मोड"
+            },
+            "prjlogincode": {
+                "name": "प्रोजेक्शन लॉगिन कोड"
+            },
+            "qas": {
+                "name": "त्वरित स्वचालित खोज"
+            },
+            "standbymic": {
+                "name": "स्टैंडबाय सेटिंग्स माइक्रोफ़ोन"
+            },
+            "standbymnt": {
+                "name": "स्टैंडबाय सेटिंग्स मॉनिटर आउट"
+            },
+            "standbynet": {
+                "name": "स्टैंडबाय सेटिंग्स नेटवर्क"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "interval": "अंतराल"
+                },
+                "data_description": {}
+            }
+        }
+    }
+}
