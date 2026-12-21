@@ -19,4 +19,15 @@ uv pip install \
   --upgrade \
   --config-settings editable_mode=compat
 
+echo "Using the library versions of the installed Home Assistant release..."
+constraints=$(python -c 'import homeassistant, pathlib; print(pathlib.Path(homeassistant.__file__).parent / "package_constraints.txt")')
+uv pip install \
+  -e . \
+  -r requirements.txt \
+  -r requirements_test.txt \
+  colorlog \
+  --upgrade \
+  --constraint "$constraints" \
+  --config-settings editable_mode=compat
+
 pre-commit install
