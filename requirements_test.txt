@@ -1,6 +1,7 @@
 codespell
 mypy
-pytest-homeassistant
+pre-commit
 pylint
 pylint-per-file-ignores
-pre-commit
+pytest-cov
+pytest-homeassistant

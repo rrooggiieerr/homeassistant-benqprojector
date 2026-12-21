@@ -351,9 +351,25 @@ explicit_package_bases = true
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
 asyncio_default_fixture_loop_scope = "function"
+# Let Home Assistant install its httpx alias before respx is imported.
+addopts = "-p no:respx"
 # Import custom_components.benqprojector from the project without installing it first.
 pythonpath = ["."]
 testpaths = ["tests"]
+filterwarnings = [
+  # Copied from Home Assistant Core
+  # -- HomeAssistant - aiohttp
+  # Overwrite web.Application to pass a custom default argument to _make_request
+  "ignore:Inheritance class HomeAssistantApplication from web.Application is discouraged:DeprecationWarning",
+
+  # -- New in Python 3.14
+  # https://github.com/litl/backoff/pull/220 - v2.2.1 - 2022-10-05 (archived)
+  "ignore:'asyncio.iscoroutinefunction' is deprecated and slated for removal in Python 3.16:DeprecationWarning:(backoff._decorator|backoff._async)",
+
+  # -- Not in Home Assistant Core
+  # The http component uses strings as app and request keys
+  "ignore::aiohttp.web_exceptions.NotAppKeyWarning:homeassistant.components.http.*",
+]
 
 [tool.codespell]
 ignore-words-list = "hass"
