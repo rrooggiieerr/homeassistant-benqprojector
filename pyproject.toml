@@ -371,6 +371,14 @@ filterwarnings = [
   "ignore::aiohttp.web_exceptions.NotAppKeyWarning:homeassistant.components.http.*",
 ]
 
+[tool.coverage.run]
+source = ["custom_components.benqprojector"]
+
+[tool.coverage.report]
+# The Silver quality scale requires more than 95% test coverage
+fail_under = 95
+show_missing = true
+
 [tool.codespell]
 ignore-words-list = "hass"
 
