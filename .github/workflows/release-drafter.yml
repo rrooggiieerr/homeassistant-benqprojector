@@ -32,12 +32,15 @@ jobs:
           else
             echo "prerelease=false" >> "$GITHUB_OUTPUT"
           fi
+          # The last final release, for the Full Changelog link
+          previous=$(git describe --tags --abbrev=0 --exclude='*[a-z]*' 2>/dev/null || true)
+          echo "previous=$previous" >> "$GITHUB_OUTPUT"
           if git rev-parse -q --verify "refs/tags/$version" >/dev/null; then
             echo "released=true" >> "$GITHUB_OUTPUT"
           else
             echo "released=false" >> "$GITHUB_OUTPUT"
           fi
-      - uses: release-drafter/release-drafter@v7.10.0
+      - uses: release-drafter/release-drafter@v7.11.0
         if: steps.manifest.outputs.released == 'false'
         with:
           config-name: release-drafter.yml # the default, loads '.github/release-drafter.yml'
@@ -46,6 +49,8 @@ jobs:
           name: ${{ steps.manifest.outputs.version }}
           prerelease: ${{ steps.manifest.outputs.prerelease }}
           footer: |
+
+            **Full Changelog**: https://github.com/${{ github.repository }}/compare/${{ steps.manifest.outputs.previous }}...${{ steps.manifest.outputs.version }}
 
             ## Contributing and supporting this project
 
