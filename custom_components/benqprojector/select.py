@@ -101,7 +101,8 @@ class BenQProjectorSelect(CoordinatorEntity[BenQProjectorCoordinator], SelectEnt
         self._attr_unique_id = f"{config_entry_id}-{entity_description.key}"
 
         self._options_map = {
-            re.sub("[^a-z0-9]", "_", value.lower()): value
+            # A translation key can't end with _, so a closing + becomes plus, hdr+ is hdrplus
+            re.sub("[^a-z0-9]", "_", re.sub(r"\+$", "plus", value.lower())): value
             for value in entity_description.options or []
         }
         self._option_keys = {value: key for key, value in self._options_map.items()}
