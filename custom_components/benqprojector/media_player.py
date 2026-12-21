@@ -14,7 +14,7 @@ from homeassistant.core import HomeAssistant, callback
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
-from . import BenQProjectorCoordinator
+from .coordinator import BenQProjectorCoordinator
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -30,12 +30,14 @@ async def async_setup_entry(
     async_add_entities([BenQProjectorMediaPlayer(coordinator, config_entry.entry_id)])
 
 
-class BenQProjectorMediaPlayer(CoordinatorEntity, MediaPlayerEntity):
+class BenQProjectorMediaPlayer(
+    CoordinatorEntity[BenQProjectorCoordinator], MediaPlayerEntity
+):
     """Base BenQ Projector Media Player."""
 
     _attr_has_entity_name = True
     _attr_name = None
-    _attr_device_class = MediaPlayerDeviceClass.TV
+    _attr_device_class = MediaPlayerDeviceClass.PROJECTOR
     _attr_translation_key = "projector"
     _attr_supported_features = (
         MediaPlayerEntityFeature.VOLUME_MUTE
@@ -64,17 +66,19 @@ class BenQProjectorMediaPlayer(CoordinatorEntity, MediaPlayerEntity):
         self._attr_device_info = coordinator.device_info
         self._attr_unique_id = f"{config_entry_id}-projector"
 
-    def _get_source_translation_key(self, source: str):
-        """
+    def _get_source_translation_key(self, source: str) -> str:
+        """Get source translation keys.
+
         Projectors can have 1 or multiple sources for HDMI, RGB and YPBR. In case multiple sources
         of the same kind are present the source translation should include a sequence number, if
         only one source of a kind is present no sequence number is needed in the translation.
         """
 
         source_translation_key = source
+        source_list = self._attr_source_list or []
         if (
             source in ("hdmi", "rgb", "ypbr")
-            and len([s for s in self._attr_source_list if s.startswith(source)]) > 1
+            and len([s for s in source_list if s.startswith(source)]) > 1
         ):
             # More than 1 source of this kind present, add "1" to the source to use the translation
             # with sequence number.
@@ -88,7 +92,7 @@ class BenQProjectorMediaPlayer(CoordinatorEntity, MediaPlayerEntity):
         self._attr_source_list = self.coordinator.video_sources
         source_list = [
             self._get_source_translation_key(source)
-            for source in self.coordinator.video_sources
+            for source in self.coordinator.video_sources or []
         ]
         self._attr_source_list = source_list
 
@@ -146,15 +150,16 @@ class BenQProjectorMediaPlayer(CoordinatorEntity, MediaPlayerEntity):
             self._attr_state = MediaPlayerState.OFF
             self._attr_available = True
 
-        if "vol" in self.coordinator.data:
-            self._attr_volume_level = self.coordinator.data.get("vol") / 20.0
+        volume = self.coordinator.data.get("vol")
+        if volume is not None:
+            self._attr_volume_level = volume / 20.0
 
         if "mute" in self.coordinator.data:
             self._attr_is_volume_muted = self.coordinator.data.get("mute")
 
         if "sour" in self.coordinator.data:
             self._attr_source = self._get_source_translation_key(
-                self.coordinator.data.get("sour")
+                self.coordinator.data["sour"]
             )
 
         self.async_write_ha_state()

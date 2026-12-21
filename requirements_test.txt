@@ -1,0 +1,7 @@
+codespell
+mypy
+pre-commit
+pylint
+pylint-per-file-ignores
+pytest-cov
+pytest-homeassistant

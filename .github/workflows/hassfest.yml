@@ -1,14 +1,21 @@
 name: Validate with hassfest
 
+# yamllint disable-line rule:truthy
 on:
   push:
+    branches:
+      - main
   pull_request:
   schedule:
-    - cron:  '0 0 * * *'
+    - cron: "0 0 * * *"
+
+# Permissions for default token (secrets.GITHUB_TOKEN)
+permissions:
+  contents: read
 
 jobs:
   validate:
     runs-on: "ubuntu-latest"
     steps:
-        - uses: "actions/checkout@v7"
-        - uses: "home-assistant/actions/hassfest@master"
+      - uses: "actions/checkout@v7"
+      - uses: "home-assistant/actions/hassfest@master"

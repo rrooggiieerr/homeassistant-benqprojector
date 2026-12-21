@@ -1,10 +1,15 @@
 name: HACS Action
 
+# yamllint disable-line rule:truthy
 on:
   push:
   pull_request:
   schedule:
     - cron: "0 0 * * *"
+
+# Permissions for default token (secrets.GITHUB_TOKEN)
+permissions:
+  contents: read
 
 jobs:
   hacs:
@@ -15,3 +20,4 @@ jobs:
         uses: "hacs/action@main"
         with:
           category: "integration"
+          ignore: "brands"
