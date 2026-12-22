@@ -9,9 +9,9 @@ from homeassistant.config_entries import ConfigEntry
 from homeassistant.const import EntityCategory
 from homeassistant.core import HomeAssistant, callback
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
-from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
 from .coordinator import BenQProjectorCoordinator
+from .entity import BenQEntity
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -74,7 +74,7 @@ async def async_setup_entry(
     ]
 
     entities = [
-        BenQProjectorSelect(coordinator, entity_description, config_entry.entry_id)
+        BenQProjectorSelect(coordinator, config_entry.entry_id, entity_description)
         for entity_description in entity_descriptions
         if coordinator.supports_command(entity_description.key)
     ]
@@ -82,23 +82,17 @@ async def async_setup_entry(
     async_add_entities(entities)
 
 
-class BenQProjectorSelect(CoordinatorEntity[BenQProjectorCoordinator], SelectEntity):
+class BenQProjectorSelect(BenQEntity, SelectEntity):
     """Base BenQ Projector Select."""
-
-    _attr_has_entity_name = True
-    _attr_available = False
 
     def __init__(
         self,
         coordinator: BenQProjectorCoordinator,
-        entity_description: SelectEntityDescription,
         config_entry_id: str,
+        entity_description: SelectEntityDescription,
     ) -> None:
         """Initialize the select."""
-        super().__init__(coordinator, entity_description.key)
-
-        self._attr_device_info = coordinator.device_info
-        self._attr_unique_id = f"{config_entry_id}-{entity_description.key}"
+        super().__init__(coordinator, config_entry_id, entity_description)
 
         self._options_map = {
             # A translation key can't end with _, so a closing + becomes plus, hdr+ is hdrplus
@@ -106,8 +100,6 @@ class BenQProjectorSelect(CoordinatorEntity[BenQProjectorCoordinator], SelectEnt
             for value in entity_description.options or []
         }
         self._option_keys = {value: key for key, value in self._options_map.items()}
-
-        self.entity_description = entity_description
 
     async def async_added_to_hass(self) -> None:
         """Called when select is added to Home Assistant."""
@@ -123,14 +115,6 @@ class BenQProjectorSelect(CoordinatorEntity[BenQProjectorCoordinator], SelectEnt
             self._attr_available = False
 
         self.async_write_ha_state()
-
-    @property
-    def available(self) -> bool:
-        """Return if entity is available."""
-        if not self._attr_available:
-            return self._attr_available
-
-        return self.coordinator.last_update_success
 
     @callback
     def _handle_coordinator_update(self) -> None:
