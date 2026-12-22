@@ -94,6 +94,8 @@ def mock_projector() -> MagicMock:
     projector.menu_positions = ["cen", "tl"]
 
     projector.supports_command.side_effect = lambda command: command in COMMANDS
+    # The latest value of every command the projector reported
+    projector.values = {}
 
     projector.connect = AsyncMock(return_value=True)
     projector.disconnect = AsyncMock()

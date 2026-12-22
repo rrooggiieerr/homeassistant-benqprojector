@@ -29,6 +29,7 @@ async def push_update(
     hass: HomeAssistant, projector: MagicMock, command: str, value: Any
 ) -> None:
     """Let the projector report a new value to the listener of the coordinator."""
+    projector.values[command] = value
     for call in projector.add_listener.call_args_list:
         if call.args and callable(call.args[0]):
             call.args[0](command, value)
