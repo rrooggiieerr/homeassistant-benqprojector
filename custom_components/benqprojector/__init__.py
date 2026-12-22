@@ -72,21 +72,19 @@ def _async_get_coordinator(
     hass: HomeAssistant, device_id: str
 ) -> BenQProjectorCoordinator:
     """Return the coordinator of the loaded config entry for the given device."""
-    device = dr.async_get(hass).async_get(device_id)
+    device, entry = dr.async_get_device_and_config_entry_for_domain(
+        hass, device_id, domain=DOMAIN
+    )
     if device is None:
         raise ServiceValidationError(f"Unknown device {device_id}")
 
-    for entry_id in device.config_entries:
-        entry = hass.config_entries.async_get_entry(entry_id)
-        if (
-            entry is not None
-            and entry.domain == DOMAIN
-            and entry.state is ConfigEntryState.LOADED
-        ):
-            coordinator: BenQProjectorCoordinator = entry.runtime_data
-            return coordinator
+    if entry is None or entry.state is not ConfigEntryState.LOADED:
+        raise ServiceValidationError(
+            f"Device {device_id} is not a loaded BenQ projector"
+        )
 
-    raise ServiceValidationError(f"Device {device_id} is not a loaded BenQ projector")
+    coordinator: BenQProjectorCoordinator = entry.runtime_data
+    return coordinator
 
 
 async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
