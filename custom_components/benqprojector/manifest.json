@@ -4,6 +4,7 @@
   "categories": ["media_entertainment.tv_streaming"],
   "codeowners": ["@rrooggiieerr"],
   "config_flow": true,
+  "connectivity": ["network", "serial"],
   "dependencies": ["usb"],
   "documentation": "https://github.com/rrooggiieerr/homeassistant-benqprojector",
   "integration_type": "device",
