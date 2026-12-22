@@ -12,9 +12,9 @@ from homeassistant.components.media_player import (
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import HomeAssistant, callback
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
-from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
 from .coordinator import BenQProjectorCoordinator
+from .entity import BenQEntity
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -30,12 +30,9 @@ async def async_setup_entry(
     async_add_entities([BenQProjectorMediaPlayer(coordinator, config_entry.entry_id)])
 
 
-class BenQProjectorMediaPlayer(
-    CoordinatorEntity[BenQProjectorCoordinator], MediaPlayerEntity
-):
+class BenQProjectorMediaPlayer(BenQEntity, MediaPlayerEntity):
     """Base BenQ Projector Media Player."""
 
-    _attr_has_entity_name = True
     _attr_name = None
     _attr_device_class = MediaPlayerDeviceClass.PROJECTOR
     _attr_translation_key = "projector"
@@ -48,7 +45,6 @@ class BenQProjectorMediaPlayer(
         | MediaPlayerEntityFeature.SELECT_SOURCE
     )
 
-    _attr_available = False
     _attr_state = None
 
     _attr_source_list = None
@@ -56,15 +52,6 @@ class BenQProjectorMediaPlayer(
 
     _attr_is_volume_muted = None
     _attr_volume_level = None
-
-    def __init__(
-        self, coordinator: BenQProjectorCoordinator, config_entry_id: str
-    ) -> None:
-        """Initialize the media player."""
-        super().__init__(coordinator)
-
-        self._attr_device_info = coordinator.device_info
-        self._attr_unique_id = f"{config_entry_id}-projector"
 
     def _get_source_translation_key(self, source: str) -> str:
         """Get source translation keys.
@@ -123,14 +110,6 @@ class BenQProjectorMediaPlayer(
             self._attr_available = True
 
         self.async_write_ha_state()
-
-    @property
-    def available(self) -> bool:
-        """Return if entity is available."""
-        if not self._attr_available:
-            return self._attr_available
-
-        return self.coordinator.last_update_success
 
     @callback
     def _handle_coordinator_update(self) -> None:
