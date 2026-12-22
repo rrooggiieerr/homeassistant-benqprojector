@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "آلہ پہلے سے کنفیگر ہے",
-            "reconfigure_successful": "دوبارہ کنفیگریشن کامیاب رہی"
+            "already_configured": "آلہ پہلے سے کنفیگر ہے"
         },
         "error": {
             "cannot_connect": "کنیکٹ کرنے میں ناکامی",

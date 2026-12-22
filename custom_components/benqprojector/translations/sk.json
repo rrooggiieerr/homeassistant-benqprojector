@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Zariadenie už je nakonfigurované",
-            "reconfigure_successful": "Opätovná konfigurácia bola úspešná"
+            "already_configured": "Zariadenie už je nakonfigurované"
         },
         "error": {
             "cannot_connect": "Nepodarilo sa pripojiť",

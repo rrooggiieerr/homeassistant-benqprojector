@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Սարքն արդեն կարգավորված է",
-            "reconfigure_successful": "Վերակազմաձևումը հաջողվեց"
+            "already_configured": "Սարքն արդեն կարգավորված է"
         },
         "error": {
             "cannot_connect": "Չհաջողվեց միանալ",

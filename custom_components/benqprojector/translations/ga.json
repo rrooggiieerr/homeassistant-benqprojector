@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Tá an gléas cumraithe cheana féin",
-            "reconfigure_successful": "D'éirigh leis an athchumrú"
+            "already_configured": "Tá an gléas cumraithe cheana féin"
         },
         "error": {
             "cannot_connect": "Theip ar an nascadh",

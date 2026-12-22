@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "ഉപകരണം ഇതിനകം കോൺഫിഗർ ചെയ്തിട്ടുണ്ട്",
-            "reconfigure_successful": "പുനഃക്രമീകരണം വിജയിച്ചു"
+            "already_configured": "ഉപകരണം ഇതിനകം കോൺഫിഗർ ചെയ്തിട്ടുണ്ട്"
         },
         "error": {
             "cannot_connect": "കണക്റ്റ് ചെയ്യാനായില്ല",

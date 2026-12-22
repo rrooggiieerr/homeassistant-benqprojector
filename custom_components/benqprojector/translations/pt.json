@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Dispositivo já configurado",
-            "reconfigure_successful": "A reconfiguração foi bem-sucedida"
+            "already_configured": "Dispositivo já configurado"
         },
         "error": {
             "cannot_connect": "A ligação falhou",

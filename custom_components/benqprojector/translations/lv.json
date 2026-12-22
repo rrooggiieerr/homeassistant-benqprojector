@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Ierīce jau ir konfigurēta",
-            "reconfigure_successful": "Pārkonfigurēšana bija veiksmīga"
+            "already_configured": "Ierīce jau ir konfigurēta"
         },
         "error": {
             "cannot_connect": "Pieslēguma kļūda",

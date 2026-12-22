@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Цей пристрій вже налаштовано",
-            "reconfigure_successful": "Повторне налаштування виконано успішно"
+            "already_configured": "Цей пристрій вже налаштовано"
         },
         "error": {
             "cannot_connect": "Не вдалося під'єднатися",

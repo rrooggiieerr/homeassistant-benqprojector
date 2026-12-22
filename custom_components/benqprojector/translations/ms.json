@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Peranti sudah dikonfigurasikan",
-            "reconfigure_successful": "Konfigurasi semula berjaya"
+            "already_configured": "Peranti sudah dikonfigurasikan"
         },
         "error": {
             "cannot_connect": "Gagal menyambung",

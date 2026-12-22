@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Η συσκευή έχει ήδη διαμορφωθεί",
-            "reconfigure_successful": "Η επαναδιαμόρφωση ολοκληρώθηκε με επιτυχία"
+            "already_configured": "Η συσκευή έχει ήδη διαμορφωθεί"
         },
         "error": {
             "cannot_connect": "Αποτυχία σύνδεσης",

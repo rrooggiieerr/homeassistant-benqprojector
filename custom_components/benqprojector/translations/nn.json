@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Eininga er allereie konfigurert",
-            "reconfigure_successful": "Rekonfigureringa var vellukka"
+            "already_configured": "Eininga er allereie konfigurert"
         },
         "error": {
             "cannot_connect": "Klarte ikkje å kople til",

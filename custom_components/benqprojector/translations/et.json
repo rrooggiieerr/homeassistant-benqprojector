@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Seade on juba häälestatud",
-            "reconfigure_successful": "Ümberseadistamine õnnestus"
+            "already_configured": "Seade on juba häälestatud"
         },
         "error": {
             "cannot_connect": "Ühendamine nurjus",

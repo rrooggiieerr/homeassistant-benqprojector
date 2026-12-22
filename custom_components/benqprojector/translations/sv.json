@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Enheten är redan konfigurerad",
-            "reconfigure_successful": "Omkonfigureringen lyckades"
+            "already_configured": "Enheten är redan konfigurerad"
         },
         "error": {
             "cannot_connect": "Det gick inte att ansluta",

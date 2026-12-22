@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "పరికరం ఇప్పటికే కాన్ఫిగర్ చేయబడింది",
-            "reconfigure_successful": "మళ్లీ కాన్ఫిగరేషన్ విజయవంతమైంది"
+            "already_configured": "పరికరం ఇప్పటికే కాన్ఫిగర్ చేయబడింది"
         },
         "error": {
             "cannot_connect": "కనెక్ట్ చేయడం విఫలమైంది",

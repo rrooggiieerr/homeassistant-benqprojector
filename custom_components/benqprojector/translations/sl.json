@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Naprava je že konfigurirana",
-            "reconfigure_successful": "Ponovna nastavitev je uspela"
+            "already_configured": "Naprava je že konfigurirana"
         },
         "error": {
             "cannot_connect": "Povezava ni uspela",

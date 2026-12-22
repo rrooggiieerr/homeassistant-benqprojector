@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "อุปกรณ์ได้รับการกำหนดค่าแล้ว",
-            "reconfigure_successful": "กำหนดค่าใหม่สำเร็จแล้ว"
+            "already_configured": "อุปกรณ์ได้รับการกำหนดค่าแล้ว"
         },
         "error": {
             "cannot_connect": "การเชื่อมต่อล้มเหลว",

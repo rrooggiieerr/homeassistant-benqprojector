@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Apparat ass scho konfiguréiert",
-            "reconfigure_successful": "D'Nei-Konfiguratioun war erfollegräich"
+            "already_configured": "Apparat ass scho konfiguréiert"
         },
         "error": {
             "cannot_connect": "Feeler beim verbannen",

@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Gerät ist bereits konfiguriert",
-            "reconfigure_successful": "Die Neukonfiguration war erfolgreich"
+            "already_configured": "Gerät ist bereits konfiguriert"
         },
         "error": {
             "cannot_connect": "Verbindung fehlgeschlagen",

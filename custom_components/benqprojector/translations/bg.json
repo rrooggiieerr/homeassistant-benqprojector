@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Устройството вече е конфигурирано",
-            "reconfigure_successful": "Преконфигурирането беше успешно"
+            "already_configured": "Устройството вече е конфигурирано"
         },
         "error": {
             "cannot_connect": "Неуспешно свързване",

@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "الجهاز تم إعداده مسبقا",
-            "reconfigure_successful": "تمت إعادة التهيئة بنجاح"
+            "already_configured": "الجهاز تم إعداده مسبقا"
         },
         "error": {
             "cannot_connect": "فشل في الاتصال",

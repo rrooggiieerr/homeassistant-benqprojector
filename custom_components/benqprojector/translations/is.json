@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Tækið er þegar skráð",
-            "reconfigure_successful": "Endurstilling tókst"
+            "already_configured": "Tækið er þegar skráð"
         },
         "error": {
             "cannot_connect": "Tókst ekki að tengjast",

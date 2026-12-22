@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Toestel is reeds gekonfigureer",
-            "reconfigure_successful": "Heropstelling was suksesvol"
+            "already_configured": "Toestel is reeds gekonfigureer"
         },
         "error": {
             "cannot_connect": "Kon nie koppel nie",

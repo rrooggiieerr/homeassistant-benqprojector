@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Apparaat is al konfigurearre",
-            "reconfigure_successful": "Opnij konfigurearjen is slagge"
+            "already_configured": "Apparaat is al konfigurearre"
         },
         "error": {
             "cannot_connect": "Kin gjin ferbining meitsje",

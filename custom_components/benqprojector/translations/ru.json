@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Это устройство уже добавлено в Home Assistant",
-            "reconfigure_successful": "Перенастройка выполнена успешно"
+            "already_configured": "Это устройство уже добавлено в Home Assistant"
         },
         "error": {
             "cannot_connect": "Не удалось подключиться",
