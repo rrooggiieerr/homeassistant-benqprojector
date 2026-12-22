@@ -1,7 +1,7 @@
 {
   "entity": {
     "media_player": {
-      "mediaplayer": {
+      "projector": {
         "default": "mdi:projector",
         "state": {
           "off": "mdi:projector-off",
@@ -10,8 +10,12 @@
       }
     },
     "number": {
-      "bgain": {},
-      "boffset": {},
+      "bgain": {
+        "default": "mdi:tune"
+      },
+      "boffset": {
+        "default": "mdi:tune-variant"
+      },
       "bri": {
         "default": "mdi:brightness-6"
       },
@@ -24,24 +28,44 @@
       "gamma": {
         "default": "mdi:gamma"
       },
-      "ggain": {},
-      "goffset": {},
+      "ggain": {
+        "default": "mdi:tune"
+      },
+      "goffset": {
+        "default": "mdi:tune-variant"
+      },
       "hdrbri": {
         "default": "mdi:brightness-6"
       },
-      "hkeystone": {},
-      "keyst": {},
+      "hkeystone": {
+        "default": "mdi:arrow-expand-horizontal"
+      },
+      "keyst": {
+        "default": "mdi:perspective-less"
+      },
       "micvol": {
         "default": "mdi:microphone"
       },
-      "rgain": {},
-      "roffset": {},
-      "sharp": {},
-      "vkeystone": {}
+      "rgain": {
+        "default": "mdi:tune"
+      },
+      "roffset": {
+        "default": "mdi:tune-variant"
+      },
+      "sharp": {
+        "default": "mdi:image-filter-center-focus"
+      },
+      "vkeystone": {
+        "default": "mdi:arrow-expand-vertical"
+      }
     },
     "select": {
-      "3d": {},
-      "appmod": {},
+      "3d": {
+        "default": "mdi:video-3d"
+      },
+      "appmod": {
+        "default": "mdi:palette-swatch"
+      },
       "asp": {
         "default": "mdi:aspect-ratio"
       },
@@ -51,45 +75,87 @@
       "ct": {
         "default": "mdi:thermometer"
       },
-      "lampm": {},
-      "menuposition": {},
-      "pp": {},
-      "rr": {}
+      "lampm": {
+        "default": "mdi:lightbulb-on-outline"
+      },
+      "menuposition": {
+        "default": "mdi:menu"
+      },
+      "pp": {
+        "default": "mdi:screen-rotation"
+      },
+      "rr": {
+        "default": "mdi:remote"
+      }
     },
     "sensor": {
-      "ltim": {},
-      "ltim1": {},
-      "ltim2": {}
+      "ltim": {
+        "default": "mdi:timer-outline"
+      },
+      "ltim1": {
+        "default": "mdi:timer-outline"
+      },
+      "ltim2": {
+        "default": "mdi:timer-outline"
+      }
     },
     "switch": {
-      "amxdd": {},
+      "amxdd": {
+        "default": "mdi:lan"
+      },
       "autopower": {
         "default": "mdi:power"
       },
       "bc": {
         "default": "mdi:diamond-stone"
       },
-      "blank": {},
-      "broadcasting": {},
+      "blank": {
+        "default": "mdi:projector-screen-off"
+      },
+      "broadcasting": {
+        "default": "mdi:broadcast"
+      },
       "directpower": {
         "default": "mdi:power"
       },
-      "freeze": {},
+      "freeze": {
+        "default": "mdi:pause"
+      },
       "highaltitude": {
         "default": "mdi:image-filter-hdr"
       },
       "ins": {
         "default": "mdi:power"
       },
-      "led": {},
+      "led": {
+        "default": "mdi:led-on"
+      },
       "lpsaver": {
         "default": "mdi:lightbulb-outline"
       },
-      "prjlogincode": {},
-      "qas": {},
-      "standbymic": {},
-      "standbymnt": {},
-      "standbynet": {}
+      "prjlogincode": {
+        "default": "mdi:lock"
+      },
+      "qas": {
+        "default": "mdi:magnify"
+      },
+      "standbymic": {
+        "default": "mdi:microphone"
+      },
+      "standbymnt": {
+        "default": "mdi:monitor"
+      },
+      "standbynet": {
+        "default": "mdi:lan-connect"
+      }
+    }
+  },
+  "services": {
+    "send": {
+      "service": "mdi:console"
+    },
+    "send_raw": {
+      "service": "mdi:console-line"
     }
   }
 }
