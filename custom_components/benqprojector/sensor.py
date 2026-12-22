@@ -19,6 +19,9 @@ from .entity import BenQEntity
 
 _LOGGER = logging.getLogger(__name__)
 
+# The coordinator updates the sensors, they don't send commands
+PARALLEL_UPDATES = 0
+
 
 async def async_setup_entry(
     hass: HomeAssistant,

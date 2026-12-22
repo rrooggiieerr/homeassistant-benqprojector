@@ -18,6 +18,9 @@ from .entity import BenQEntity, handle_benq_action_errors
 
 _LOGGER = logging.getLogger(__name__)
 
+# The projector handles one command at a time
+PARALLEL_UPDATES = 1
+
 
 async def async_setup_entry(
     hass: HomeAssistant,

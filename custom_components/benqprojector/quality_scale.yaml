@@ -35,7 +35,7 @@ rules:
   log-when-unavailable:
     status: todo
     comment: Losing and regaining the connection is only logged at debug level.
-  parallel-updates: todo
+  parallel-updates: done
   reauthentication-flow:
     status: exempt
     comment: The device does not require authentication.
