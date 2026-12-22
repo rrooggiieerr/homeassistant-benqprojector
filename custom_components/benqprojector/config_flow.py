@@ -6,6 +6,8 @@ from typing import Any
 import probatio
 
 from benqprojector import BAUD_RATES, BenQProjectorSerial
+from benqprojector.benqclasses import BenQProjectorError
+from benqprojector.benqconnection import BenQConnectionError
 from homeassistant.config_entries import (
     ConfigEntry,
     ConfigFlow,
@@ -87,6 +89,9 @@ class BenQProjectorConfigFlow(ConfigFlow, domain=DOMAIN):
                     # The library uses the MAC address as unique ID when it knows it
                     if projector.unique_id != serial_port:
                         mac = format_mac(projector.unique_id)
+            except BenQProjectorError, BenQConnectionError:
+                _LOGGER.exception("Unable to connect to %s", serial_port)
+                errors["base"] = "cannot_connect"
             except Exception:
                 _LOGGER.exception(
                     "Unexpected error while connecting to %s", serial_port
@@ -158,6 +163,9 @@ class BenQProjectorConfigFlow(ConfigFlow, domain=DOMAIN):
                         and projector.model != entry_model
                     ):
                         errors["base"] = "not_same_device"
+            except BenQProjectorError, BenQConnectionError:
+                _LOGGER.exception("Unable to connect to %s", serial_port)
+                errors["base"] = "cannot_connect"
             except Exception:
                 _LOGGER.exception(
                     "Unexpected error while connecting to %s", serial_port

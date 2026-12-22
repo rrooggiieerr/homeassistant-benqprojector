@@ -2,6 +2,8 @@
 
 from unittest.mock import MagicMock
 
+from benqprojector.benqclasses import BenQPromptTimeoutError
+from benqprojector.benqconnection import BenQConnectionError
 import pytest
 from pytest_homeassistant.common import MockConfigEntry
 
@@ -109,17 +111,28 @@ async def test_user_no_model_when_off(
 
 
 @pytest.mark.usefixtures("mock_projector_class")
-async def test_user_unexpected_error(
-    hass: HomeAssistant, mock_projector: MagicMock
+@pytest.mark.parametrize(
+    ("side_effect", "error"),
+    [
+        (BenQPromptTimeoutError(), "cannot_connect"),
+        (BenQConnectionError("Connection refused"), "cannot_connect"),
+        (RuntimeError("Boom"), "unknown"),
+    ],
+)
+async def test_user_connect_error(
+    hass: HomeAssistant,
+    mock_projector: MagicMock,
+    side_effect: Exception,
+    error: str,
 ) -> None:
-    """Test an unexpected error while connecting shows an error."""
-    mock_projector.connect.side_effect = RuntimeError("Boom")
+    """Test an error while connecting shows an error and closes the connection."""
+    mock_projector.connect.side_effect = side_effect
     flow_id = await _start_user_flow(hass)
 
     result = await hass.config_entries.flow.async_configure(flow_id, USER_INPUT)
 
     assert result["type"] is FlowResultType.FORM
-    assert result["errors"] == {"base": "unknown"}
+    assert result["errors"] == {"base": error}
     mock_projector.disconnect.assert_awaited_once()
 
 
@@ -258,7 +271,12 @@ async def test_reconfigure_already_configured(
 @pytest.mark.usefixtures("mock_projector_class")
 @pytest.mark.parametrize(
     ("connect", "side_effect", "error"),
-    [(False, None, "cannot_connect"), (True, RuntimeError("Boom"), "unknown")],
+    [
+        (False, None, "cannot_connect"),
+        (True, BenQPromptTimeoutError(), "cannot_connect"),
+        (True, BenQConnectionError("Connection refused"), "cannot_connect"),
+        (True, RuntimeError("Boom"), "unknown"),
+    ],
 )
 async def test_reconfigure_errors(
     hass: HomeAssistant,
