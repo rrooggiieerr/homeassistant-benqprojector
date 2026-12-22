@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "புரொஜெக்டருடன் தொடர்புகொள்ள முடியவில்லை: {error}"
+        },
+        "set_failed": {
+            "message": "{entity} ஐ மாற்ற முடியவில்லை"
+        },
+        "source_failed": {
+            "message": "புரொஜெக்டரின் மூலத்தைத் தேர்ந்தெடுக்க முடியவில்லை"
+        },
+        "turn_off_failed": {
+            "message": "புரொஜெக்டரை அணைக்க முடியவில்லை"
+        },
+        "turn_on_failed": {
+            "message": "புரொஜெக்டரை இயக்க முடியவில்லை"
+        },
+        "value_unknown": {
+            "message": "{entity} இன் தற்போதைய மதிப்பு இன்னும் தெரியவில்லை"
+        },
+        "volume_failed": {
+            "message": "புரொஜெக்டரின் ஒலியளவை மாற்ற முடியவில்லை"
+        }
+    },
     "options": {
         "step": {
             "init": {

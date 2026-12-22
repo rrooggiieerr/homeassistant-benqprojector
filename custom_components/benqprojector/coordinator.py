@@ -122,7 +122,9 @@ class BenQProjectorCoordinator(DataUpdateCoordinator[dict[str, Any]]):
         """Return whether the projector supports a command."""
         return self.projector.supports_command(command)
 
-    async def async_send_command(self, command: str, action: str | None = None) -> Any:
+    async def async_send_command(
+        self, command: str, action: str | None = None
+    ) -> str | None:
         """Send a command to the projector."""
         if action:
             return await self.projector.send_command(command, action)
@@ -148,18 +150,18 @@ class BenQProjectorCoordinator(DataUpdateCoordinator[dict[str, Any]]):
         """Unmute the projector."""
         return bool(await self.projector.unmute())
 
-    async def async_volume_level(self, volume: int) -> Any:
+    async def async_volume_level(self, volume: int) -> bool:
         """Set the projector volume level."""
         return await self.projector.volume_level(volume)
 
-    async def async_volume_up(self) -> Any:
+    async def async_volume_up(self) -> bool:
         """Increase the projector volume."""
         return await self.projector.volume_up()
 
-    async def async_volume_down(self) -> Any:
+    async def async_volume_down(self) -> bool:
         """Decrease the projector volume."""
         return await self.projector.volume_down()
 
-    async def async_select_video_source(self, source: str) -> Any:
+    async def async_select_video_source(self, source: str) -> bool:
         """Select the projector video source."""
         return await self.projector.select_video_source(source)

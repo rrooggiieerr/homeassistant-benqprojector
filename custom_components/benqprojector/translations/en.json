@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Failed to communicate with the projector: {error}"
+        },
+        "set_failed": {
+            "message": "Failed to change {entity}"
+        },
+        "source_failed": {
+            "message": "Failed to select the source of the projector"
+        },
+        "turn_off_failed": {
+            "message": "Failed to turn off the projector"
+        },
+        "turn_on_failed": {
+            "message": "Failed to turn on the projector"
+        },
+        "value_unknown": {
+            "message": "The current value of {entity} isn't known yet"
+        },
+        "volume_failed": {
+            "message": "Failed to change the volume of the projector"
+        }
+    },
     "options": {
         "step": {
             "init": {

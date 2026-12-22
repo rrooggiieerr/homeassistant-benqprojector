@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Nu s-a putut comunica cu proiectorul: {error}"
+        },
+        "set_failed": {
+            "message": "Nu s-a putut modifica {entity}"
+        },
+        "source_failed": {
+            "message": "Nu s-a putut selecta sursa proiectorului"
+        },
+        "turn_off_failed": {
+            "message": "Nu s-a putut opri proiectorul"
+        },
+        "turn_on_failed": {
+            "message": "Nu s-a putut porni proiectorul"
+        },
+        "value_unknown": {
+            "message": "Valoarea curentă a {entity} nu este încă cunoscută"
+        },
+        "volume_failed": {
+            "message": "Nu s-a putut modifica volumul proiectorului"
+        }
+    },
     "options": {
         "step": {
             "init": {

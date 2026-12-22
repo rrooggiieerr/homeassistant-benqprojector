@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Неуспешна комуникација со проекторот: {error}"
+        },
+        "set_failed": {
+            "message": "Неуспешна промена на {entity}"
+        },
+        "source_failed": {
+            "message": "Неуспешен избор на извор на проекторот"
+        },
+        "turn_off_failed": {
+            "message": "Неуспешно исклучување на проекторот"
+        },
+        "turn_on_failed": {
+            "message": "Неуспешно вклучување на проекторот"
+        },
+        "value_unknown": {
+            "message": "Тековната вредност на {entity} сè уште не е позната"
+        },
+        "volume_failed": {
+            "message": "Неуспешна промена на јачината на звукот на проекторот"
+        }
+    },
     "options": {
         "step": {
             "init": {

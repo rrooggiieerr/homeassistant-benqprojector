@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "No s'ha pogut comunicar amb el projector: {error}"
+        },
+        "set_failed": {
+            "message": "No s'ha pogut canviar {entity}"
+        },
+        "source_failed": {
+            "message": "No s'ha pogut seleccionar la font del projector"
+        },
+        "turn_off_failed": {
+            "message": "No s'ha pogut apagar el projector"
+        },
+        "turn_on_failed": {
+            "message": "No s'ha pogut engegar el projector"
+        },
+        "value_unknown": {
+            "message": "El valor actual de {entity} encara no es coneix"
+        },
+        "volume_failed": {
+            "message": "No s'ha pogut canviar el volum del projector"
+        }
+    },
     "options": {
         "step": {
             "init": {

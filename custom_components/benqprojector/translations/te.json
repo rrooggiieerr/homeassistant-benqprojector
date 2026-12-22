@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "ప్రొజెక్టర్‌తో కమ్యూనికేట్ చేయడం విఫలమైంది: {error}"
+        },
+        "set_failed": {
+            "message": "{entity} ను మార్చడం విఫలమైంది"
+        },
+        "source_failed": {
+            "message": "ప్రొజెక్టర్ మూలాన్ని ఎంచుకోవడం విఫలమైంది"
+        },
+        "turn_off_failed": {
+            "message": "ప్రొజెక్టర్‌ను ఆఫ్ చేయడం విఫలమైంది"
+        },
+        "turn_on_failed": {
+            "message": "ప్రొజెక్టర్‌ను ఆన్ చేయడం విఫలమైంది"
+        },
+        "value_unknown": {
+            "message": "{entity} యొక్క ప్రస్తుత విలువ ఇంకా తెలియదు"
+        },
+        "volume_failed": {
+            "message": "ప్రొజెక్టర్ వాల్యూమ్‌ను మార్చడం విఫలమైంది"
+        }
+    },
     "options": {
         "step": {
             "init": {

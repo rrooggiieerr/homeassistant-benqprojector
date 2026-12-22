@@ -26,9 +26,7 @@ rules:
   unique-config-entry: done
 
   # Silver
-  action-exceptions:
-    status: todo
-    comment: Failed select and switch actions are logged instead of raising HomeAssistantError.
+  action-exceptions: done
   config-entry-unloading: done
   docs-configuration-parameters: done
   docs-installation-parameters: done
@@ -70,7 +68,10 @@ rules:
   entity-device-class: done
   entity-disabled-by-default: done
   entity-translations: done
-  exception-translations: todo
+  exception-translations:
+    status: todo
+    comment: >-
+      The errors of the send and send_raw actions and of a failed setup aren't translated yet.
   icon-translations:
     status: todo
     comment: >-

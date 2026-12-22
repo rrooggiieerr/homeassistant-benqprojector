@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Impossibile comunicare con il proiettore: {error}"
+        },
+        "set_failed": {
+            "message": "Impossibile modificare {entity}"
+        },
+        "source_failed": {
+            "message": "Impossibile selezionare la sorgente del proiettore"
+        },
+        "turn_off_failed": {
+            "message": "Impossibile spegnere il proiettore"
+        },
+        "turn_on_failed": {
+            "message": "Impossibile accendere il proiettore"
+        },
+        "value_unknown": {
+            "message": "Il valore attuale di {entity} non è ancora noto"
+        },
+        "volume_failed": {
+            "message": "Impossibile modificare il volume del proiettore"
+        }
+    },
     "options": {
         "step": {
             "init": {

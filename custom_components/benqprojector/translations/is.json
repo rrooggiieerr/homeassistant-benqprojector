@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Ekki tókst að eiga samskipti við skjávarpann: {error}"
+        },
+        "set_failed": {
+            "message": "Ekki tókst að breyta {entity}"
+        },
+        "source_failed": {
+            "message": "Ekki tókst að velja inntak skjávarpans"
+        },
+        "turn_off_failed": {
+            "message": "Ekki tókst að slökkva á skjávarpanum"
+        },
+        "turn_on_failed": {
+            "message": "Ekki tókst að kveikja á skjávarpanum"
+        },
+        "value_unknown": {
+            "message": "Núverandi gildi {entity} er ekki enn þekkt"
+        },
+        "volume_failed": {
+            "message": "Ekki tókst að breyta hljóðstyrk skjávarpans"
+        }
+    },
     "options": {
         "step": {
             "init": {

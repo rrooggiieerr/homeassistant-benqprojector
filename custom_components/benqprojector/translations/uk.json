@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Не вдалося зв'язатися з проєктором: {error}"
+        },
+        "set_failed": {
+            "message": "Не вдалося змінити {entity}"
+        },
+        "source_failed": {
+            "message": "Не вдалося вибрати джерело проєктора"
+        },
+        "turn_off_failed": {
+            "message": "Не вдалося вимкнути проєктор"
+        },
+        "turn_on_failed": {
+            "message": "Не вдалося увімкнути проєктор"
+        },
+        "value_unknown": {
+            "message": "Поточне значення {entity} ще невідоме"
+        },
+        "volume_failed": {
+            "message": "Не вдалося змінити гучність проєктора"
+        }
+    },
     "options": {
         "step": {
             "init": {

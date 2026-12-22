@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Kommunikaasje mei de projektor mislearre: {error}"
+        },
+        "set_failed": {
+            "message": "{entity} koe net feroare wurde"
+        },
+        "source_failed": {
+            "message": "De boarne fan de projektor koe net selektearre wurde"
+        },
+        "turn_off_failed": {
+            "message": "De projektor koe net útskeakele wurde"
+        },
+        "turn_on_failed": {
+            "message": "De projektor koe net ynskeakele wurde"
+        },
+        "value_unknown": {
+            "message": "De hjoeddeistige wearde fan {entity} is noch net bekend"
+        },
+        "volume_failed": {
+            "message": "It folume fan de projektor koe net feroare wurde"
+        }
+    },
     "options": {
         "step": {
             "init": {

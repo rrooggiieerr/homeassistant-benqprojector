@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Projektoriga suhtlemine ebaõnnestus: {error}"
+        },
+        "set_failed": {
+            "message": "Olemi {entity} muutmine ebaõnnestus"
+        },
+        "source_failed": {
+            "message": "Projektori allika valimine ebaõnnestus"
+        },
+        "turn_off_failed": {
+            "message": "Projektori väljalülitamine ebaõnnestus"
+        },
+        "turn_on_failed": {
+            "message": "Projektori sisselülitamine ebaõnnestus"
+        },
+        "value_unknown": {
+            "message": "Olemi {entity} praegune väärtus pole veel teada"
+        },
+        "volume_failed": {
+            "message": "Projektori helitugevuse muutmine ebaõnnestus"
+        }
+    },
     "options": {
         "step": {
             "init": {

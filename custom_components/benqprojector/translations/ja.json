@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "プロジェクターと通信できませんでした: {error}"
+        },
+        "set_failed": {
+            "message": "{entity} を変更できませんでした"
+        },
+        "source_failed": {
+            "message": "プロジェクターのソースを選択できませんでした"
+        },
+        "turn_off_failed": {
+            "message": "プロジェクターの電源を切れませんでした"
+        },
+        "turn_on_failed": {
+            "message": "プロジェクターの電源を入れられませんでした"
+        },
+        "value_unknown": {
+            "message": "{entity} の現在の値はまだ不明です"
+        },
+        "volume_failed": {
+            "message": "プロジェクターの音量を変更できませんでした"
+        }
+    },
     "options": {
         "step": {
             "init": {

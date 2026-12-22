@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "پروجیکٹر سے رابطہ نہیں ہو سکا: {error}"
+        },
+        "set_failed": {
+            "message": "{entity} تبدیل نہیں ہو سکا"
+        },
+        "source_failed": {
+            "message": "پروجیکٹر کا ماخذ منتخب نہیں ہو سکا"
+        },
+        "turn_off_failed": {
+            "message": "پروجیکٹر آف نہیں ہو سکا"
+        },
+        "turn_on_failed": {
+            "message": "پروجیکٹر آن نہیں ہو سکا"
+        },
+        "value_unknown": {
+            "message": "{entity} کی موجودہ قدر ابھی معلوم نہیں ہے"
+        },
+        "volume_failed": {
+            "message": "پروجیکٹر کا والیوم تبدیل نہیں ہو سکا"
+        }
+    },
     "options": {
         "step": {
             "init": {

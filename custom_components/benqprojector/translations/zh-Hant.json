@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "無法與投影機通訊：{error}"
+        },
+        "set_failed": {
+            "message": "無法變更 {entity}"
+        },
+        "source_failed": {
+            "message": "無法選擇投影機的訊號源"
+        },
+        "turn_off_failed": {
+            "message": "無法關閉投影機"
+        },
+        "turn_on_failed": {
+            "message": "無法開啟投影機"
+        },
+        "value_unknown": {
+            "message": "尚不知道 {entity} 的目前值"
+        },
+        "volume_failed": {
+            "message": "無法變更投影機的音量"
+        }
+    },
     "options": {
         "step": {
             "init": {

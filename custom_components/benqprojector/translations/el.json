@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Αποτυχία επικοινωνίας με τον προβολέα: {error}"
+        },
+        "set_failed": {
+            "message": "Αποτυχία αλλαγής του {entity}"
+        },
+        "source_failed": {
+            "message": "Αποτυχία επιλογής της πηγής του προβολέα"
+        },
+        "turn_off_failed": {
+            "message": "Αποτυχία απενεργοποίησης του προβολέα"
+        },
+        "turn_on_failed": {
+            "message": "Αποτυχία ενεργοποίησης του προβολέα"
+        },
+        "value_unknown": {
+            "message": "Η τρέχουσα τιμή του {entity} δεν είναι ακόμη γνωστή"
+        },
+        "volume_failed": {
+            "message": "Αποτυχία αλλαγής της έντασης του προβολέα"
+        }
+    },
     "options": {
         "step": {
             "init": {

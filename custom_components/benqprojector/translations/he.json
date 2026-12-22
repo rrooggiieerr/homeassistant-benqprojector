@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "התקשורת עם המקרן נכשלה: {error}"
+        },
+        "set_failed": {
+            "message": "שינוי {entity} נכשל"
+        },
+        "source_failed": {
+            "message": "בחירת המקור של המקרן נכשלה"
+        },
+        "turn_off_failed": {
+            "message": "כיבוי המקרן נכשל"
+        },
+        "turn_on_failed": {
+            "message": "הפעלת המקרן נכשלה"
+        },
+        "value_unknown": {
+            "message": "הערך הנוכחי של {entity} עדיין לא ידוע"
+        },
+        "volume_failed": {
+            "message": "שינוי עוצמת הקול של המקרן נכשל"
+        }
+    },
     "options": {
         "step": {
             "init": {

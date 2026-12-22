@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Det gick inte att kommunicera med projektorn: {error}"
+        },
+        "set_failed": {
+            "message": "Det gick inte att ändra {entity}"
+        },
+        "source_failed": {
+            "message": "Det gick inte att välja projektorns källa"
+        },
+        "turn_off_failed": {
+            "message": "Det gick inte att stänga av projektorn"
+        },
+        "turn_on_failed": {
+            "message": "Det gick inte att slå på projektorn"
+        },
+        "value_unknown": {
+            "message": "Det aktuella värdet för {entity} är inte känt ännu"
+        },
+        "volume_failed": {
+            "message": "Det gick inte att ändra projektorns volym"
+        }
+    },
     "options": {
         "step": {
             "init": {

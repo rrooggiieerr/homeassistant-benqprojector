@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "প্রজেক্টরের সাথে যোগাযোগ করা যায়নি: {error}"
+        },
+        "set_failed": {
+            "message": "{entity} পরিবর্তন করা যায়নি"
+        },
+        "source_failed": {
+            "message": "প্রজেক্টরের উৎস নির্বাচন করা যায়নি"
+        },
+        "turn_off_failed": {
+            "message": "প্রজেক্টর বন্ধ করা যায়নি"
+        },
+        "turn_on_failed": {
+            "message": "প্রজেক্টর চালু করা যায়নি"
+        },
+        "value_unknown": {
+            "message": "{entity} এর বর্তমান মান এখনও জানা নেই"
+        },
+        "volume_failed": {
+            "message": "প্রজেক্টরের ভলিউম পরিবর্তন করা যায়নি"
+        }
+    },
     "options": {
         "step": {
             "init": {

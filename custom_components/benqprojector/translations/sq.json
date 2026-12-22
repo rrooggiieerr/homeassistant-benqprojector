@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Komunikimi me projektorin dështoi: {error}"
+        },
+        "set_failed": {
+            "message": "Ndryshimi i {entity} dështoi"
+        },
+        "source_failed": {
+            "message": "Zgjedhja e burimit të projektorit dështoi"
+        },
+        "turn_off_failed": {
+            "message": "Fikja e projektorit dështoi"
+        },
+        "turn_on_failed": {
+            "message": "Ndezja e projektorit dështoi"
+        },
+        "value_unknown": {
+            "message": "Vlera aktuale e {entity} nuk dihet ende"
+        },
+        "volume_failed": {
+            "message": "Ndryshimi i volumit të projektorit dështoi"
+        }
+    },
     "options": {
         "step": {
             "init": {

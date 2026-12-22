@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Neizdevās sazināties ar projektoru: {error}"
+        },
+        "set_failed": {
+            "message": "Neizdevās mainīt {entity}"
+        },
+        "source_failed": {
+            "message": "Neizdevās izvēlēties projektora avotu"
+        },
+        "turn_off_failed": {
+            "message": "Neizdevās izslēgt projektoru"
+        },
+        "turn_on_failed": {
+            "message": "Neizdevās ieslēgt projektoru"
+        },
+        "value_unknown": {
+            "message": "{entity} pašreizējā vērtība vēl nav zināma"
+        },
+        "volume_failed": {
+            "message": "Neizdevās mainīt projektora skaļumu"
+        }
+    },
     "options": {
         "step": {
             "init": {

@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "D'Kommunikatioun mam Projekter ass feelgeschloen: {error}"
+        },
+        "set_failed": {
+            "message": "{entity} konnt net geännert ginn"
+        },
+        "source_failed": {
+            "message": "D'Quell vum Projekter konnt net ausgewielt ginn"
+        },
+        "turn_off_failed": {
+            "message": "De Projekter konnt net ausgeschalt ginn"
+        },
+        "turn_on_failed": {
+            "message": "De Projekter konnt net ugeschalt ginn"
+        },
+        "value_unknown": {
+            "message": "Den aktuelle Wäert vun {entity} ass nach net bekannt"
+        },
+        "volume_failed": {
+            "message": "De Volume vum Projekter konnt net geännert ginn"
+        }
+    },
     "options": {
         "step": {
             "init": {

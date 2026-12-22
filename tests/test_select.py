@@ -20,6 +20,7 @@ from homeassistant.const import (
     Platform,
 )
 from homeassistant.core import HomeAssistant
+from homeassistant.exceptions import HomeAssistantError
 from homeassistant.helpers import entity_registry as er
 
 from . import get_entity_id, push_update, setup_integration, setup_platform_after_update
@@ -163,15 +164,14 @@ async def test_select_option(
 
 
 async def test_select_option_refused(
-    hass: HomeAssistant,
-    entity_id: str,
-    mock_projector: MagicMock,
-    caplog: pytest.LogCaptureFixture,
+    hass: HomeAssistant, entity_id: str, mock_projector: MagicMock
 ) -> None:
-    """Test an option the projector refuses keeps the current option."""
+    """Test an option the projector refuses raises an error and keeps the option."""
     mock_projector.send_command.return_value = None
 
-    await _select(hass, entity_id, "dynamic")
+    with pytest.raises(HomeAssistantError) as exc_info:
+        await _select(hass, entity_id, "dynamic")
 
+    assert exc_info.value.translation_key == "set_failed"
+    assert exc_info.value.translation_placeholders == {"entity": entity_id}
     assert hass.states.get(entity_id).state == "cine"
-    assert "Failed to set" in caplog.text

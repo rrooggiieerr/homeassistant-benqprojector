@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Projektörle iletişim kurulamadı: {error}"
+        },
+        "set_failed": {
+            "message": "{entity} değiştirilemedi"
+        },
+        "source_failed": {
+            "message": "Projektörün kaynağı seçilemedi"
+        },
+        "turn_off_failed": {
+            "message": "Projektör kapatılamadı"
+        },
+        "turn_on_failed": {
+            "message": "Projektör açılamadı"
+        },
+        "value_unknown": {
+            "message": "{entity} öğesinin geçerli değeri henüz bilinmiyor"
+        },
+        "volume_failed": {
+            "message": "Projektörün ses düzeyi değiştirilemedi"
+        }
+    },
     "options": {
         "step": {
             "init": {

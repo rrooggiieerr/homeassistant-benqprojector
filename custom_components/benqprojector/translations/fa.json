@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "ارتباط با پروژکتور ناموفق بود: {error}"
+        },
+        "set_failed": {
+            "message": "تغییر {entity} ناموفق بود"
+        },
+        "source_failed": {
+            "message": "انتخاب منبع پروژکتور ناموفق بود"
+        },
+        "turn_off_failed": {
+            "message": "خاموش کردن پروژکتور ناموفق بود"
+        },
+        "turn_on_failed": {
+            "message": "روشن کردن پروژکتور ناموفق بود"
+        },
+        "value_unknown": {
+            "message": "مقدار فعلی {entity} هنوز مشخص نیست"
+        },
+        "volume_failed": {
+            "message": "تغییر صدای پروژکتور ناموفق بود"
+        }
+    },
     "options": {
         "step": {
             "init": {

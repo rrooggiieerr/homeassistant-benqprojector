@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Falha ao se comunicar com o projetor: {error}"
+        },
+        "set_failed": {
+            "message": "Falha ao alterar {entity}"
+        },
+        "source_failed": {
+            "message": "Falha ao selecionar a fonte do projetor"
+        },
+        "turn_off_failed": {
+            "message": "Falha ao desligar o projetor"
+        },
+        "turn_on_failed": {
+            "message": "Falha ao ligar o projetor"
+        },
+        "value_unknown": {
+            "message": "O valor atual de {entity} ainda não é conhecido"
+        },
+        "volume_failed": {
+            "message": "Falha ao alterar o volume do projetor"
+        }
+    },
     "options": {
         "step": {
             "init": {

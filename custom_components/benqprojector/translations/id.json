@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Gagal berkomunikasi dengan proyektor: {error}"
+        },
+        "set_failed": {
+            "message": "Gagal mengubah {entity}"
+        },
+        "source_failed": {
+            "message": "Gagal memilih sumber proyektor"
+        },
+        "turn_off_failed": {
+            "message": "Gagal mematikan proyektor"
+        },
+        "turn_on_failed": {
+            "message": "Gagal menyalakan proyektor"
+        },
+        "value_unknown": {
+            "message": "Nilai saat ini dari {entity} belum diketahui"
+        },
+        "volume_failed": {
+            "message": "Gagal mengubah volume proyektor"
+        }
+    },
     "options": {
         "step": {
             "init": {

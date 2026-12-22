@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Yhteys projektoriin epäonnistui: {error}"
+        },
+        "set_failed": {
+            "message": "Kohteen {entity} muuttaminen epäonnistui"
+        },
+        "source_failed": {
+            "message": "Projektorin lähteen valitseminen epäonnistui"
+        },
+        "turn_off_failed": {
+            "message": "Projektorin sammuttaminen epäonnistui"
+        },
+        "turn_on_failed": {
+            "message": "Projektorin käynnistäminen epäonnistui"
+        },
+        "value_unknown": {
+            "message": "Kohteen {entity} nykyistä arvoa ei vielä tiedetä"
+        },
+        "volume_failed": {
+            "message": "Projektorin äänenvoimakkuuden muuttaminen epäonnistui"
+        }
+    },
     "options": {
         "step": {
             "init": {

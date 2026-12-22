@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Komunikacija s projektorom nije uspjela: {error}"
+        },
+        "set_failed": {
+            "message": "Promjena {entity} nije uspjela"
+        },
+        "source_failed": {
+            "message": "Odabir izvora projektora nije uspio"
+        },
+        "turn_off_failed": {
+            "message": "Isključivanje projektora nije uspjelo"
+        },
+        "turn_on_failed": {
+            "message": "Uključivanje projektora nije uspjelo"
+        },
+        "value_unknown": {
+            "message": "Trenutna vrijednost {entity} još nije poznata"
+        },
+        "volume_failed": {
+            "message": "Promjena glasnoće projektora nije uspjela"
+        }
+    },
     "options": {
         "step": {
             "init": {

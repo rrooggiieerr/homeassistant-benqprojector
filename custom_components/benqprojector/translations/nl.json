@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Communicatie met de projector mislukt: {error}"
+        },
+        "set_failed": {
+            "message": "{entity} kon niet worden gewijzigd"
+        },
+        "source_failed": {
+            "message": "De bron van de projector kon niet worden geselecteerd"
+        },
+        "turn_off_failed": {
+            "message": "De projector kon niet worden uitgeschakeld"
+        },
+        "turn_on_failed": {
+            "message": "De projector kon niet worden ingeschakeld"
+        },
+        "value_unknown": {
+            "message": "De huidige waarde van {entity} is nog niet bekend"
+        },
+        "volume_failed": {
+            "message": "Het volume van de projector kon niet worden gewijzigd"
+        }
+    },
     "options": {
         "step": {
             "init": {

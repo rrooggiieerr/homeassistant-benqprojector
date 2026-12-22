@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "ไม่สามารถสื่อสารกับโปรเจกเตอร์ได้: {error}"
+        },
+        "set_failed": {
+            "message": "ไม่สามารถเปลี่ยน {entity} ได้"
+        },
+        "source_failed": {
+            "message": "ไม่สามารถเลือกแหล่งสัญญาณของโปรเจกเตอร์ได้"
+        },
+        "turn_off_failed": {
+            "message": "ไม่สามารถปิดโปรเจกเตอร์ได้"
+        },
+        "turn_on_failed": {
+            "message": "ไม่สามารถเปิดโปรเจกเตอร์ได้"
+        },
+        "value_unknown": {
+            "message": "ยังไม่ทราบค่าปัจจุบันของ {entity}"
+        },
+        "volume_failed": {
+            "message": "ไม่สามารถเปลี่ยนระดับเสียงของโปรเจกเตอร์ได้"
+        }
+    },
     "options": {
         "step": {
             "init": {

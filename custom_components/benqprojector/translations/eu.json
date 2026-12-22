@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Ezin izan da proiektorearekin komunikatu: {error}"
+        },
+        "set_failed": {
+            "message": "Ezin izan da {entity} aldatu"
+        },
+        "source_failed": {
+            "message": "Ezin izan da proiektorearen iturria hautatu"
+        },
+        "turn_off_failed": {
+            "message": "Ezin izan da proiektorea itzali"
+        },
+        "turn_on_failed": {
+            "message": "Ezin izan da proiektorea piztu"
+        },
+        "value_unknown": {
+            "message": "{entity} entitatearen uneko balioa ez da oraindik ezagutzen"
+        },
+        "volume_failed": {
+            "message": "Ezin izan da proiektorearen bolumena aldatu"
+        }
+    },
     "options": {
         "step": {
             "init": {

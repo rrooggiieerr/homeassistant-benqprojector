@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Не удалось связаться с проектором: {error}"
+        },
+        "set_failed": {
+            "message": "Не удалось изменить {entity}"
+        },
+        "source_failed": {
+            "message": "Не удалось выбрать источник проектора"
+        },
+        "turn_off_failed": {
+            "message": "Не удалось выключить проектор"
+        },
+        "turn_on_failed": {
+            "message": "Не удалось включить проектор"
+        },
+        "value_unknown": {
+            "message": "Текущее значение {entity} пока неизвестно"
+        },
+        "volume_failed": {
+            "message": "Не удалось изменить громкость проектора"
+        }
+    },
     "options": {
         "step": {
             "init": {

@@ -15,7 +15,7 @@ from homeassistant.core import HomeAssistant, callback
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 
 from .coordinator import BenQProjectorCoordinator
-from .entity import BenQEntity
+from .entity import BenQEntity, handle_benq_action_errors
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -169,26 +169,24 @@ class BenQProjectorSwitch(BenQEntity, SwitchEntity):
 
         self.async_write_ha_state()
 
-    async def async_turn_on(self, **kwargs: Any) -> None:
+    @handle_benq_action_errors("set_failed")
+    async def async_turn_on(self, **kwargs: Any) -> bool:
         """Turn the entity on."""
         _LOGGER.debug("Turning on %s", self.name)
         response = await self.coordinator.async_send_command(
             self.entity_description.key, "on"
         )
-        if response == "on":
+        if success := response == "on":
             self._attr_is_on = True
-            self.async_write_ha_state()
-        else:
-            _LOGGER.error("Failed to switch on %s", self.name)
+        return success
 
-    async def async_turn_off(self, **kwargs: Any) -> None:
+    @handle_benq_action_errors("set_failed")
+    async def async_turn_off(self, **kwargs: Any) -> bool:
         """Turn the entity off."""
         _LOGGER.debug("Turning off %s", self.name)
         response = await self.coordinator.async_send_command(
             self.entity_description.key, "off"
         )
-        if response == "off":
+        if success := response == "off":
             self._attr_is_on = False
-            self.async_write_ha_state()
-        else:
-            _LOGGER.error("Failed to switch off %s", self.name)
+        return success

@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "프로젝터와 통신하지 못했습니다: {error}"
+        },
+        "set_failed": {
+            "message": "{entity}을(를) 변경하지 못했습니다"
+        },
+        "source_failed": {
+            "message": "프로젝터의 소스를 선택하지 못했습니다"
+        },
+        "turn_off_failed": {
+            "message": "프로젝터를 끄지 못했습니다"
+        },
+        "turn_on_failed": {
+            "message": "프로젝터를 켜지 못했습니다"
+        },
+        "value_unknown": {
+            "message": "{entity}의 현재 값을 아직 알 수 없습니다"
+        },
+        "volume_failed": {
+            "message": "프로젝터의 볼륨을 변경하지 못했습니다"
+        }
+    },
     "options": {
         "step": {
             "init": {

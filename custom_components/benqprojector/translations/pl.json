@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Nie udało się skomunikować z projektorem: {error}"
+        },
+        "set_failed": {
+            "message": "Nie udało się zmienić {entity}"
+        },
+        "source_failed": {
+            "message": "Nie udało się wybrać źródła projektora"
+        },
+        "turn_off_failed": {
+            "message": "Nie udało się wyłączyć projektora"
+        },
+        "turn_on_failed": {
+            "message": "Nie udało się włączyć projektora"
+        },
+        "value_unknown": {
+            "message": "Bieżąca wartość {entity} nie jest jeszcze znana"
+        },
+        "volume_failed": {
+            "message": "Nie udało się zmienić głośności projektora"
+        }
+    },
     "options": {
         "step": {
             "init": {
