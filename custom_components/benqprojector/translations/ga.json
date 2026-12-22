@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Theip ar chumarsáid leis an teilgeoir: {error}"
+        },
+        "set_failed": {
+            "message": "Theip ar {entity} a athrú"
+        },
+        "source_failed": {
+            "message": "Theip ar fhoinse an teilgeora a roghnú"
+        },
+        "turn_off_failed": {
+            "message": "Theip ar an teilgeoir a mhúchadh"
+        },
+        "turn_on_failed": {
+            "message": "Theip ar an teilgeoir a chasadh air"
+        },
+        "value_unknown": {
+            "message": "Níl luach reatha {entity} ar eolas fós"
+        },
+        "volume_failed": {
+            "message": "Theip ar airde fuaime an teilgeora a athrú"
+        }
+    },
     "options": {
         "step": {
             "init": {

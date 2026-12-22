@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "D Kommunikation mit em Projektor isch fählgschlage: {error}"
+        },
+        "set_failed": {
+            "message": "{entity} het nöd chönne gänderet wärde"
+        },
+        "source_failed": {
+            "message": "D Quelle vom Projektor het nöd chönne usgwählt wärde"
+        },
+        "turn_off_failed": {
+            "message": "Dr Projektor het nöd chönne usgschaltet wärde"
+        },
+        "turn_on_failed": {
+            "message": "Dr Projektor het nöd chönne igschaltet wärde"
+        },
+        "value_unknown": {
+            "message": "Dr aktuell Wärt vo {entity} isch no nöd bekannt"
+        },
+        "volume_failed": {
+            "message": "D Luutstärchi vom Projektor het nöd chönne gänderet wärde"
+        }
+    },
     "options": {
         "step": {
             "init": {

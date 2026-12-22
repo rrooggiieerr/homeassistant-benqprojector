@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Kommunikation mit dem Projektor fehlgeschlagen: {error}"
+        },
+        "set_failed": {
+            "message": "{entity} konnte nicht geändert werden"
+        },
+        "source_failed": {
+            "message": "Die Quelle des Projektors konnte nicht ausgewählt werden"
+        },
+        "turn_off_failed": {
+            "message": "Der Projektor konnte nicht ausgeschaltet werden"
+        },
+        "turn_on_failed": {
+            "message": "Der Projektor konnte nicht eingeschaltet werden"
+        },
+        "value_unknown": {
+            "message": "Der aktuelle Wert von {entity} ist noch nicht bekannt"
+        },
+        "volume_failed": {
+            "message": "Die Lautstärke des Projektors konnte nicht geändert werden"
+        }
+    },
     "options": {
         "step": {
             "init": {

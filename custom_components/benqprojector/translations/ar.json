@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "تعذّر الاتصال بجهاز العرض: {error}"
+        },
+        "set_failed": {
+            "message": "تعذّر تغيير {entity}"
+        },
+        "source_failed": {
+            "message": "تعذّر اختيار مصدر جهاز العرض"
+        },
+        "turn_off_failed": {
+            "message": "تعذّر إيقاف تشغيل جهاز العرض"
+        },
+        "turn_on_failed": {
+            "message": "تعذّر تشغيل جهاز العرض"
+        },
+        "value_unknown": {
+            "message": "القيمة الحالية لـ {entity} غير معروفة بعد"
+        },
+        "volume_failed": {
+            "message": "تعذّر تغيير مستوى صوت جهاز العرض"
+        }
+    },
     "options": {
         "step": {
             "init": {

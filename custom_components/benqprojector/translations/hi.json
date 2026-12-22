@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "प्रोजेक्टर से संचार नहीं हो सका: {error}"
+        },
+        "set_failed": {
+            "message": "{entity} बदला नहीं जा सका"
+        },
+        "source_failed": {
+            "message": "प्रोजेक्टर का स्रोत चुना नहीं जा सका"
+        },
+        "turn_off_failed": {
+            "message": "प्रोजेक्टर बंद नहीं हो सका"
+        },
+        "turn_on_failed": {
+            "message": "प्रोजेक्टर चालू नहीं हो सका"
+        },
+        "value_unknown": {
+            "message": "{entity} का वर्तमान मान अभी ज्ञात नहीं है"
+        },
+        "volume_failed": {
+            "message": "प्रोजेक्टर का वॉल्यूम बदला नहीं जा सका"
+        }
+    },
     "options": {
         "step": {
             "init": {

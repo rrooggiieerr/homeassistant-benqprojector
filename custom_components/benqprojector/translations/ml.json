@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "പ്രൊജക്ടറുമായി ആശയവിനിമയം നടത്താനായില്ല: {error}"
+        },
+        "set_failed": {
+            "message": "{entity} മാറ്റാനായില്ല"
+        },
+        "source_failed": {
+            "message": "പ്രൊജക്ടറിന്റെ ഉറവിടം തിരഞ്ഞെടുക്കാനായില്ല"
+        },
+        "turn_off_failed": {
+            "message": "പ്രൊജക്ടർ ഓഫാക്കാനായില്ല"
+        },
+        "turn_on_failed": {
+            "message": "പ്രൊജക്ടർ ഓണാക്കാനായില്ല"
+        },
+        "value_unknown": {
+            "message": "{entity} ന്റെ നിലവിലെ മൂല്യം ഇതുവരെ അറിയില്ല"
+        },
+        "volume_failed": {
+            "message": "പ്രൊജക്ടറിന്റെ ശബ്ദം മാറ്റാനായില്ല"
+        }
+    },
     "options": {
         "step": {
             "init": {

@@ -18,6 +18,7 @@ from homeassistant.const import (
     Platform,
 )
 from homeassistant.core import HomeAssistant
+from homeassistant.exceptions import HomeAssistantError
 from homeassistant.helpers import entity_registry as er
 
 from . import get_entity_id, push_update, setup_integration, setup_platform_after_update
@@ -147,19 +148,19 @@ async def test_turn_on_off(
 
 
 async def test_turn_on_off_refused(
-    hass: HomeAssistant,
-    entity_id: str,
-    mock_projector: MagicMock,
-    caplog: pytest.LogCaptureFixture,
+    hass: HomeAssistant, entity_id: str, mock_projector: MagicMock
 ) -> None:
-    """Test a refused change keeps the state, and is logged."""
+    """Test a refused change raises an error and keeps the state."""
     mock_projector.send_command.return_value = None
 
-    await _call(hass, SERVICE_TURN_ON, entity_id)
+    with pytest.raises(HomeAssistantError) as exc_info:
+        await _call(hass, SERVICE_TURN_ON, entity_id)
+    assert exc_info.value.translation_key == "set_failed"
+    assert exc_info.value.translation_placeholders == {"entity": entity_id}
     assert hass.states.get(entity_id).state == STATE_OFF
-    assert "Failed to switch on" in caplog.text
 
     await push_update(hass, mock_projector, "blank", "on")
-    await _call(hass, SERVICE_TURN_OFF, entity_id)
+    with pytest.raises(HomeAssistantError) as exc_info:
+        await _call(hass, SERVICE_TURN_OFF, entity_id)
+    assert exc_info.value.translation_key == "set_failed"
     assert hass.states.get(entity_id).state == STATE_ON
-    assert "Failed to switch off" in caplog.text

@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Nepavyko susisiekti su projektoriumi: {error}"
+        },
+        "set_failed": {
+            "message": "Nepavyko pakeisti {entity}"
+        },
+        "source_failed": {
+            "message": "Nepavyko pasirinkti projektoriaus šaltinio"
+        },
+        "turn_off_failed": {
+            "message": "Nepavyko išjungti projektoriaus"
+        },
+        "turn_on_failed": {
+            "message": "Nepavyko įjungti projektoriaus"
+        },
+        "value_unknown": {
+            "message": "Dabartinė {entity} reikšmė dar nežinoma"
+        },
+        "volume_failed": {
+            "message": "Nepavyko pakeisti projektoriaus garsumo"
+        }
+    },
     "options": {
         "step": {
             "init": {

@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Methu cyfathrebu â'r taflunydd: {error}"
+        },
+        "set_failed": {
+            "message": "Methu newid {entity}"
+        },
+        "source_failed": {
+            "message": "Methu dewis ffynhonnell y taflunydd"
+        },
+        "turn_off_failed": {
+            "message": "Methu diffodd y taflunydd"
+        },
+        "turn_on_failed": {
+            "message": "Methu troi'r taflunydd ymlaen"
+        },
+        "value_unknown": {
+            "message": "Nid yw gwerth presennol {entity} yn hysbys eto"
+        },
+        "volume_failed": {
+            "message": "Methu newid sain y taflunydd"
+        }
+    },
     "options": {
         "step": {
             "init": {

@@ -4,6 +4,8 @@ from collections.abc import Generator
 from unittest.mock import MagicMock, patch
 
 from benqprojector import BenQProjector
+from benqprojector.benqclasses import BenQPromptTimeoutError
+from benqprojector.benqconnection import BenQConnectionError
 import pytest
 from pytest_homeassistant.common import MockConfigEntry
 
@@ -30,6 +32,7 @@ from homeassistant.const import (
     Platform,
 )
 from homeassistant.core import HomeAssistant
+from homeassistant.exceptions import HomeAssistantError
 
 from . import get_entity_id, push_update, setup_integration
 
@@ -286,6 +289,100 @@ async def test_select_source(
         ]
         == "hdmi1"
     )
+
+
+@pytest.mark.parametrize(
+    ("method", "service", "data", "translation_key"),
+    [
+        ("turn_on", SERVICE_TURN_ON, {}, "turn_on_failed"),
+        ("turn_off", SERVICE_TURN_OFF, {}, "turn_off_failed"),
+        (
+            "mute",
+            SERVICE_VOLUME_MUTE,
+            {MediaPlayerServiceArgument.IS_VOLUME_MUTED: True},
+            "volume_failed",
+        ),
+        (
+            "unmute",
+            SERVICE_VOLUME_MUTE,
+            {MediaPlayerServiceArgument.IS_VOLUME_MUTED: False},
+            "volume_failed",
+        ),
+        (
+            "volume_level",
+            SERVICE_VOLUME_SET,
+            {MediaPlayerServiceArgument.VOLUME_LEVEL: 0.2},
+            "volume_failed",
+        ),
+        ("volume_up", SERVICE_VOLUME_UP, {}, "volume_failed"),
+        ("volume_down", SERVICE_VOLUME_DOWN, {}, "volume_failed"),
+        (
+            "select_video_source",
+            MediaPlayerService.SELECT_SOURCE,
+            {MediaPlayerServiceArgument.SOURCE: "hdmi2"},
+            "source_failed",
+        ),
+    ],
+)
+async def test_action_failed(
+    hass: HomeAssistant,
+    entity_id: str,
+    mock_projector: MagicMock,
+    method: str,
+    service: str,
+    data: dict[str, object],
+    translation_key: str,
+) -> None:
+    """Test an action the projector doesn't carry out raises an error."""
+    getattr(mock_projector, method).return_value = False
+
+    with pytest.raises(HomeAssistantError) as exc_info:
+        await _call(hass, service, entity_id, **data)
+
+    assert exc_info.value.translation_key == translation_key
+
+
+@pytest.mark.parametrize(
+    "side_effect",
+    [BenQPromptTimeoutError(), BenQConnectionError("Connection refused")],
+)
+async def test_action_communication_error(
+    hass: HomeAssistant,
+    entity_id: str,
+    mock_projector: MagicMock,
+    side_effect: Exception,
+) -> None:
+    """Test an error while communicating with the projector raises an error."""
+    mock_projector.turn_off.side_effect = side_effect
+
+    with pytest.raises(HomeAssistantError) as exc_info:
+        await _call(hass, SERVICE_TURN_OFF, entity_id)
+
+    assert exc_info.value.translation_key == "communication_error"
+    assert exc_info.value.translation_placeholders == {
+        "entity": entity_id,
+        "error": str(side_effect),
+    }
+
+
+@pytest.mark.parametrize(
+    ("volume", "method", "service"),
+    [(20, "volume_up", SERVICE_VOLUME_UP), (0, "volume_down", SERVICE_VOLUME_DOWN)],
+)
+async def test_volume_limit(
+    hass: HomeAssistant,
+    entity_id: str,
+    mock_projector: MagicMock,
+    volume: int,
+    method: str,
+    service: str,
+) -> None:
+    """Test turning the volume up or down at its limit sends nothing."""
+    mock_projector.volume = volume
+
+    await _call(hass, service, entity_id)
+
+    getattr(mock_projector, method).assert_not_awaited()
 
 
 async def test_coordinator_update_failed(

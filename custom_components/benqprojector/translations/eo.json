@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Malsukcesis komuniki kun la projekciilo: {error}"
+        },
+        "set_failed": {
+            "message": "Malsukcesis ŝanĝi {entity}"
+        },
+        "source_failed": {
+            "message": "Malsukcesis elekti la fonton de la projekciilo"
+        },
+        "turn_off_failed": {
+            "message": "Malsukcesis malŝalti la projekciilon"
+        },
+        "turn_on_failed": {
+            "message": "Malsukcesis ŝalti la projekciilon"
+        },
+        "value_unknown": {
+            "message": "La nuna valoro de {entity} ankoraŭ ne estas konata"
+        },
+        "volume_failed": {
+            "message": "Malsukcesis ŝanĝi la laŭtecon de la projekciilo"
+        }
+    },
     "options": {
         "step": {
             "init": {

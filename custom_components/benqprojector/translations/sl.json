@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Komunikacija s projektorjem ni uspela: {error}"
+        },
+        "set_failed": {
+            "message": "{entity} ni bilo mogoče spremeniti"
+        },
+        "source_failed": {
+            "message": "Vira projektorja ni bilo mogoče izbrati"
+        },
+        "turn_off_failed": {
+            "message": "Projektorja ni bilo mogoče izklopiti"
+        },
+        "turn_on_failed": {
+            "message": "Projektorja ni bilo mogoče vklopiti"
+        },
+        "value_unknown": {
+            "message": "Trenutna vrednost {entity} še ni znana"
+        },
+        "volume_failed": {
+            "message": "Glasnosti projektorja ni bilo mogoče spremeniti"
+        }
+    },
     "options": {
         "step": {
             "init": {

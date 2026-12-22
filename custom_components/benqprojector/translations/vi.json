@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Không thể giao tiếp với máy chiếu: {error}"
+        },
+        "set_failed": {
+            "message": "Không thể thay đổi {entity}"
+        },
+        "source_failed": {
+            "message": "Không thể chọn nguồn của máy chiếu"
+        },
+        "turn_off_failed": {
+            "message": "Không thể tắt máy chiếu"
+        },
+        "turn_on_failed": {
+            "message": "Không thể bật máy chiếu"
+        },
+        "value_unknown": {
+            "message": "Chưa biết giá trị hiện tại của {entity}"
+        },
+        "volume_failed": {
+            "message": "Không thể thay đổi âm lượng của máy chiếu"
+        }
+    },
     "options": {
         "step": {
             "init": {

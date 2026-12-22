@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Non se puido comunicar co proxector: {error}"
+        },
+        "set_failed": {
+            "message": "Non se puido cambiar {entity}"
+        },
+        "source_failed": {
+            "message": "Non se puido seleccionar a fonte do proxector"
+        },
+        "turn_off_failed": {
+            "message": "Non se puido apagar o proxector"
+        },
+        "turn_on_failed": {
+            "message": "Non se puido acender o proxector"
+        },
+        "value_unknown": {
+            "message": "O valor actual de {entity} aínda non se coñece"
+        },
+        "volume_failed": {
+            "message": "Non se puido cambiar o volume do proxector"
+        }
+    },
     "options": {
         "step": {
             "init": {

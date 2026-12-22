@@ -14,7 +14,7 @@ from homeassistant.core import HomeAssistant, callback
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 
 from .coordinator import BenQProjectorCoordinator
-from .entity import BenQEntity
+from .entity import BenQEntity, handle_benq_action_errors
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -143,51 +143,66 @@ class BenQProjectorMediaPlayer(BenQEntity, MediaPlayerEntity):
 
         self.async_write_ha_state()
 
-    async def async_turn_on(self) -> None:
+    @handle_benq_action_errors("turn_on_failed")
+    async def async_turn_on(self) -> bool:
         """Turn projector on."""
-        if await self.coordinator.async_turn_on():
+        if success := await self.coordinator.async_turn_on():
             self._attr_state = MediaPlayerState.ON
+        return success
 
-    async def async_turn_off(self) -> None:
+    @handle_benq_action_errors("turn_off_failed")
+    async def async_turn_off(self) -> bool:
         """Turn projector off."""
-        if await self.coordinator.async_turn_off():
+        if success := await self.coordinator.async_turn_off():
             self._attr_state = MediaPlayerState.OFF
             self._attr_available = False
+        return success
 
-    async def async_mute_volume(self, mute: bool) -> None:
+    @handle_benq_action_errors("volume_failed")
+    async def async_mute_volume(self, mute: bool) -> bool:
         """Mute (true) or unmute (false) media player."""
         if mute:
-            await self.coordinator.async_mute()
+            success = await self.coordinator.async_mute()
         else:
-            await self.coordinator.async_unmute()
-
+            success = await self.coordinator.async_unmute()
         self._attr_is_volume_muted = self.coordinator.muted
-        self.async_write_ha_state()
+        return success
 
-    async def async_set_volume_level(self, volume: float) -> None:
+    @handle_benq_action_errors("volume_failed")
+    async def async_set_volume_level(self, volume: float) -> bool:
         """Set volume level, range 0..1."""
-        volume = int(volume * 20.0)
-        if await self.coordinator.async_volume_level(volume):
+        if success := await self.coordinator.async_volume_level(int(volume * 20.0)):
             self._attr_volume_level = self.coordinator.volume / 20.0
-            self.async_write_ha_state()
+        return success
 
-    async def async_volume_up(self) -> None:
+    @handle_benq_action_errors("volume_failed")
+    async def async_volume_up(self) -> bool:
         """Increase volume."""
-        if await self.coordinator.async_volume_up():
+        if self.coordinator.volume is not None and self.coordinator.volume >= 20:
+            # Already at the maximum volume
+            return True
+
+        if success := await self.coordinator.async_volume_up():
             self._attr_volume_level = self.coordinator.volume / 20.0
             self._attr_is_volume_muted = False
-            self.async_write_ha_state()
+        return success
 
-    async def async_volume_down(self) -> None:
+    @handle_benq_action_errors("volume_failed")
+    async def async_volume_down(self) -> bool:
         """Decrease volume."""
-        if await self.coordinator.async_volume_down():
+        if self.coordinator.volume is not None and self.coordinator.volume <= 0:
+            # Already at the minimum volume
+            return True
+
+        if success := await self.coordinator.async_volume_down():
             self._attr_volume_level = self.coordinator.volume / 20.0
             self._attr_is_volume_muted = False
-            self.async_write_ha_state()
+        return success
 
-    async def async_select_source(self, source: str) -> None:
+    @handle_benq_action_errors("source_failed")
+    async def async_select_source(self, source: str) -> bool:
         """Set the input video source."""
         video_source = source.rstrip("1")
-        if await self.coordinator.async_select_video_source(video_source):
+        if success := await self.coordinator.async_select_video_source(video_source):
             self._attr_source = source
-            self.async_write_ha_state()
+        return success

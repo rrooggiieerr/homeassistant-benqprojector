@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Kon nie met die projektor kommunikeer nie: {error}"
+        },
+        "set_failed": {
+            "message": "Kon nie {entity} verander nie"
+        },
+        "source_failed": {
+            "message": "Kon nie die bron van die projektor kies nie"
+        },
+        "turn_off_failed": {
+            "message": "Kon nie die projektor afskakel nie"
+        },
+        "turn_on_failed": {
+            "message": "Kon nie die projektor aanskakel nie"
+        },
+        "value_unknown": {
+            "message": "Die huidige waarde van {entity} is nog nie bekend nie"
+        },
+        "volume_failed": {
+            "message": "Kon nie die volume van die projektor verander nie"
+        }
+    },
     "options": {
         "step": {
             "init": {

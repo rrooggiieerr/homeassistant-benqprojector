@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Komunikace s projektorem se nezdařila: {error}"
+        },
+        "set_failed": {
+            "message": "{entity} se nepodařilo změnit"
+        },
+        "source_failed": {
+            "message": "Zdroj projektoru se nepodařilo vybrat"
+        },
+        "turn_off_failed": {
+            "message": "Projektor se nepodařilo vypnout"
+        },
+        "turn_on_failed": {
+            "message": "Projektor se nepodařilo zapnout"
+        },
+        "value_unknown": {
+            "message": "Aktuální hodnota {entity} zatím není známa"
+        },
+        "volume_failed": {
+            "message": "Hlasitost projektoru se nepodařilo změnit"
+        }
+    },
     "options": {
         "step": {
             "init": {

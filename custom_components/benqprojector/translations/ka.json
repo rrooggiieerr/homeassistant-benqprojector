@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "პროექტორთან კავშირი ვერ მოხერხდა: {error}"
+        },
+        "set_failed": {
+            "message": "{entity}-ის შეცვლა ვერ მოხერხდა"
+        },
+        "source_failed": {
+            "message": "პროექტორის წყაროს არჩევა ვერ მოხერხდა"
+        },
+        "turn_off_failed": {
+            "message": "პროექტორის გამორთვა ვერ მოხერხდა"
+        },
+        "turn_on_failed": {
+            "message": "პროექტორის ჩართვა ვერ მოხერხდა"
+        },
+        "value_unknown": {
+            "message": "{entity}-ის მიმდინარე მნიშვნელობა ჯერ უცნობია"
+        },
+        "volume_failed": {
+            "message": "პროექტორის ხმის შეცვლა ვერ მოხერხდა"
+        }
+    },
     "options": {
         "step": {
             "init": {

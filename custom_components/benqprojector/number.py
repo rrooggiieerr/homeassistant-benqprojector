@@ -7,10 +7,12 @@ from homeassistant.components.number import NumberEntity, NumberEntityDescriptio
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.const import EntityCategory
 from homeassistant.core import HomeAssistant, callback
+from homeassistant.exceptions import HomeAssistantError
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 
+from .const import DOMAIN
 from .coordinator import BenQProjectorCoordinator
-from .entity import BenQEntity
+from .entity import BenQEntity, handle_benq_action_errors
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -175,42 +177,40 @@ class BenQProjectorNumber(BenQEntity, NumberEntity):
 
         self.async_write_ha_state()
 
-    async def async_set_native_value(self, value: float) -> None:
+    @handle_benq_action_errors("set_failed")
+    async def async_set_native_value(self, value: float) -> bool:
         """Set the projector value for this number entity."""
-        if self.coordinator.power_status == BenQProjector.POWERSTATUS_ON:
-            if self._attr_native_value is None:
-                _LOGGER.debug(
-                    "Current value of %s is unknown", self.entity_description.key
-                )
-                return
-
-            if self._attr_native_value == value:
-                return
-
-            while self._attr_native_value < value:
-                if (
-                    await self.coordinator.async_send_command(
-                        self.entity_description.key, "+"
-                    )
-                    == "+"
-                ):
-                    self._attr_native_value += self._attr_native_step
-                else:
-                    break
-
-            while self._attr_native_value > value:
-                if (
-                    await self.coordinator.async_send_command(
-                        self.entity_description.key, "-"
-                    )
-                    == "-"
-                ):
-                    self._attr_native_value -= self._attr_native_step
-                else:
-                    break
-
-            self.async_write_ha_state()
-        else:
+        if self.coordinator.power_status != BenQProjector.POWERSTATUS_ON:
+            # Settings can only be changed while the projector is on
             self._attr_available = False
+            return True
 
-        self.async_write_ha_state()
+        if self._attr_native_value is None:
+            raise HomeAssistantError(
+                translation_domain=DOMAIN,
+                translation_key="value_unknown",
+                translation_placeholders={"entity": self.entity_id},
+            )
+
+        while self._attr_native_value < value:
+            if (
+                await self.coordinator.async_send_command(
+                    self.entity_description.key, "+"
+                )
+                != "+"
+            ):
+                break
+            self._attr_native_value += self._attr_native_step
+
+        while self._attr_native_value > value:
+            if (
+                await self.coordinator.async_send_command(
+                    self.entity_description.key, "-"
+                )
+                != "-"
+            ):
+                break
+            self._attr_native_value -= self._attr_native_step
+
+        # The projector refused a step when the value isn't reached
+        return self._attr_native_value == value

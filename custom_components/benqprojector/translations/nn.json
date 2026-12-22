@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Kunne ikkje kommunisere med projektoren: {error}"
+        },
+        "set_failed": {
+            "message": "Kunne ikkje endre {entity}"
+        },
+        "source_failed": {
+            "message": "Kunne ikkje velje kjelda til projektoren"
+        },
+        "turn_off_failed": {
+            "message": "Kunne ikkje slå av projektoren"
+        },
+        "turn_on_failed": {
+            "message": "Kunne ikkje slå på projektoren"
+        },
+        "value_unknown": {
+            "message": "Den noverande verdien av {entity} er ikkje kjend enno"
+        },
+        "volume_failed": {
+            "message": "Kunne ikkje endre volumet på projektoren"
+        }
+    },
     "options": {
         "step": {
             "init": {

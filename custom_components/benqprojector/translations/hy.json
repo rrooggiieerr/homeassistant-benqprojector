@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Չհաջողվեց կապ հաստատել պրոյեկտորի հետ՝ {error}"
+        },
+        "set_failed": {
+            "message": "Չհաջողվեց փոխել {entity}-ը"
+        },
+        "source_failed": {
+            "message": "Չհաջողվեց ընտրել պրոյեկտորի աղբյուրը"
+        },
+        "turn_off_failed": {
+            "message": "Չհաջողվեց անջատել պրոյեկտորը"
+        },
+        "turn_on_failed": {
+            "message": "Չհաջողվեց միացնել պրոյեկտորը"
+        },
+        "value_unknown": {
+            "message": "{entity}-ի ընթացիկ արժեքը դեռ հայտնի չէ"
+        },
+        "volume_failed": {
+            "message": "Չհաջողվեց փոխել պրոյեկտորի ձայնի ուժգնությունը"
+        }
+    },
     "options": {
         "step": {
             "init": {

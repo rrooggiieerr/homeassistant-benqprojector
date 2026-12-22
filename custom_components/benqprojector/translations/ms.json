@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Gagal berkomunikasi dengan projektor: {error}"
+        },
+        "set_failed": {
+            "message": "Gagal menukar {entity}"
+        },
+        "source_failed": {
+            "message": "Gagal memilih sumber projektor"
+        },
+        "turn_off_failed": {
+            "message": "Gagal mematikan projektor"
+        },
+        "turn_on_failed": {
+            "message": "Gagal menghidupkan projektor"
+        },
+        "value_unknown": {
+            "message": "Nilai semasa {entity} belum diketahui"
+        },
+        "volume_failed": {
+            "message": "Gagal menukar kelantangan projektor"
+        }
+    },
     "options": {
         "step": {
             "init": {

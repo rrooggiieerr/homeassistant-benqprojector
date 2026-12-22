@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Nem sikerült kommunikálni a projektorral: {error}"
+        },
+        "set_failed": {
+            "message": "Nem sikerült módosítani a(z) {entity} értékét"
+        },
+        "source_failed": {
+            "message": "Nem sikerült kiválasztani a projektor forrását"
+        },
+        "turn_off_failed": {
+            "message": "Nem sikerült kikapcsolni a projektort"
+        },
+        "turn_on_failed": {
+            "message": "Nem sikerült bekapcsolni a projektort"
+        },
+        "value_unknown": {
+            "message": "A(z) {entity} jelenlegi értéke még nem ismert"
+        },
+        "volume_failed": {
+            "message": "Nem sikerült módosítani a projektor hangerejét"
+        }
+    },
     "options": {
         "step": {
             "init": {

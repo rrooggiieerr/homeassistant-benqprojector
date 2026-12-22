@@ -11,7 +11,7 @@ from homeassistant.core import HomeAssistant, callback
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 
 from .coordinator import BenQProjectorCoordinator
-from .entity import BenQEntity
+from .entity import BenQEntity, handle_benq_action_errors
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -139,15 +139,14 @@ class BenQProjectorSelect(BenQEntity, SelectEntity):
         """Return the list of selectable options."""
         return list(self._options_map.keys())
 
-    async def async_select_option(self, option: str) -> None:
+    @handle_benq_action_errors("set_failed")
+    async def async_select_option(self, option: str) -> bool:
         """Change the selected option."""
         value = self._options_map[option]
 
         response = await self.coordinator.async_send_command(
             self.entity_description.key, value
         )
-        if response == value:
+        if success := response == value:
             self._attr_current_option = option
-            self.async_write_ha_state()
-        else:
-            _LOGGER.error("Failed to set %s to %s", self.name, value)
+        return success

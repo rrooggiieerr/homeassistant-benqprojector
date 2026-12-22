@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Kunne ikke kommunikere med projektoren: {error}"
+        },
+        "set_failed": {
+            "message": "{entity} kunne ikke ændres"
+        },
+        "source_failed": {
+            "message": "Projektorens kilde kunne ikke vælges"
+        },
+        "turn_off_failed": {
+            "message": "Projektoren kunne ikke slukkes"
+        },
+        "turn_on_failed": {
+            "message": "Projektoren kunne ikke tændes"
+        },
+        "value_unknown": {
+            "message": "Den aktuelle værdi af {entity} er endnu ikke kendt"
+        },
+        "volume_failed": {
+            "message": "Projektorens lydstyrke kunne ikke ændres"
+        }
+    },
     "options": {
         "step": {
             "init": {

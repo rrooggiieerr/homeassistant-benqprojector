@@ -330,6 +330,29 @@
             }
         }
     },
+    "exceptions": {
+        "communication_error": {
+            "message": "Kunne ikke kommunisere med projektoren: {error}"
+        },
+        "set_failed": {
+            "message": "Kunne ikke endre {entity}"
+        },
+        "source_failed": {
+            "message": "Kunne ikke velge kilden til projektoren"
+        },
+        "turn_off_failed": {
+            "message": "Kunne ikke slå av projektoren"
+        },
+        "turn_on_failed": {
+            "message": "Kunne ikke slå på projektoren"
+        },
+        "value_unknown": {
+            "message": "Den nåværende verdien av {entity} er ikke kjent ennå"
+        },
+        "volume_failed": {
+            "message": "Kunne ikke endre volumet på projektoren"
+        }
+    },
     "options": {
         "step": {
             "init": {
