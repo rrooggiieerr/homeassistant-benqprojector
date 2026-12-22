@@ -13,5 +13,5 @@
   "loggers": ["benqprojector"],
   "quality_scale": "platinum",
   "requirements": ["benqprojector==0.2.0rc3"],
-  "version": "0.2.0rc1"
+  "version": "0.2.0rc2"
 }
