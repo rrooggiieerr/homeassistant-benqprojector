@@ -123,7 +123,6 @@ class BenQProjectorNumber(CoordinatorEntity[BenQProjectorCoordinator], NumberEnt
 
     _attr_has_entity_name = True
     _attr_available = False
-    _attr_native_min_value = 0
     _attr_native_step = 1
     _attr_native_value = None
 
