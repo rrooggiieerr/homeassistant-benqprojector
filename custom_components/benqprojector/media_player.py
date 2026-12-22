@@ -36,14 +36,6 @@ class BenQProjectorMediaPlayer(BenQEntity, MediaPlayerEntity):
     _attr_name = None
     _attr_device_class = MediaPlayerDeviceClass.PROJECTOR
     _attr_translation_key = "projector"
-    _attr_supported_features = (
-        MediaPlayerEntityFeature.VOLUME_MUTE
-        | MediaPlayerEntityFeature.VOLUME_SET
-        | MediaPlayerEntityFeature.VOLUME_STEP
-        | MediaPlayerEntityFeature.TURN_ON
-        | MediaPlayerEntityFeature.TURN_OFF
-        | MediaPlayerEntityFeature.SELECT_SOURCE
-    )
 
     _attr_state = None
 
@@ -52,6 +44,29 @@ class BenQProjectorMediaPlayer(BenQEntity, MediaPlayerEntity):
 
     _attr_is_volume_muted = None
     _attr_volume_level = None
+
+    def __init__(
+        self, coordinator: BenQProjectorCoordinator, config_entry_id: str
+    ) -> None:
+        """Initialize the media player.
+
+        Not every projector has a speaker, the volume controls are only offered when the
+        projector supports them.
+        """
+        super().__init__(coordinator, config_entry_id)
+
+        self._attr_supported_features = (
+            MediaPlayerEntityFeature.TURN_ON
+            | MediaPlayerEntityFeature.TURN_OFF
+            | MediaPlayerEntityFeature.SELECT_SOURCE
+        )
+        if coordinator.supports_command("vol"):
+            self._attr_supported_features |= (
+                MediaPlayerEntityFeature.VOLUME_SET
+                | MediaPlayerEntityFeature.VOLUME_STEP
+            )
+        if coordinator.supports_command("mute"):
+            self._attr_supported_features |= MediaPlayerEntityFeature.VOLUME_MUTE
 
     def _get_source_translation_key(self, source: str) -> str:
         """Get source translation keys.
