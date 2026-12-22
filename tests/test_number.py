@@ -10,6 +10,7 @@ from pytest_homeassistant.common import MockConfigEntry
 
 from homeassistant.components.number import (
     DOMAIN as NUMBER_DOMAIN,
+    NumberEntityCapabilityAttribute,
     NumberService,
     NumberServiceArgument,
 )
@@ -71,6 +72,31 @@ async def test_entities(
     }
     entity_id = get_entity_id(hass, NUMBER_DOMAIN, mock_config_entry, "con")
     assert hass.states.get(entity_id).state == STATE_UNAVAILABLE
+
+
+@pytest.mark.usefixtures("mock_projector_class")
+@pytest.mark.parametrize(
+    ("key", "minimum", "maximum"), [("con", 0, 100), ("hdrbri", -2, 2)]
+)
+async def test_range(
+    hass: HomeAssistant,
+    mock_config_entry: MockConfigEntry,
+    mock_projector: MagicMock,
+    key: str,
+    minimum: int,
+    maximum: int,
+) -> None:
+    """Test the range of a number is the range of its description.
+
+    HDR brightness goes below 0, the minimum of the other numbers.
+    """
+    mock_projector.supports_command.side_effect = lambda command: command == key
+    await setup_integration(hass, mock_config_entry)
+    await push_update(hass, mock_projector, key, "0")
+
+    state = hass.states.get(get_entity_id(hass, NUMBER_DOMAIN, mock_config_entry, key))
+    assert state.attributes[NumberEntityCapabilityAttribute.MIN] == minimum
+    assert state.attributes[NumberEntityCapabilityAttribute.MAX] == maximum
 
 
 @pytest.mark.usefixtures("mock_projector_class")
