@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "Kan ikke koble til projektoren på {serial_port}"
+        },
         "communication_error": {
             "message": "Kunne ikke kommunisere med projektoren: {error}"
+        },
+        "device_not_loaded": {
+            "message": "Enheten {device_id} er ikke en lastet BenQ-projektor"
         },
         "set_failed": {
             "message": "Kunne ikke endre {entity}"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "Kunne ikke slå på projektoren"
+        },
+        "unknown_device": {
+            "message": "Ukjent enhet {device_id}"
         },
         "value_unknown": {
             "message": "Den nåværende verdien av {entity} er ikke kjent ennå"

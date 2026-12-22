@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "Nem lehet csatlakozni a projektorhoz itt: {serial_port}"
+        },
         "communication_error": {
             "message": "Nem sikerült kommunikálni a projektorral: {error}"
+        },
+        "device_not_loaded": {
+            "message": "A(z) {device_id} eszköz nem betöltött BenQ projektor"
         },
         "set_failed": {
             "message": "Nem sikerült módosítani a(z) {entity} értékét"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "Nem sikerült bekapcsolni a projektort"
+        },
+        "unknown_device": {
+            "message": "Ismeretlen eszköz: {device_id}"
         },
         "value_unknown": {
             "message": "A(z) {entity} jelenlegi értéke még nem ismert"

@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "Nepavyksta prisijungti prie projektoriaus per {serial_port}"
+        },
         "communication_error": {
             "message": "Nepavyko susisiekti su projektoriumi: {error}"
+        },
+        "device_not_loaded": {
+            "message": "Įrenginys {device_id} nėra įkeltas BenQ projektorius"
         },
         "set_failed": {
             "message": "Nepavyko pakeisti {entity}"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "Nepavyko įjungti projektoriaus"
+        },
+        "unknown_device": {
+            "message": "Nežinomas įrenginys {device_id}"
         },
         "value_unknown": {
             "message": "Dabartinė {entity} reikšmė dar nežinoma"

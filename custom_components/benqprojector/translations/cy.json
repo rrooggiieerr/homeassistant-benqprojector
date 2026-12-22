@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "Methu cysylltu â'r taflunydd ar {serial_port}"
+        },
         "communication_error": {
             "message": "Methu cyfathrebu â'r taflunydd: {error}"
+        },
+        "device_not_loaded": {
+            "message": "Nid yw dyfais {device_id} yn daflunydd BenQ wedi'i lwytho"
         },
         "set_failed": {
             "message": "Methu newid {entity}"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "Methu troi'r taflunydd ymlaen"
+        },
+        "unknown_device": {
+            "message": "Dyfais anhysbys {device_id}"
         },
         "value_unknown": {
             "message": "Nid yw gwerth presennol {entity} yn hysbys eto"

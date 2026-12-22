@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "Projektoriga pordis {serial_port} ei saa ühendust"
+        },
         "communication_error": {
             "message": "Projektoriga suhtlemine ebaõnnestus: {error}"
+        },
+        "device_not_loaded": {
+            "message": "Seade {device_id} ei ole laaditud BenQ projektor"
         },
         "set_failed": {
             "message": "Olemi {entity} muutmine ebaõnnestus"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "Projektori sisselülitamine ebaõnnestus"
+        },
+        "unknown_device": {
+            "message": "Tundmatu seade {device_id}"
         },
         "value_unknown": {
             "message": "Olemi {entity} praegune väärtus pole veel teada"

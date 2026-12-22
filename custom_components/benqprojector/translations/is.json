@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "Ekki tókst að tengjast skjávarpanum á {serial_port}"
+        },
         "communication_error": {
             "message": "Ekki tókst að eiga samskipti við skjávarpann: {error}"
+        },
+        "device_not_loaded": {
+            "message": "Tækið {device_id} er ekki hlaðinn BenQ-skjávarpi"
         },
         "set_failed": {
             "message": "Ekki tókst að breyta {entity}"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "Ekki tókst að kveikja á skjávarpanum"
+        },
+        "unknown_device": {
+            "message": "Óþekkt tæki {device_id}"
         },
         "value_unknown": {
             "message": "Núverandi gildi {entity} er ekki enn þekkt"

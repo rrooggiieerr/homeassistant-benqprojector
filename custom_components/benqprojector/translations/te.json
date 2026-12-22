@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "{serial_port} లోని ప్రొజెక్టర్‌కు కనెక్ట్ చేయడం సాధ్యం కాలేదు"
+        },
         "communication_error": {
             "message": "ప్రొజెక్టర్‌తో కమ్యూనికేట్ చేయడం విఫలమైంది: {error}"
+        },
+        "device_not_loaded": {
+            "message": "పరికరం {device_id} లోడ్ చేయబడిన BenQ ప్రొజెక్టర్ కాదు"
         },
         "set_failed": {
             "message": "{entity} ను మార్చడం విఫలమైంది"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "ప్రొజెక్టర్‌ను ఆన్ చేయడం విఫలమైంది"
+        },
+        "unknown_device": {
+            "message": "తెలియని పరికరం {device_id}"
         },
         "value_unknown": {
             "message": "{entity} యొక్క ప్రస్తుత విలువ ఇంకా తెలియదు"

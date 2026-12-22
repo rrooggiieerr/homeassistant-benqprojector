@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "Не удаётся подключиться к проектору на {serial_port}"
+        },
         "communication_error": {
             "message": "Не удалось связаться с проектором: {error}"
+        },
+        "device_not_loaded": {
+            "message": "Устройство {device_id} не является загруженным проектором BenQ"
         },
         "set_failed": {
             "message": "Не удалось изменить {entity}"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "Не удалось включить проектор"
+        },
+        "unknown_device": {
+            "message": "Неизвестное устройство {device_id}"
         },
         "value_unknown": {
             "message": "Текущее значение {entity} пока неизвестно"

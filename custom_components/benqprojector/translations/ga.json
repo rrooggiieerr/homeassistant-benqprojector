@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "Ní féidir ceangal leis an teilgeoir ar {serial_port}"
+        },
         "communication_error": {
             "message": "Theip ar chumarsáid leis an teilgeoir: {error}"
+        },
+        "device_not_loaded": {
+            "message": "Ní teilgeoir BenQ luchtaithe é an gléas {device_id}"
         },
         "set_failed": {
             "message": "Theip ar {entity} a athrú"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "Theip ar an teilgeoir a chasadh air"
+        },
+        "unknown_device": {
+            "message": "Gléas anaithnid {device_id}"
         },
         "value_unknown": {
             "message": "Níl luach reatha {entity} ar eolas fós"

@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "تعذّر الاتصال بجهاز العرض على {serial_port}"
+        },
         "communication_error": {
             "message": "تعذّر الاتصال بجهاز العرض: {error}"
+        },
+        "device_not_loaded": {
+            "message": "الجهاز {device_id} ليس جهاز عرض BenQ محمّلًا"
         },
         "set_failed": {
             "message": "تعذّر تغيير {entity}"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "تعذّر تشغيل جهاز العرض"
+        },
+        "unknown_device": {
+            "message": "جهاز غير معروف {device_id}"
         },
         "value_unknown": {
             "message": "القيمة الحالية لـ {entity} غير معروفة بعد"

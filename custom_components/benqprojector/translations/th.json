@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "ไม่สามารถเชื่อมต่อกับโปรเจกเตอร์ที่ {serial_port} ได้"
+        },
         "communication_error": {
             "message": "ไม่สามารถสื่อสารกับโปรเจกเตอร์ได้: {error}"
+        },
+        "device_not_loaded": {
+            "message": "อุปกรณ์ {device_id} ไม่ใช่โปรเจกเตอร์ BenQ ที่โหลดแล้ว"
         },
         "set_failed": {
             "message": "ไม่สามารถเปลี่ยน {entity} ได้"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "ไม่สามารถเปิดโปรเจกเตอร์ได้"
+        },
+        "unknown_device": {
+            "message": "อุปกรณ์ที่ไม่รู้จัก {device_id}"
         },
         "value_unknown": {
             "message": "ยังไม่ทราบค่าปัจจุบันของ {entity}"

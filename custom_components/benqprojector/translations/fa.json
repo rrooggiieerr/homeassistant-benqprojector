@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "اتصال به پروژکتور روی {serial_port} ممکن نیست"
+        },
         "communication_error": {
             "message": "ارتباط با پروژکتور ناموفق بود: {error}"
+        },
+        "device_not_loaded": {
+            "message": "دستگاه {device_id} یک پروژکتور BenQ بارگذاری‌شده نیست"
         },
         "set_failed": {
             "message": "تغییر {entity} ناموفق بود"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "روشن کردن پروژکتور ناموفق بود"
+        },
+        "unknown_device": {
+            "message": "دستگاه ناشناخته {device_id}"
         },
         "value_unknown": {
             "message": "مقدار فعلی {entity} هنوز مشخص نیست"

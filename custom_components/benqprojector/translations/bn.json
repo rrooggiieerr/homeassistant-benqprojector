@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "{serial_port} এ প্রজেক্টরের সাথে সংযোগ করা যায়নি"
+        },
         "communication_error": {
             "message": "প্রজেক্টরের সাথে যোগাযোগ করা যায়নি: {error}"
+        },
+        "device_not_loaded": {
+            "message": "ডিভাইস {device_id} কোনো লোড করা BenQ প্রজেক্টর নয়"
         },
         "set_failed": {
             "message": "{entity} পরিবর্তন করা যায়নি"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "প্রজেক্টর চালু করা যায়নি"
+        },
+        "unknown_device": {
+            "message": "অজানা ডিভাইস {device_id}"
         },
         "value_unknown": {
             "message": "{entity} এর বর্তমান মান এখনও জানা নেই"

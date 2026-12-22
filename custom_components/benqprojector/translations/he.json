@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "לא ניתן להתחבר למקרן ב-{serial_port}"
+        },
         "communication_error": {
             "message": "התקשורת עם המקרן נכשלה: {error}"
+        },
+        "device_not_loaded": {
+            "message": "המכשיר {device_id} אינו מקרן BenQ טעון"
         },
         "set_failed": {
             "message": "שינוי {entity} נכשל"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "הפעלת המקרן נכשלה"
+        },
+        "unknown_device": {
+            "message": "מכשיר לא ידוע {device_id}"
         },
         "value_unknown": {
             "message": "הערך הנוכחי של {entity} עדיין לא ידוע"

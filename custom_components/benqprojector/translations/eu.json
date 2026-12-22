@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "Ezin da {serial_port} ataka proiektorearekin konektatu"
+        },
         "communication_error": {
             "message": "Ezin izan da proiektorearekin komunikatu: {error}"
+        },
+        "device_not_loaded": {
+            "message": "{device_id} gailua ez da kargatutako BenQ proiektore bat"
         },
         "set_failed": {
             "message": "Ezin izan da {entity} aldatu"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "Ezin izan da proiektorea piztu"
+        },
+        "unknown_device": {
+            "message": "Gailu ezezaguna {device_id}"
         },
         "value_unknown": {
             "message": "{entity} entitatearen uneko balioa ez da oraindik ezagutzen"

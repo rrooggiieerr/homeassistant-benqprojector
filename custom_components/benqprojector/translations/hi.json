@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "{serial_port} पर प्रोजेक्टर से कनेक्ट नहीं हो सका"
+        },
         "communication_error": {
             "message": "प्रोजेक्टर से संचार नहीं हो सका: {error}"
+        },
+        "device_not_loaded": {
+            "message": "डिवाइस {device_id} लोड किया गया BenQ प्रोजेक्टर नहीं है"
         },
         "set_failed": {
             "message": "{entity} बदला नहीं जा सका"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "प्रोजेक्टर चालू नहीं हो सका"
+        },
+        "unknown_device": {
+            "message": "अज्ञात डिवाइस {device_id}"
         },
         "value_unknown": {
             "message": "{entity} का वर्तमान मान अभी ज्ञात नहीं है"

@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "Yhteyttä projektoriin portissa {serial_port} ei voi muodostaa"
+        },
         "communication_error": {
             "message": "Yhteys projektoriin epäonnistui: {error}"
+        },
+        "device_not_loaded": {
+            "message": "Laite {device_id} ei ole ladattu BenQ-projektori"
         },
         "set_failed": {
             "message": "Kohteen {entity} muuttaminen epäonnistui"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "Projektorin käynnistäminen epäonnistui"
+        },
+        "unknown_device": {
+            "message": "Tuntematon laite {device_id}"
         },
         "value_unknown": {
             "message": "Kohteen {entity} nykyistä arvoa ei vielä tiedetä"

@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "Kan nie aan die projektor op {serial_port} koppel nie"
+        },
         "communication_error": {
             "message": "Kon nie met die projektor kommunikeer nie: {error}"
+        },
+        "device_not_loaded": {
+            "message": "Toestel {device_id} is nie 'n gelaaide BenQ-projektor nie"
         },
         "set_failed": {
             "message": "Kon nie {entity} verander nie"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "Kon nie die projektor aanskakel nie"
+        },
+        "unknown_device": {
+            "message": "Onbekende toestel {device_id}"
         },
         "value_unknown": {
             "message": "Die huidige waarde van {entity} is nog nie bekend nie"

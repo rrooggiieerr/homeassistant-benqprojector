@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "Δεν είναι δυνατή η σύνδεση με τον προβολέα στο {serial_port}"
+        },
         "communication_error": {
             "message": "Αποτυχία επικοινωνίας με τον προβολέα: {error}"
+        },
+        "device_not_loaded": {
+            "message": "Η συσκευή {device_id} δεν είναι φορτωμένος προβολέας BenQ"
         },
         "set_failed": {
             "message": "Αποτυχία αλλαγής του {entity}"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "Αποτυχία ενεργοποίησης του προβολέα"
+        },
+        "unknown_device": {
+            "message": "Άγνωστη συσκευή {device_id}"
         },
         "value_unknown": {
             "message": "Η τρέχουσα τιμή του {entity} δεν είναι ακόμη γνωστή"

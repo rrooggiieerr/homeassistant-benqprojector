@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "Nevar izveidot savienojumu ar projektoru pie {serial_port}"
+        },
         "communication_error": {
             "message": "Neizdevās sazināties ar projektoru: {error}"
+        },
+        "device_not_loaded": {
+            "message": "Ierīce {device_id} nav ielādēts BenQ projektors"
         },
         "set_failed": {
             "message": "Neizdevās mainīt {entity}"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "Neizdevās ieslēgt projektoru"
+        },
+        "unknown_device": {
+            "message": "Nezināma ierīce {device_id}"
         },
         "value_unknown": {
             "message": "{entity} pašreizējā vērtība vēl nav zināma"

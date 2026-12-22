@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "Ne eblas konektiĝi al la projekciilo ĉe {serial_port}"
+        },
         "communication_error": {
             "message": "Malsukcesis komuniki kun la projekciilo: {error}"
+        },
+        "device_not_loaded": {
+            "message": "La aparato {device_id} ne estas ŝargita BenQ-projekciilo"
         },
         "set_failed": {
             "message": "Malsukcesis ŝanĝi {entity}"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "Malsukcesis ŝalti la projekciilon"
+        },
+        "unknown_device": {
+            "message": "Nekonata aparato {device_id}"
         },
         "value_unknown": {
             "message": "La nuna valoro de {entity} ankoraŭ ne estas konata"
