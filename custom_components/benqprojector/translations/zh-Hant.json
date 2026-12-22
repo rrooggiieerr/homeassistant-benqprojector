@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "無法連線到 {serial_port} 上的投影機"
+        },
         "communication_error": {
             "message": "無法與投影機通訊：{error}"
+        },
+        "device_not_loaded": {
+            "message": "裝置 {device_id} 不是已載入的 BenQ 投影機"
         },
         "set_failed": {
             "message": "無法變更 {entity}"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "無法開啟投影機"
+        },
+        "unknown_device": {
+            "message": "未知裝置 {device_id}"
         },
         "value_unknown": {
             "message": "尚不知道 {entity} 的目前值"

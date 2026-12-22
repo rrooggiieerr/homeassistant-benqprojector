@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "{serial_port} پر پروجیکٹر سے منسلک نہیں ہو سکا"
+        },
         "communication_error": {
             "message": "پروجیکٹر سے رابطہ نہیں ہو سکا: {error}"
+        },
+        "device_not_loaded": {
+            "message": "آلہ {device_id} لوڈ شدہ BenQ پروجیکٹر نہیں ہے"
         },
         "set_failed": {
             "message": "{entity} تبدیل نہیں ہو سکا"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "پروجیکٹر آن نہیں ہو سکا"
+        },
+        "unknown_device": {
+            "message": "نامعلوم آلہ {device_id}"
         },
         "value_unknown": {
             "message": "{entity} کی موجودہ قدر ابھی معلوم نہیں ہے"

@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "Keng Verbindung mam Projekter op {serial_port} méiglech"
+        },
         "communication_error": {
             "message": "D'Kommunikatioun mam Projekter ass feelgeschloen: {error}"
+        },
+        "device_not_loaded": {
+            "message": "Den Apparat {device_id} ass kee geluedenen BenQ-Projekter"
         },
         "set_failed": {
             "message": "{entity} konnt net geännert ginn"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "De Projekter konnt net ugeschalt ginn"
+        },
+        "unknown_device": {
+            "message": "Onbekannten Apparat {device_id}"
         },
         "value_unknown": {
             "message": "Den aktuelle Wäert vun {entity} ass nach net bekannt"

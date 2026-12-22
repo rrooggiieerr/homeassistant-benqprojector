@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "{serial_port}-ზე პროექტორთან დაკავშირება ვერ ხერხდება"
+        },
         "communication_error": {
             "message": "პროექტორთან კავშირი ვერ მოხერხდა: {error}"
+        },
+        "device_not_loaded": {
+            "message": "მოწყობილობა {device_id} არ არის ჩატვირთული BenQ პროექტორი"
         },
         "set_failed": {
             "message": "{entity}-ის შეცვლა ვერ მოხერხდა"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "პროექტორის ჩართვა ვერ მოხერხდა"
+        },
+        "unknown_device": {
+            "message": "უცნობი მოწყობილობა {device_id}"
         },
         "value_unknown": {
             "message": "{entity}-ის მიმდინარე მნიშვნელობა ჯერ უცნობია"

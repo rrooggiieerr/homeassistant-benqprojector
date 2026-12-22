@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "Nuk mund të lidhet me projektorin në {serial_port}"
+        },
         "communication_error": {
             "message": "Komunikimi me projektorin dështoi: {error}"
+        },
+        "device_not_loaded": {
+            "message": "Pajisja {device_id} nuk është projektor BenQ i ngarkuar"
         },
         "set_failed": {
             "message": "Ndryshimi i {entity} dështoi"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "Ndezja e projektorit dështoi"
+        },
+        "unknown_device": {
+            "message": "Pajisje e panjohur {device_id}"
         },
         "value_unknown": {
             "message": "Vlera aktuale e {entity} nuk dihet ende"

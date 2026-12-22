@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "{serial_port} üzerindeki projektöre bağlanılamıyor"
+        },
         "communication_error": {
             "message": "Projektörle iletişim kurulamadı: {error}"
+        },
+        "device_not_loaded": {
+            "message": "{device_id} cihazı yüklenmiş bir BenQ projektörü değil"
         },
         "set_failed": {
             "message": "{entity} değiştirilemedi"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "Projektör açılamadı"
+        },
+        "unknown_device": {
+            "message": "Bilinmeyen cihaz {device_id}"
         },
         "value_unknown": {
             "message": "{entity} öğesinin geçerli değeri henüz bilinmiyor"

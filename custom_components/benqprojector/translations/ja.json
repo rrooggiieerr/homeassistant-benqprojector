@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "{serial_port} のプロジェクターに接続できません"
+        },
         "communication_error": {
             "message": "プロジェクターと通信できませんでした: {error}"
+        },
+        "device_not_loaded": {
+            "message": "デバイス {device_id} は読み込まれた BenQ プロジェクターではありません"
         },
         "set_failed": {
             "message": "{entity} を変更できませんでした"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "プロジェクターの電源を入れられませんでした"
+        },
+        "unknown_device": {
+            "message": "不明なデバイス {device_id}"
         },
         "value_unknown": {
             "message": "{entity} の現在の値はまだ不明です"

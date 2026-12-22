@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "D Verbindig zum Projektor a {serial_port} isch nöd möglich"
+        },
         "communication_error": {
             "message": "D Kommunikation mit em Projektor isch fählgschlage: {error}"
+        },
+        "device_not_loaded": {
+            "message": "S Gerät {device_id} isch kein glade BenQ-Projektor"
         },
         "set_failed": {
             "message": "{entity} het nöd chönne gänderet wärde"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "Dr Projektor het nöd chönne igschaltet wärde"
+        },
+        "unknown_device": {
+            "message": "Unbekannts Gerät {device_id}"
         },
         "value_unknown": {
             "message": "Dr aktuell Wärt vo {entity} isch no nöd bekannt"

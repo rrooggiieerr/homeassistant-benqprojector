@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "Không thể kết nối với máy chiếu trên {serial_port}"
+        },
         "communication_error": {
             "message": "Không thể giao tiếp với máy chiếu: {error}"
+        },
+        "device_not_loaded": {
+            "message": "Thiết bị {device_id} không phải là máy chiếu BenQ đã được tải"
         },
         "set_failed": {
             "message": "Không thể thay đổi {entity}"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "Không thể bật máy chiếu"
+        },
+        "unknown_device": {
+            "message": "Thiết bị không xác định {device_id}"
         },
         "value_unknown": {
             "message": "Chưa biết giá trị hiện tại của {entity}"

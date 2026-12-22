@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "S projektorjem na {serial_port} se ni mogoče povezati"
+        },
         "communication_error": {
             "message": "Komunikacija s projektorjem ni uspela: {error}"
+        },
+        "device_not_loaded": {
+            "message": "Naprava {device_id} ni naložen projektor BenQ"
         },
         "set_failed": {
             "message": "{entity} ni bilo mogoče spremeniti"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "Projektorja ni bilo mogoče vklopiti"
+        },
+        "unknown_device": {
+            "message": "Neznana naprava {device_id}"
         },
         "value_unknown": {
             "message": "Trenutna vrednost {entity} še ni znana"

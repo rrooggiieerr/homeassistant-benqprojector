@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "{serial_port} இல் உள்ள புரொஜெக்டருடன் இணைக்க முடியவில்லை"
+        },
         "communication_error": {
             "message": "புரொஜெக்டருடன் தொடர்புகொள்ள முடியவில்லை: {error}"
+        },
+        "device_not_loaded": {
+            "message": "சாதனம் {device_id} ஏற்றப்பட்ட BenQ புரொஜெக்டர் அல்ல"
         },
         "set_failed": {
             "message": "{entity} ஐ மாற்ற முடியவில்லை"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "புரொஜெக்டரை இயக்க முடியவில்லை"
+        },
+        "unknown_device": {
+            "message": "அறியப்படாத சாதனம் {device_id}"
         },
         "value_unknown": {
             "message": "{entity} இன் தற்போதைய மதிப்பு இன்னும் தெரியவில்லை"

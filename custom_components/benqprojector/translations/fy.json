@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "Kin gjin ferbining meitsje mei de projektor op {serial_port}"
+        },
         "communication_error": {
             "message": "Kommunikaasje mei de projektor mislearre: {error}"
+        },
+        "device_not_loaded": {
+            "message": "Apparaat {device_id} is gjin laden BenQ-projektor"
         },
         "set_failed": {
             "message": "{entity} koe net feroare wurde"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "De projektor koe net ynskeakele wurde"
+        },
+        "unknown_device": {
+            "message": "Unbekend apparaat {device_id}"
         },
         "value_unknown": {
             "message": "De hjoeddeistige wearde fan {entity} is noch net bekend"

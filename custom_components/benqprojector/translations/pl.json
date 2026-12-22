@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "Nie można połączyć się z projektorem na {serial_port}"
+        },
         "communication_error": {
             "message": "Nie udało się skomunikować z projektorem: {error}"
+        },
+        "device_not_loaded": {
+            "message": "Urządzenie {device_id} nie jest załadowanym projektorem BenQ"
         },
         "set_failed": {
             "message": "Nie udało się zmienić {entity}"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "Nie udało się włączyć projektora"
+        },
+        "unknown_device": {
+            "message": "Nieznane urządzenie {device_id}"
         },
         "value_unknown": {
             "message": "Bieżąca wartość {entity} nie jest jeszcze znana"

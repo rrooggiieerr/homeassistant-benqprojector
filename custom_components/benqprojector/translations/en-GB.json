@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "Unable to connect to the projector on {serial_port}"
+        },
         "communication_error": {
             "message": "Failed to communicate with the projector: {error}"
+        },
+        "device_not_loaded": {
+            "message": "Device {device_id} is not a loaded BenQ projector"
         },
         "set_failed": {
             "message": "Failed to change {entity}"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "Failed to turn on the projector"
+        },
+        "unknown_device": {
+            "message": "Unknown device {device_id}"
         },
         "value_unknown": {
             "message": "The current value of {entity} isn't known yet"

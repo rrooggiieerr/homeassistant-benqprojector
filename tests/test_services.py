@@ -2,13 +2,14 @@
 
 from unittest.mock import MagicMock
 
+from benqprojector.benqclasses import BenQTooBusyError
 import pytest
 from pytest_homeassistant.common import MockConfigEntry
 
 from custom_components.benqprojector.const import DOMAIN
 from homeassistant.const import CONF_DEVICE_ID
 from homeassistant.core import HomeAssistant, ServiceResponse
-from homeassistant.exceptions import ServiceValidationError
+from homeassistant.exceptions import HomeAssistantError, ServiceValidationError
 from homeassistant.helpers import device_registry as dr
 
 from . import setup_integration
@@ -71,14 +72,30 @@ async def test_send_raw(
 
 
 @pytest.mark.usefixtures("mock_projector_class", "mock_no_platforms")
+async def test_send_raw_error(
+    hass: HomeAssistant, device_id: str, mock_projector: MagicMock
+) -> None:
+    """Test an error while sending a raw command raises an error."""
+    mock_projector.send_raw_command.side_effect = BenQTooBusyError()
+
+    with pytest.raises(HomeAssistantError) as exc_info:
+        await _call(hass, "send_raw", device_id=device_id, command="*pow=?#")
+
+    assert exc_info.value.translation_key == "communication_error"
+
+
+@pytest.mark.usefixtures("mock_projector_class", "mock_no_platforms")
 async def test_unknown_device(
     hass: HomeAssistant, mock_config_entry: MockConfigEntry
 ) -> None:
     """Test a device which doesn't exist is refused."""
     await setup_integration(hass, mock_config_entry)
 
-    with pytest.raises(ServiceValidationError, match="Unknown device"):
+    with pytest.raises(ServiceValidationError) as exc_info:
         await _call(hass, "send", **{CONF_DEVICE_ID: "unknown", "command": "pow"})
+
+    assert exc_info.value.translation_key == "unknown_device"
+    assert exc_info.value.translation_placeholders == {"device_id": "unknown"}
 
 
 @pytest.mark.usefixtures("mock_projector_class", "mock_no_platforms")
@@ -89,5 +106,8 @@ async def test_device_not_loaded(
     assert await hass.config_entries.async_unload(mock_config_entry.entry_id)
     await hass.async_block_till_done()
 
-    with pytest.raises(ServiceValidationError, match="is not a loaded BenQ projector"):
+    with pytest.raises(ServiceValidationError) as exc_info:
         await _call(hass, "send_raw", device_id=device_id, command="*pow=?#")
+
+    assert exc_info.value.translation_key == "device_not_loaded"
+    assert exc_info.value.translation_placeholders == {"device_id": device_id}

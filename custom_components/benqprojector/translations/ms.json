@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "Tidak dapat menyambung ke projektor di {serial_port}"
+        },
         "communication_error": {
             "message": "Gagal berkomunikasi dengan projektor: {error}"
+        },
+        "device_not_loaded": {
+            "message": "Peranti {device_id} bukan projektor BenQ yang dimuatkan"
         },
         "set_failed": {
             "message": "Gagal menukar {entity}"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "Gagal menghidupkan projektor"
+        },
+        "unknown_device": {
+            "message": "Peranti tidak diketahui {device_id}"
         },
         "value_unknown": {
             "message": "Nilai semasa {entity} belum diketahui"

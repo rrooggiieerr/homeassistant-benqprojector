@@ -19,7 +19,11 @@ from homeassistant.const import (
     Platform,
 )
 from homeassistant.core import HomeAssistant, ServiceCall, SupportsResponse, callback
-from homeassistant.exceptions import ConfigEntryNotReady, ServiceValidationError
+from homeassistant.exceptions import (
+    ConfigEntryNotReady,
+    HomeAssistantError,
+    ServiceValidationError,
+)
 from homeassistant.helpers import device_registry as dr, entity_registry as er
 import homeassistant.helpers.config_validation as cv
 from homeassistant.helpers.device_registry import format_mac
@@ -78,11 +82,17 @@ def _async_get_coordinator(
         hass, device_id, domain=DOMAIN
     )
     if device is None:
-        raise ServiceValidationError(f"Unknown device {device_id}")
+        raise ServiceValidationError(
+            translation_domain=DOMAIN,
+            translation_key="unknown_device",
+            translation_placeholders={"device_id": device_id},
+        )
 
     if entry is None or entry.state is not ConfigEntryState.LOADED:
         raise ServiceValidationError(
-            f"Device {device_id} is not a loaded BenQ projector"
+            translation_domain=DOMAIN,
+            translation_key="device_not_loaded",
+            translation_placeholders={"device_id": device_id},
         )
 
     coordinator: BenQProjectorCoordinator = entry.runtime_data
@@ -107,7 +117,14 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
         coordinator = _async_get_coordinator(hass, call.data[CONF_DEVICE_ID])
         command: str = call.data[CONF_SERVICE_COMMAND]
 
-        response = await coordinator.async_send_raw_command(command)
+        try:
+            response = await coordinator.async_send_raw_command(command)
+        except BenQProjectorError as ex:
+            raise HomeAssistantError(
+                translation_domain=DOMAIN,
+                translation_key="communication_error",
+                translation_placeholders={"error": str(ex)},
+            ) from ex
 
         return {"response": response}
 
@@ -197,10 +214,18 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         connected = await projector.connect(interval=interval)
     except (BenQProjectorError, BenQConnectionError) as ex:
         await projector.disconnect()
-        raise ConfigEntryNotReady(f"Unable to connect to device {serial_port}") from ex
+        raise ConfigEntryNotReady(
+            translation_domain=DOMAIN,
+            translation_key="cannot_connect",
+            translation_placeholders={"serial_port": serial_port},
+        ) from ex
     if not connected:
         await projector.disconnect()
-        raise ConfigEntryNotReady(f"Unable to connect to device {serial_port}")
+        raise ConfigEntryNotReady(
+            translation_domain=DOMAIN,
+            translation_key="cannot_connect",
+            translation_placeholders={"serial_port": serial_port},
+        )
 
     _LOGGER.info("Device %s is available", projector.unique_id)
 

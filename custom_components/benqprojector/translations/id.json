@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "Tidak dapat terhubung ke proyektor di {serial_port}"
+        },
         "communication_error": {
             "message": "Gagal berkomunikasi dengan proyektor: {error}"
+        },
+        "device_not_loaded": {
+            "message": "Perangkat {device_id} bukan proyektor BenQ yang dimuat"
         },
         "set_failed": {
             "message": "Gagal mengubah {entity}"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "Gagal menyalakan proyektor"
+        },
+        "unknown_device": {
+            "message": "Perangkat tidak dikenal {device_id}"
         },
         "value_unknown": {
             "message": "Nilai saat ini dari {entity} belum diketahui"

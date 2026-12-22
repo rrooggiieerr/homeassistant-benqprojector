@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "{serial_port} ലെ പ്രൊജക്ടറുമായി കണക്റ്റ് ചെയ്യാനായില്ല"
+        },
         "communication_error": {
             "message": "പ്രൊജക്ടറുമായി ആശയവിനിമയം നടത്താനായില്ല: {error}"
+        },
+        "device_not_loaded": {
+            "message": "ഉപകരണം {device_id} ലോഡ് ചെയ്ത BenQ പ്രൊജക്ടർ അല്ല"
         },
         "set_failed": {
             "message": "{entity} മാറ്റാനായില്ല"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "പ്രൊജക്ടർ ഓണാക്കാനായില്ല"
+        },
+        "unknown_device": {
+            "message": "അജ്ഞാത ഉപകരണം {device_id}"
         },
         "value_unknown": {
             "message": "{entity} ന്റെ നിലവിലെ മൂല്യം ഇതുവരെ അറിയില്ല"

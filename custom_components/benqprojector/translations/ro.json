@@ -331,8 +331,14 @@
         }
     },
     "exceptions": {
+        "cannot_connect": {
+            "message": "Nu se poate conecta la proiectorul de pe {serial_port}"
+        },
         "communication_error": {
             "message": "Nu s-a putut comunica cu proiectorul: {error}"
+        },
+        "device_not_loaded": {
+            "message": "Dispozitivul {device_id} nu este un proiector BenQ încărcat"
         },
         "set_failed": {
             "message": "Nu s-a putut modifica {entity}"
@@ -345,6 +351,9 @@
         },
         "turn_on_failed": {
             "message": "Nu s-a putut porni proiectorul"
+        },
+        "unknown_device": {
+            "message": "Dispozitiv necunoscut {device_id}"
         },
         "value_unknown": {
             "message": "Valoarea curentă a {entity} nu este încă cunoscută"
