@@ -137,6 +137,20 @@ async def test_options_reload(
     mock_projector.connect.assert_awaited_with(interval=10)
 
 
+@pytest.mark.usefixtures("mock_projector_class", "mock_no_platforms")
+async def test_setup_interval_zero(
+    hass: HomeAssistant, mock_config_entry: MockConfigEntry, mock_projector: MagicMock
+) -> None:
+    """Test an interval of 0, which older versions accepted, falls back to the default."""
+    entry = MockConfigEntry(
+        domain=DOMAIN, data=mock_config_entry.data, options={CONF_INTERVAL: 0}
+    )
+    await setup_integration(hass, entry)
+
+    assert entry.state is ConfigEntryState.LOADED
+    mock_projector.connect.assert_awaited_once_with(interval=5)
+
+
 # The unique ID of the config entry
 
 
