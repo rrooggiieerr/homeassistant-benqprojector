@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Pajisja është konfiguruar tashmë",
-            "reconfigure_successful": "Rikonfigurimi u krye me sukses"
+            "already_configured": "Pajisja është konfiguruar tashmë"
         },
         "error": {
             "cannot_connect": "Lidhja dështoi",

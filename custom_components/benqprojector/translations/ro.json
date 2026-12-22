@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Dispozitivul a fost configurat deja",
-            "reconfigure_successful": "Reconfigurarea a reușit"
+            "already_configured": "Dispozitivul a fost configurat deja"
         },
         "error": {
             "cannot_connect": "A eșuat conectarea",

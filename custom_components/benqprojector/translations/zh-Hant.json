@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "裝置已經設定完成",
-            "reconfigure_successful": "重新設定成功"
+            "already_configured": "裝置已經設定完成"
         },
         "error": {
             "cannot_connect": "連線失敗",

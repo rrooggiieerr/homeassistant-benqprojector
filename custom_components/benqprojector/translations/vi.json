@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Thiết bị đã được cấu hình",
-            "reconfigure_successful": "Cấu hình lại thành công"
+            "already_configured": "Thiết bị đã được cấu hình"
         },
         "error": {
             "cannot_connect": "Kết nối thất bại",

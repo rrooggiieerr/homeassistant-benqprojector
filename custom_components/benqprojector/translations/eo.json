@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "La aparato jam estas agordita",
-            "reconfigure_successful": "Reagordo sukcesis"
+            "already_configured": "La aparato jam estas agordita"
         },
         "error": {
             "cannot_connect": "Konekto malsukcesis",

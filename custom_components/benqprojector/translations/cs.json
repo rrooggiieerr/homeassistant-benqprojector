@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Zařízení je již nastaveno",
-            "reconfigure_successful": "Změna nastavení proběhla úspěšně"
+            "already_configured": "Zařízení je již nastaveno"
         },
         "error": {
             "cannot_connect": "Nepodařilo se připojit",

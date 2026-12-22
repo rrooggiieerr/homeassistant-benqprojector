@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "دستگاه از قبل پیکربندی شده است",
-            "reconfigure_successful": "پیکربندی مجدد با موفقیت انجام شد"
+            "already_configured": "دستگاه از قبل پیکربندی شده است"
         },
         "error": {
             "cannot_connect": "اتصال ناموفق بود",

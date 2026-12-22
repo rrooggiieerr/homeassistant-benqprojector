@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Mae'r ddyfais eisoes wedi'i ffurfweddu",
-            "reconfigure_successful": "Roedd yr ailffurfweddu'n llwyddiannus"
+            "already_configured": "Mae'r ddyfais eisoes wedi'i ffurfweddu"
         },
         "error": {
             "cannot_connect": "Methu cysylltu",

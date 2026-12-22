@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "डिवाइस पहले से कॉन्फ़िगर है",
-            "reconfigure_successful": "पुनः कॉन्फ़िगरेशन सफल रहा"
+            "already_configured": "डिवाइस पहले से कॉन्फ़िगर है"
         },
         "error": {
             "cannot_connect": "कनेक्ट करने में विफल",

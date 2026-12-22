@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Enhet er allerede konfigurert",
-            "reconfigure_successful": "Rekonfigureringen var vellykket"
+            "already_configured": "Enhet er allerede konfigurert"
         },
         "error": {
             "cannot_connect": "Tilkobling mislyktes",

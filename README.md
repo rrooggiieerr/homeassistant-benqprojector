@@ -354,7 +354,9 @@ The entities are available again as soon as the projector can be reached.
 ### Reporting an issue
 
 Enable debug logging on the BenQ Projector integration page, reproduce the issue, and disable debug logging again to download the log.
-Attach the log to your [issue](https://github.com/rrooggiieerr/homeassistant-benqprojector/issues).
+Also download the diagnostics from the integration page.
+These contain the settings of your projector.
+Attach both to your [issue](https://github.com/rrooggiieerr/homeassistant-benqprojector/issues).
 
 ## Removing the integration
 

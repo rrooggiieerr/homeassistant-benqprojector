@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Urządzenie jest już skonfigurowane",
-            "reconfigure_successful": "Ponowna konfiguracja zakończyła się pomyślnie"
+            "already_configured": "Urządzenie jest już skonfigurowane"
         },
         "error": {
             "cannot_connect": "Nie można nawiązać połączenia",

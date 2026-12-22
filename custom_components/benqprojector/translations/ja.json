@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "デバイスはすでに設定されています",
-            "reconfigure_successful": "再設定に成功しました"
+            "already_configured": "デバイスはすでに設定されています"
         },
         "error": {
             "cannot_connect": "接続に失敗しました",

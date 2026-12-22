@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Prietaisas jau sukonfigūruotas",
-            "reconfigure_successful": "Perkonfigūravimas pavyko"
+            "already_configured": "Prietaisas jau sukonfigūruotas"
         },
         "error": {
             "cannot_connect": "Nepavyko prisijungti",

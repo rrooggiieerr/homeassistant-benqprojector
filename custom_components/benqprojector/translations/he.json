@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "תצורת ההתקן כבר נקבעה",
-            "reconfigure_successful": "ההגדרה מחדש הצליחה"
+            "already_configured": "תצורת ההתקן כבר נקבעה"
         },
         "error": {
             "cannot_connect": "ההתחברות נכשלה",

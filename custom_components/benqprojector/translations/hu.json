@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Az eszköz már konfigurálva van",
-            "reconfigure_successful": "Az újrakonfigurálás sikeres volt"
+            "already_configured": "Az eszköz már konfigurálva van"
         },
         "error": {
             "cannot_connect": "Sikertelen csatlakozás",

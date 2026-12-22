@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Gailua dagoeneko konfiguratuta dago",
-            "reconfigure_successful": "Birkonfigurazioa ondo egin da"
+            "already_configured": "Gailua dagoeneko konfiguratuta dago"
         },
         "error": {
             "cannot_connect": "Konexioak huts egin du",

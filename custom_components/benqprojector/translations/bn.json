@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "ডিভাইস ইতিমধ্যে কনফিগার করা আছে",
-            "reconfigure_successful": "পুনরায় কনফিগারেশন সফল হয়েছে"
+            "already_configured": "ডিভাইস ইতিমধ্যে কনফিগার করা আছে"
         },
         "error": {
             "cannot_connect": "সংযোগ করতে ব্যর্থ",

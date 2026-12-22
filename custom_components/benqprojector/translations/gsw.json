@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Grät isch scho konfiguriert",
-            "reconfigure_successful": "D Neukonfiguration het funktioniert"
+            "already_configured": "Grät isch scho konfiguriert"
         },
         "error": {
             "cannot_connect": "Verbindig gschytteret",

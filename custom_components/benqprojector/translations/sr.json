@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Уређај је већ подешен",
-            "reconfigure_successful": "Поновна конфигурација је успела"
+            "already_configured": "Уређај је већ подешен"
         },
         "error": {
             "cannot_connect": "Повезивање није успело",

@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "சாதனம் ஏற்கனவே உள்ளமைக்கப்பட்டுள்ளது",
-            "reconfigure_successful": "மறு உள்ளமைவு வெற்றிகரமாக முடிந்தது"
+            "already_configured": "சாதனம் ஏற்கனவே உள்ளமைக்கப்பட்டுள்ளது"
         },
         "error": {
             "cannot_connect": "இணைக்க முடியவில்லை",

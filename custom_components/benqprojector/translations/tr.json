@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Cihaz zaten yapılandırılmış",
-            "reconfigure_successful": "Yeniden yapılandırma başarılı oldu"
+            "already_configured": "Cihaz zaten yapılandırılmış"
         },
         "error": {
             "cannot_connect": "Bağlanma hatası",

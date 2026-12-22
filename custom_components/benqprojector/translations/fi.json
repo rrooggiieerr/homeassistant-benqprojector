@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Laite on jo määritetty",
-            "reconfigure_successful": "Uudelleenmääritys onnistui"
+            "already_configured": "Laite on jo määritetty"
         },
         "error": {
             "cannot_connect": "Yhteyden muodostaminen epäonnistui",

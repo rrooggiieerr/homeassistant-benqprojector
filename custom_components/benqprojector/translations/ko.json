@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "기기가 이미 구성되었습니다",
-            "reconfigure_successful": "재구성에 성공했습니다"
+            "already_configured": "기기가 이미 구성되었습니다"
         },
         "error": {
             "cannot_connect": "연결하지 못했습니다",

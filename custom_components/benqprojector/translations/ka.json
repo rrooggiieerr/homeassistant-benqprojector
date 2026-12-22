@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "მოწყობილობა უკვე კონფიგურირებულია",
-            "reconfigure_successful": "ხელახალი კონფიგურაცია წარმატებით დასრულდა"
+            "already_configured": "მოწყობილობა უკვე კონფიგურირებულია"
         },
         "error": {
             "cannot_connect": "დაკავშირება ვერ მოხერხდა",

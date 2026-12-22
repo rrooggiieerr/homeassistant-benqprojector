@@ -1,8 +1,7 @@
 {
     "config": {
         "abort": {
-            "already_configured": "El dispositiu ja està configurat",
-            "reconfigure_successful": "La reconfiguració s'ha completat correctament"
+            "already_configured": "El dispositiu ja està configurat"
         },
         "error": {
             "cannot_connect": "Ha fallat la connexió",
