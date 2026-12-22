@@ -8,10 +8,10 @@ import pytest
 from pytest_homeassistant.common import MockConfigEntry
 
 from homeassistant.components.select import (
-    ATTR_OPTION,
-    ATTR_OPTIONS,
     DOMAIN as SELECT_DOMAIN,
-    SERVICE_SELECT_OPTION,
+    SelectEntityCapabilityAttribute,
+    SelectService,
+    SelectServiceArgument,
 )
 from homeassistant.const import (
     ATTR_ENTITY_ID,
@@ -52,8 +52,8 @@ async def entity_id(
 async def _select(hass: HomeAssistant, entity_id: str, option: str) -> None:
     await hass.services.async_call(
         SELECT_DOMAIN,
-        SERVICE_SELECT_OPTION,
-        {ATTR_ENTITY_ID: entity_id, ATTR_OPTION: option},
+        SelectService.SELECT_OPTION,
+        {ATTR_ENTITY_ID: entity_id, SelectServiceArgument.OPTION: option},
         blocking=True,
     )
 
@@ -82,7 +82,11 @@ async def test_options(hass: HomeAssistant, entity_id: str) -> None:
     """Test the options are translation keys, dci-p3 is dci_p3."""
     state = hass.states.get(entity_id)
     assert state.state == "cine"
-    assert state.attributes[ATTR_OPTIONS] == ["cine", "dynamic", "dci_p3"]
+    assert state.attributes[SelectEntityCapabilityAttribute.OPTIONS] == [
+        "cine",
+        "dynamic",
+        "dci_p3",
+    ]
 
 
 @pytest.mark.usefixtures("mock_projector_class")

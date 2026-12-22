@@ -8,13 +8,12 @@ import pytest
 from pytest_homeassistant.common import MockConfigEntry
 
 from homeassistant.components.media_player import (
-    ATTR_INPUT_SOURCE,
-    ATTR_INPUT_SOURCE_LIST,
-    ATTR_MEDIA_VOLUME_LEVEL,
-    ATTR_MEDIA_VOLUME_MUTED,
     DOMAIN as MEDIA_PLAYER_DOMAIN,
-    SERVICE_SELECT_SOURCE,
     MediaPlayerDeviceClass,
+    MediaPlayerEntityCapabilityAttribute,
+    MediaPlayerEntityStateAttribute,
+    MediaPlayerService,
+    MediaPlayerServiceArgument,
 )
 from homeassistant.const import (
     ATTR_DEVICE_CLASS,
@@ -70,11 +69,16 @@ async def test_on(hass: HomeAssistant, entity_id: str) -> None:
     assert state is not None
     assert state.state == STATE_ON
     assert state.attributes[ATTR_DEVICE_CLASS] == MediaPlayerDeviceClass.PROJECTOR
-    assert state.attributes[ATTR_MEDIA_VOLUME_LEVEL] == 0.5
-    assert state.attributes[ATTR_MEDIA_VOLUME_MUTED] is False
+    assert state.attributes[MediaPlayerEntityStateAttribute.MEDIA_VOLUME_LEVEL] == 0.5
+    assert state.attributes[MediaPlayerEntityStateAttribute.MEDIA_VOLUME_MUTED] is False
     # There are two HDMI sources, so the first is hdmi1
-    assert state.attributes[ATTR_INPUT_SOURCE] == "hdmi1"
-    assert state.attributes[ATTR_INPUT_SOURCE_LIST] == ["hdmi1", "hdmi2", "rgb", "vid"]
+    assert state.attributes[MediaPlayerEntityStateAttribute.INPUT_SOURCE] == "hdmi1"
+    assert state.attributes[MediaPlayerEntityCapabilityAttribute.INPUT_SOURCE_LIST] == [
+        "hdmi1",
+        "hdmi2",
+        "rgb",
+        "vid",
+    ]
 
 
 @pytest.mark.usefixtures("mock_projector_class")
@@ -132,10 +136,10 @@ async def test_power_status_update(
 @pytest.mark.parametrize(
     ("command", "value", "attribute", "expected"),
     [
-        ("vol", 12, ATTR_MEDIA_VOLUME_LEVEL, 0.6),
-        ("mute", True, ATTR_MEDIA_VOLUME_MUTED, True),
-        ("sour", "hdmi2", ATTR_INPUT_SOURCE, "hdmi2"),
-        ("sour", "hdmi", ATTR_INPUT_SOURCE, "hdmi1"),
+        ("vol", 12, MediaPlayerEntityStateAttribute.MEDIA_VOLUME_LEVEL, 0.6),
+        ("mute", True, MediaPlayerEntityStateAttribute.MEDIA_VOLUME_MUTED, True),
+        ("sour", "hdmi2", MediaPlayerEntityStateAttribute.INPUT_SOURCE, "hdmi2"),
+        ("sour", "hdmi", MediaPlayerEntityStateAttribute.INPUT_SOURCE, "hdmi1"),
     ],
 )
 async def test_update(
@@ -181,16 +185,34 @@ async def test_mute(
 ) -> None:
     """Test muting and unmuting the projector."""
     mock_projector.muted = True
-    await _call(hass, SERVICE_VOLUME_MUTE, entity_id, **{ATTR_MEDIA_VOLUME_MUTED: True})
+    await _call(
+        hass,
+        SERVICE_VOLUME_MUTE,
+        entity_id,
+        **{MediaPlayerServiceArgument.IS_VOLUME_MUTED: True},
+    )
     mock_projector.mute.assert_awaited_once()
-    assert hass.states.get(entity_id).attributes[ATTR_MEDIA_VOLUME_MUTED] is True
+    assert (
+        hass.states.get(entity_id).attributes[
+            MediaPlayerEntityStateAttribute.MEDIA_VOLUME_MUTED
+        ]
+        is True
+    )
 
     mock_projector.muted = False
     await _call(
-        hass, SERVICE_VOLUME_MUTE, entity_id, **{ATTR_MEDIA_VOLUME_MUTED: False}
+        hass,
+        SERVICE_VOLUME_MUTE,
+        entity_id,
+        **{MediaPlayerServiceArgument.IS_VOLUME_MUTED: False},
     )
     mock_projector.unmute.assert_awaited_once()
-    assert hass.states.get(entity_id).attributes[ATTR_MEDIA_VOLUME_MUTED] is False
+    assert (
+        hass.states.get(entity_id).attributes[
+            MediaPlayerEntityStateAttribute.MEDIA_VOLUME_MUTED
+        ]
+        is False
+    )
 
 
 async def test_volume(
@@ -198,32 +220,72 @@ async def test_volume(
 ) -> None:
     """Test setting the volume, and turning it up and down."""
     mock_projector.volume = 4
-    await _call(hass, SERVICE_VOLUME_SET, entity_id, **{ATTR_MEDIA_VOLUME_LEVEL: 0.2})
+    await _call(
+        hass,
+        SERVICE_VOLUME_SET,
+        entity_id,
+        **{MediaPlayerServiceArgument.VOLUME_LEVEL: 0.2},
+    )
     mock_projector.volume_level.assert_awaited_once_with(4)
-    assert hass.states.get(entity_id).attributes[ATTR_MEDIA_VOLUME_LEVEL] == 0.2
+    assert (
+        hass.states.get(entity_id).attributes[
+            MediaPlayerEntityStateAttribute.MEDIA_VOLUME_LEVEL
+        ]
+        == 0.2
+    )
 
     mock_projector.volume = 5
     await _call(hass, SERVICE_VOLUME_UP, entity_id)
     mock_projector.volume_up.assert_awaited_once()
-    assert hass.states.get(entity_id).attributes[ATTR_MEDIA_VOLUME_LEVEL] == 0.25
+    assert (
+        hass.states.get(entity_id).attributes[
+            MediaPlayerEntityStateAttribute.MEDIA_VOLUME_LEVEL
+        ]
+        == 0.25
+    )
 
     mock_projector.volume = 4
     await _call(hass, SERVICE_VOLUME_DOWN, entity_id)
     mock_projector.volume_down.assert_awaited_once()
-    assert hass.states.get(entity_id).attributes[ATTR_MEDIA_VOLUME_LEVEL] == 0.2
+    assert (
+        hass.states.get(entity_id).attributes[
+            MediaPlayerEntityStateAttribute.MEDIA_VOLUME_LEVEL
+        ]
+        == 0.2
+    )
 
 
 async def test_select_source(
     hass: HomeAssistant, entity_id: str, mock_projector: MagicMock
 ) -> None:
     """Test selecting a source, hdmi1 is the source hdmi of the projector."""
-    await _call(hass, SERVICE_SELECT_SOURCE, entity_id, **{ATTR_INPUT_SOURCE: "hdmi2"})
+    await _call(
+        hass,
+        MediaPlayerService.SELECT_SOURCE,
+        entity_id,
+        **{MediaPlayerServiceArgument.SOURCE: "hdmi2"},
+    )
     mock_projector.select_video_source.assert_awaited_with("hdmi2")
-    assert hass.states.get(entity_id).attributes[ATTR_INPUT_SOURCE] == "hdmi2"
+    assert (
+        hass.states.get(entity_id).attributes[
+            MediaPlayerEntityStateAttribute.INPUT_SOURCE
+        ]
+        == "hdmi2"
+    )
 
-    await _call(hass, SERVICE_SELECT_SOURCE, entity_id, **{ATTR_INPUT_SOURCE: "hdmi1"})
+    await _call(
+        hass,
+        MediaPlayerService.SELECT_SOURCE,
+        entity_id,
+        **{MediaPlayerServiceArgument.SOURCE: "hdmi1"},
+    )
     mock_projector.select_video_source.assert_awaited_with("hdmi")
-    assert hass.states.get(entity_id).attributes[ATTR_INPUT_SOURCE] == "hdmi1"
+    assert (
+        hass.states.get(entity_id).attributes[
+            MediaPlayerEntityStateAttribute.INPUT_SOURCE
+        ]
+        == "hdmi1"
+    )
 
 
 async def test_coordinator_update_failed(
