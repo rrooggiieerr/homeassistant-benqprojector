@@ -51,8 +51,8 @@ async def async_get_config_entry_diagnostics(
                 "threed_mode": projector.threed_mode,
                 "lamp_time": projector.lamp_time,
             },
-            # The last values the projector reported
-            "data": coordinator.data,
+            # The latest value the projector reported of every command
+            "values": projector.values,
         },
         TO_REDACT,
     )

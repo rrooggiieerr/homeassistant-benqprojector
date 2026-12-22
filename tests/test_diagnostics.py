@@ -77,4 +77,4 @@ async def test_diagnostics(
         "threed_mode": "off",
         "lamp_time": 1234,
     }
-    assert diagnostics["data"] == {"appmod": "cine"}
+    assert diagnostics["values"] == {"appmod": "cine"}
