@@ -9,9 +9,9 @@ import pytest
 from pytest_homeassistant.common import MockConfigEntry
 
 from homeassistant.components.number import (
-    ATTR_VALUE,
     DOMAIN as NUMBER_DOMAIN,
-    SERVICE_SET_VALUE,
+    NumberService,
+    NumberServiceArgument,
 )
 from homeassistant.const import ATTR_ENTITY_ID, STATE_UNAVAILABLE, Platform
 from homeassistant.core import HomeAssistant
@@ -47,8 +47,8 @@ async def entity_id(
 async def _set_value(hass: HomeAssistant, entity_id: str, value: float) -> None:
     await hass.services.async_call(
         NUMBER_DOMAIN,
-        SERVICE_SET_VALUE,
-        {ATTR_ENTITY_ID: entity_id, ATTR_VALUE: value},
+        NumberService.SET_VALUE,
+        {ATTR_ENTITY_ID: entity_id, NumberServiceArgument.VALUE: value},
         blocking=True,
     )
 
