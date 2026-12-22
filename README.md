@@ -77,7 +77,7 @@ The following projectors are known to work:
 ### Untested devices
 
 Other projectors in the L, P, T, W, and X series aren't tested, but use the same protocol according to their documentation.
-Let me know if your projector works, so I can add it to the list of tested devices.
+[Let me know](https://github.com/rrooggiieerr/homeassistant-benqprojector/issues/new?template=supported_projector.yml) if your projector works, so I can add it to the list of tested devices.
 
 ### Unsupported devices
 
@@ -104,7 +104,7 @@ The commands also work over the network port of projectors that have one.
 Connect the projector to your network and use `socket://IP_ADDRESS:8000` as the serial port.
 
 Support for projectors with a network port is experimental, because I don't own one.
-Let me know if your projector works.
+[Let me know](https://github.com/rrooggiieerr/homeassistant-benqprojector/issues/new?template=supported_projector.yml) if your projector works.
 
 ### Serial to network bridge
 
@@ -343,7 +343,7 @@ Select the serial port of the projector that you're reconfiguring, or add the ot
 Many entities are disabled by default.
 Enable them on the device page.
 Entities are only created for settings the projector model supports.
-If your projector supports a setting that has no entity, [contribute your projector model configuration](#contribute-your-projector-model-configuration).
+If your projector supports a setting that has no entity, [contribute your projector model configuration](#contribute-your-projector-model).
 
 ### The entities are unavailable
 
@@ -378,9 +378,13 @@ If you no longer need the integration, also remove its files after you've delete
 Are you enjoying this Home Assistant integration?
 There are several ways you can contribute to the project, help other users, or support my work.
 
-### Contribute your projector model configuration
+### Contribute your projector model
 
-You can improve the support for your BenQ projector model by contributing its configuration to the [BenQ projector library](https://github.com/rrooggiieerr/benqprojector.py).
+Is your BenQ projector supported by this Home Assistant integration but not yet listed under [Tested devices](#tested-devices)?
+[Report your supported projector](https://github.com/rrooggiieerr/homeassistant-benqprojector/issues/new?template=supported_projector.yml) so I can improve the overview of supported projectors.
+
+Is your BenQ projector model not fully supported yet?
+You can help by contributing its configuration to the [BenQ projector library](https://github.com/rrooggiieerr/benqprojector.py).
 See [Detecting your projector capabilities](https://github.com/rrooggiieerr/benqprojector.py#detecting-your-projector-capabilities) for how to do this.
 
 ### Contribute a translation

@@ -1,0 +1,132 @@
+name: Report a supported projector
+description: Let me know which BenQ projector works with the integration
+title: "Supported projector: "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for letting me know that your BenQ projector works with this integration. It will be added to the [Tested devices](https://github.com/rrooggiieerr/homeassistant-benqprojector#tested-devices) in the README. If something doesn't work, report an issue instead.
+
+        To improve the support for your projector model, you can also [contribute its configuration](https://github.com/rrooggiieerr/homeassistant-benqprojector#contribute-your-projector-model) to the BenQ projector library.
+
+  - type: markdown
+    attributes:
+      value: |
+        ## Projector
+  - type: input
+    id: projector_model
+    validations:
+      required: true
+    attributes:
+      label: Which BenQ projector are you using?
+      placeholder: W1110
+  - type: dropdown
+    id: connection
+    validations:
+      required: true
+    attributes:
+      label: How is the projector connected?
+      options:
+        - USB to serial adapter
+        - Network port of the projector
+        - Serial to network bridge
+        - Other
+  - type: input
+    id: baud_rate
+    validations:
+      required: false
+    attributes:
+      label: Which baud rate is configured in the menu of the projector?
+      description: For a serial connection.
+      placeholder: "115200"
+  - type: dropdown
+    id: power_status
+    validations:
+      required: false
+    attributes:
+      label: Can the projector be added while it's off?
+      options:
+        - "Yes"
+        - "No"
+        - I don't know
+  - type: input
+    id: mac_address
+    validations:
+      required: false
+    attributes:
+      label: What are the first 6 characters of the MAC address?
+      description: >-
+        For projectors with a network port. This helps to find out which MAC
+        address ranges BenQ projectors use, to make discovery possible. It's
+        also included in the diagnostics.
+      placeholder: "00:11:22"
+
+  - type: markdown
+    attributes:
+      value: |
+        ## Environment
+  - type: input
+    id: integration_version
+    validations:
+      required: false
+    attributes:
+      label: Which version of the BenQ Projector integration are you using?
+      description: |
+        Go to [**Settings** > **Devices & services** > **BenQ Projector**](https://my.home-assistant.io/redirect/integration/?domain=benqprojector).
+
+        [![Open your Home Assistant instance and show the BenQ Projector integration.](https://my.home-assistant.io/badges/integration.svg)](https://my.home-assistant.io/redirect/integration/?domain=benqprojector)
+  - type: input
+    id: core_version
+    validations:
+      required: false
+    attributes:
+      label: Which version of Home Assistant are you using?
+      description: |
+        Go to [**Settings** > **About**](https://my.home-assistant.io/redirect/info/).
+
+        [![Open your Home Assistant instance and show your Home Assistant version information.](https://my.home-assistant.io/badges/info.svg)](https://my.home-assistant.io/redirect/info/)
+      placeholder: "2026.12.0"
+  - type: dropdown
+    id: installation_type
+    validations:
+      required: false
+    attributes:
+      label: What type of installation are you running?
+      description: |
+        Go to [**Settings** > **System** > **Repairs** > three dots menu > **System information**](https://my.home-assistant.io/redirect/system_health/).
+
+        [![Open your Home Assistant instance and show the system information.](https://my.home-assistant.io/badges/system_health.svg)](https://my.home-assistant.io/redirect/system_health/)
+      options:
+        - Home Assistant OS
+        - Home Assistant Container
+        - Home Assistant Supervised
+        - Home Assistant Core
+
+  - type: textarea
+    id: additional_information
+    validations:
+      required: false
+    attributes:
+      label: Additional information
+      description: >-
+        Anything else about how the projector works with the integration, like
+        entities that are missing or settings that work differently.
+
+  - type: checkboxes
+    id: donation
+    attributes:
+      label: Supporting this project
+      options:
+        - label: >-
+            I understand that a lot of time and effort goes into developing
+            and maintaining this integration, and I'll consider supporting its
+            continued development by
+            [sponsoring on GitHub](https://github.com/sponsors/rrooggiieerr) or
+            [buying a coffee ☕️](https://www.buymeacoffee.com/rrooggiieerr).
+  - type: markdown
+    attributes:
+      value: |
+        [![GitHub Sponsors](https://img.shields.io/badge/sponsor-30363D?style=for-the-badge&logo=GitHub-Sponsors&logoColor=%23EA4AAA)](https://github.com/sponsors/rrooggiieerr) [![BuyMeCoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/rrooggiieerr)
+
+        For other ways to contribute, see [Contributing and supporting this project](https://github.com/rrooggiieerr/homeassistant-benqprojector#contributing-and-supporting-this-project).

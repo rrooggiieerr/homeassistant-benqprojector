@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Troubleshooting
+    url: https://github.com/rrooggiieerr/homeassistant-benqprojector#troubleshooting
+    about: Check the troubleshooting steps in the README before reporting an issue.
+  - name: Home Assistant Community Forum
+    url: https://community.home-assistant.io/
+    about: Ask questions about using Home Assistant and this integration.
+  - name: Book a Home Assistant Q&A session
+    url: https://buymeacoffee.com/rrooggiieerr/e/447353
+    about: Get one-on-one help with your Home Assistant setup.

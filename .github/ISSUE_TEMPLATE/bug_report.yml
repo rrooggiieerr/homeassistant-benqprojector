@@ -1,0 +1,222 @@
+name: Report an issue with the BenQ Projector Home Assistant integration
+description: Report an issue with the BenQ Projector Home Assistant integration
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report an issue. The more of the information below you provide, the faster the issue can be solved.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you start
+      options:
+        - label: >-
+            I searched the [existing issues](https://github.com/rrooggiieerr/homeassistant-benqprojector/issues?q=is%3Aissue)
+            and this issue isn't reported yet.
+          required: true
+        - label: >-
+            I read the [Troubleshooting](https://github.com/rrooggiieerr/homeassistant-benqprojector#troubleshooting)
+            and [Known limitations](https://github.com/rrooggiieerr/homeassistant-benqprojector#known-limitations)
+            sections of the README.
+          required: true
+  - type: textarea
+    id: problem
+    validations:
+      required: true
+    attributes:
+      label: The problem
+      description: >-
+        Describe what you were trying to do, what you expected to happen,
+        and what happened instead.
+  - type: textarea
+    id: reproduce
+    validations:
+      required: false
+    attributes:
+      label: Steps to reproduce
+      description: >-
+        If the problem can be reproduced, list the steps to do so.
+      placeholder: |
+        1. Go to ...
+        2. Select ...
+        3. See ...
+  - type: input
+    id: entities
+    validations:
+      required: false
+    attributes:
+      label: Affected entities
+      description: >-
+        If the problem is with specific entities, list their entity IDs.
+      placeholder: media_player.benq_w1110, select.benq_w1110_picture_mode
+
+  - type: markdown
+    attributes:
+      value: |
+        ## Projector
+  - type: input
+    id: projector_model
+    validations:
+      required: true
+    attributes:
+      label: Which BenQ projector are you using?
+      placeholder: W1110
+  - type: dropdown
+    id: connection
+    validations:
+      required: true
+    attributes:
+      label: How is the projector connected?
+      options:
+        - USB to serial adapter
+        - Network port of the projector
+        - Serial to network bridge
+        - Other
+  - type: input
+    id: baud_rate
+    validations:
+      required: false
+    attributes:
+      label: Which baud rate is configured in the menu of the projector?
+      description: For a serial connection.
+      placeholder: "115200"
+  - type: dropdown
+    id: power_status
+    validations:
+      required: true
+    attributes:
+      label: Was the projector on when you added it?
+      description: >-
+        Some projectors can't be detected while they're off.
+      options:
+        - "Yes"
+        - "No"
+        - The projector can't be added
+  - type: input
+    id: mac_address
+    validations:
+      required: false
+    attributes:
+      label: What are the first 6 characters of the MAC address?
+      description: >-
+        For projectors with a network port. This helps to find out which MAC
+        address ranges BenQ projectors use, to make discovery possible. It's
+        also included in the diagnostics.
+      placeholder: "00:11:22"
+
+  - type: markdown
+    attributes:
+      value: |
+        ## Environment
+  - type: input
+    id: integration_version
+    validations:
+      required: true
+    attributes:
+      label: What version of the BenQ Projector integration has the issue?
+      description: |
+        Go to [**Settings** > **Devices & services** > **BenQ Projector**](https://my.home-assistant.io/redirect/integration/?domain=benqprojector).
+
+        [![Open your Home Assistant instance and show the BenQ Projector integration.](https://my.home-assistant.io/badges/integration.svg)](https://my.home-assistant.io/redirect/integration/?domain=benqprojector)
+  - type: input
+    id: integration_last_working
+    validations:
+      required: false
+    attributes:
+      label: What was the last working version of the BenQ Projector integration?
+      description: If you know it. Otherwise, leave it blank.
+  - type: input
+    id: core_version
+    validations:
+      required: true
+    attributes:
+      label: What version of Home Assistant has the issue?
+      description: |
+        Go to [**Settings** > **About**](https://my.home-assistant.io/redirect/info/).
+
+        [![Open your Home Assistant instance and show your Home Assistant version information.](https://my.home-assistant.io/badges/info.svg)](https://my.home-assistant.io/redirect/info/)
+      placeholder: "2026.12.0"
+  - type: input
+    id: core_last_working
+    validations:
+      required: false
+    attributes:
+      label: What was the last working version of Home Assistant?
+      description: If you know it. Otherwise, leave it blank.
+  - type: dropdown
+    id: installation_type
+    validations:
+      required: true
+    attributes:
+      label: What type of installation are you running?
+      description: |
+        Go to [**Settings** > **System** > **Repairs** > three dots menu > **System information**](https://my.home-assistant.io/redirect/system_health/).
+
+        [![Open your Home Assistant instance and show the system information.](https://my.home-assistant.io/badges/system_health.svg)](https://my.home-assistant.io/redirect/system_health/)
+      options:
+        - Home Assistant OS
+        - Home Assistant Container
+        - Home Assistant Supervised
+        - Home Assistant Core
+
+  - type: markdown
+    attributes:
+      value: |
+        ## Details
+  - type: textarea
+    id: diagnostics
+    validations:
+      required: false
+    attributes:
+      label: Diagnostics
+      description: |
+        Go to [**Settings** > **Devices & services** > **BenQ Projector**](https://my.home-assistant.io/redirect/integration/?domain=benqprojector). Next to the entry of your projector, select the three dots menu and select **Download diagnostics**. Drag the file into this field.
+
+        The diagnostics contain the settings of your projector. Part of the MAC address is redacted.
+      placeholder: Drag the diagnostics file here.
+  - type: textarea
+    id: debug_log
+    validations:
+      required: false
+    attributes:
+      label: Debug log
+      description: |
+        Go to [**Settings** > **Devices & services** > **BenQ Projector**](https://my.home-assistant.io/redirect/integration/?domain=benqprojector) and select **Enable debug logging**. Reproduce the problem, then select **Disable debug logging**. The log file is downloaded. Drag the file into this field.
+
+        If the projector can't be added, add the following to your `configuration.yaml`, restart Home Assistant, reproduce the problem, and attach the `home-assistant.log` file:
+
+        ```yaml
+        logger:
+          logs:
+            custom_components.benqprojector: debug
+            benqprojector: debug
+        ```
+      placeholder: Drag the debug log file here.
+  - type: textarea
+    id: additional_information
+    validations:
+      required: false
+    attributes:
+      label: Additional information
+      description: >-
+        Anything else that could help, like screenshots or changes to your
+        setup around the time the problem started.
+
+  - type: checkboxes
+    id: donation
+    attributes:
+      label: Supporting this project
+      options:
+        - label: >-
+            I understand that a lot of time and effort goes into developing
+            and maintaining this integration, and I'll consider supporting its
+            continued development by
+            [sponsoring on GitHub](https://github.com/sponsors/rrooggiieerr) or
+            [buying a coffee ☕️](https://www.buymeacoffee.com/rrooggiieerr).
+  - type: markdown
+    attributes:
+      value: |
+        [![GitHub Sponsors](https://img.shields.io/badge/sponsor-30363D?style=for-the-badge&logo=GitHub-Sponsors&logoColor=%23EA4AAA)](https://github.com/sponsors/rrooggiieerr) [![BuyMeCoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/rrooggiieerr)
+
+        For other ways to contribute, see [Contributing and supporting this project](https://github.com/rrooggiieerr/homeassistant-benqprojector#contributing-and-supporting-this-project).
