@@ -88,8 +88,9 @@ async def test_options_reload(
     """Test changing the options reloads the entry with the new polling interval."""
     await setup_integration(hass, mock_config_entry)
 
-    hass.config_entries.async_update_entry(
-        mock_config_entry, options={CONF_INTERVAL: 10}
+    result = await hass.config_entries.options.async_init(mock_config_entry.entry_id)
+    await hass.config_entries.options.async_configure(
+        result["flow_id"], {CONF_INTERVAL: 10}
     )
     await hass.async_block_till_done()
 

@@ -11,6 +11,7 @@ from homeassistant.config_entries import (
     ConfigFlow,
     ConfigFlowResult,
     OptionsFlow,
+    OptionsFlowWithReload,
 )
 from homeassistant.const import CONF_HOST, CONF_MAC, CONF_PORT, CONF_TYPE, UnitOfTime
 from homeassistant.core import callback
@@ -204,7 +205,7 @@ class BenQProjectorConfigFlow(ConfigFlow, domain=DOMAIN):
         return BenQProjectorOptionsFlowHandler()
 
 
-class BenQProjectorOptionsFlowHandler(OptionsFlow):
+class BenQProjectorOptionsFlowHandler(OptionsFlowWithReload):
     """Handle BenQ Projector options."""
 
     _OPTIONS_SCHEMA = probatio.Schema(
