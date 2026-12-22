@@ -2,6 +2,7 @@
 
 from unittest.mock import MagicMock, patch
 
+from benqprojector import BenQProjector
 from benqprojector.benqclasses import BenQPromptTimeoutError
 from benqprojector.benqconnection import BenQConnectionError
 import pytest
@@ -20,7 +21,15 @@ from homeassistant.const import CONF_HOST, CONF_MAC, CONF_PORT, CONF_TYPE, Platf
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers import device_registry as dr, entity_registry as er
 
-from . import BAUD_RATE, HOST, MAC_ADDRESS, MODEL, SERIAL_PORT, setup_integration
+from . import (
+    BAUD_RATE,
+    HOST,
+    MAC_ADDRESS,
+    MODEL,
+    SERIAL_PORT,
+    push_update,
+    setup_integration,
+)
 
 
 @pytest.mark.usefixtures("mock_no_platforms")
@@ -384,3 +393,23 @@ async def test_coordinator(
     remove = coordinator.async_add_listener(lambda: None, "ltim")
     mock_projector.add_listener.assert_called_with(command="ltim")
     remove()
+
+
+@pytest.mark.usefixtures("mock_projector_class", "mock_no_platforms")
+async def test_log_when_unavailable(
+    hass: HomeAssistant,
+    mock_config_entry: MockConfigEntry,
+    mock_projector: MagicMock,
+    caplog: pytest.LogCaptureFixture,
+) -> None:
+    """Test it's logged once when the projector can't be reached and once when it's back."""
+    caplog.set_level("INFO", logger="custom_components.benqprojector")
+    await setup_integration(hass, mock_config_entry)
+
+    await push_update(hass, mock_projector, "pow", BenQProjector.POWERSTATUS_UNKNOWN)
+    await push_update(hass, mock_projector, "pow", BenQProjector.POWERSTATUS_UNKNOWN)
+    assert caplog.text.count("is unavailable") == 1
+
+    await push_update(hass, mock_projector, "pow", BenQProjector.POWERSTATUS_ON)
+    await push_update(hass, mock_projector, "pow", BenQProjector.POWERSTATUS_OFF)
+    assert caplog.text.count("is available again") == 1

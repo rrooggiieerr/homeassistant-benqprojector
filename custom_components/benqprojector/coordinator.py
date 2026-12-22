@@ -37,6 +37,9 @@ class BenQProjectorCoordinator(DataUpdateCoordinator[dict[str, Any]]):
         self.projector = projector
         self.projector.add_listener(self._listener)
 
+        # To log once when the projector can't be reached and once when it's back
+        self._reachable = True
+
         self.model = self.projector.model
 
         # The MAC address if the projector reports it, else the config entry
@@ -77,6 +80,23 @@ class BenQProjectorCoordinator(DataUpdateCoordinator[dict[str, Any]]):
 
     @callback
     def _listener(self, command: str, data: Any) -> None:
+        if command == "pow":
+            if data == BenQProjector.POWERSTATUS_UNKNOWN:
+                if self._reachable:
+                    _LOGGER.info(
+                        "BenQ %s on %s is unavailable",
+                        self.model,
+                        self.projector.connection,
+                    )
+                    self._reachable = False
+            elif not self._reachable:
+                _LOGGER.info(
+                    "BenQ %s on %s is available again",
+                    self.model,
+                    self.projector.connection,
+                )
+                self._reachable = True
+
         self.async_set_updated_data({command: data})
 
     # async def async_connect(self):
