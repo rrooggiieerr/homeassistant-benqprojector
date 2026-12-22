@@ -13,6 +13,7 @@ from homeassistant.components.media_player import (
     DOMAIN as MEDIA_PLAYER_DOMAIN,
     MediaPlayerDeviceClass,
     MediaPlayerEntityCapabilityAttribute,
+    MediaPlayerEntityFeature,
     MediaPlayerEntityStateAttribute,
     MediaPlayerService,
     MediaPlayerServiceArgument,
@@ -20,6 +21,7 @@ from homeassistant.components.media_player import (
 from homeassistant.const import (
     ATTR_DEVICE_CLASS,
     ATTR_ENTITY_ID,
+    ATTR_SUPPORTED_FEATURES,
     SERVICE_TURN_OFF,
     SERVICE_TURN_ON,
     SERVICE_VOLUME_DOWN,
@@ -82,6 +84,45 @@ async def test_on(hass: HomeAssistant, entity_id: str) -> None:
         "rgb",
         "vid",
     ]
+
+
+@pytest.mark.usefixtures("mock_projector_class")
+@pytest.mark.parametrize(
+    ("commands", "volume_features"),
+    [
+        (
+            {"vol", "mute"},
+            MediaPlayerEntityFeature.VOLUME_SET
+            | MediaPlayerEntityFeature.VOLUME_STEP
+            | MediaPlayerEntityFeature.VOLUME_MUTE,
+        ),
+        (
+            {"vol"},
+            MediaPlayerEntityFeature.VOLUME_SET | MediaPlayerEntityFeature.VOLUME_STEP,
+        ),
+        ({"mute"}, MediaPlayerEntityFeature.VOLUME_MUTE),
+        (set(), MediaPlayerEntityFeature(0)),
+    ],
+    ids=["volume_and_mute", "volume", "mute", "no_speaker"],
+)
+async def test_supported_features(
+    hass: HomeAssistant,
+    mock_config_entry: MockConfigEntry,
+    mock_projector: MagicMock,
+    commands: set[str],
+    volume_features: MediaPlayerEntityFeature,
+) -> None:
+    """Test the volume controls are only offered when the projector supports them."""
+    mock_projector.supports_command.side_effect = lambda command: command in commands
+    await setup_integration(hass, mock_config_entry)
+    entity_id = get_entity_id(hass, MEDIA_PLAYER_DOMAIN, mock_config_entry, "projector")
+
+    assert hass.states.get(entity_id).attributes[ATTR_SUPPORTED_FEATURES] == (
+        MediaPlayerEntityFeature.TURN_ON
+        | MediaPlayerEntityFeature.TURN_OFF
+        | MediaPlayerEntityFeature.SELECT_SOURCE
+        | volume_features
+    )
 
 
 @pytest.mark.usefixtures("mock_projector_class")
