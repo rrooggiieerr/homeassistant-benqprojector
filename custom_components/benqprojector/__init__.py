@@ -7,6 +7,8 @@ from typing import Any
 import probatio
 
 from benqprojector import BenQProjectorSerial
+from benqprojector.benqclasses import BenQProjectorError
+from benqprojector.benqconnection import BenQConnectionError
 from homeassistant.config_entries import ConfigEntry, ConfigEntryState
 from homeassistant.const import (
     CONF_DEVICE_ID,
@@ -187,9 +189,17 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
 
     await er.async_migrate_entries(hass, entry.entry_id, _async_migrate_entity_entry)
 
-    # Open the connection.
-    if not await projector.connect(interval=interval):
-        raise ConfigEntryNotReady(f"Unable to connect to device {projector.unique_id}")
+    # Open the connection. A serial to network bridge can accept only one client, so the
+    # connection is closed again when the setup doesn't complete, else Home Assistant can't
+    # connect when it retries.
+    try:
+        connected = await projector.connect(interval=interval)
+    except (BenQProjectorError, BenQConnectionError) as ex:
+        await projector.disconnect()
+        raise ConfigEntryNotReady(f"Unable to connect to device {serial_port}") from ex
+    if not connected:
+        await projector.disconnect()
+        raise ConfigEntryNotReady(f"Unable to connect to device {serial_port}")
 
     _LOGGER.info("Device %s is available", projector.unique_id)
 
@@ -232,7 +242,11 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
 
     entry.runtime_data = coordinator
 
-    await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)
+    try:
+        await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)
+    except Exception:
+        await projector.disconnect()
+        raise
 
     return True
 

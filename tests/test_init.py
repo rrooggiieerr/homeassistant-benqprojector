@@ -1,7 +1,9 @@
 """Tests for the BenQ Projector config entry setup and migration."""
 
-from unittest.mock import MagicMock
+from unittest.mock import MagicMock, patch
 
+from benqprojector.benqclasses import BenQPromptTimeoutError
+from benqprojector.benqconnection import BenQConnectionError
 import pytest
 from pytest_homeassistant.common import MockConfigEntry
 
@@ -44,17 +46,54 @@ async def test_setup_and_unload(
 
 
 @pytest.mark.usefixtures("mock_projector_class", "mock_no_platforms")
+@pytest.mark.parametrize(
+    ("connected", "side_effect"),
+    [
+        (False, None),
+        (True, BenQPromptTimeoutError()),
+        (True, BenQConnectionError("Connection refused")),
+    ],
+)
 async def test_setup_not_ready(
-    hass: HomeAssistant, mock_config_entry: MockConfigEntry, mock_projector: MagicMock
+    hass: HomeAssistant,
+    mock_config_entry: MockConfigEntry,
+    mock_projector: MagicMock,
+    connected: bool,
+    side_effect: Exception | None,
 ) -> None:
-    """Test the setup is retried when the projector can't be reached."""
-    mock_projector.connect.return_value = False
+    """Test the setup is retried and the connection closed when the projector can't be reached.
+
+    A serial to network bridge can accept only one client, so the retry fails while the
+    connection is still open.
+    """
+    mock_projector.connect.return_value = connected
+    mock_projector.connect.side_effect = side_effect
     mock_config_entry.add_to_hass(hass)
 
     await hass.config_entries.async_setup(mock_config_entry.entry_id)
     await hass.async_block_till_done()
 
     assert mock_config_entry.state is ConfigEntryState.SETUP_RETRY
+    mock_projector.disconnect.assert_awaited_once()
+
+
+@pytest.mark.usefixtures("mock_projector_class")
+async def test_setup_platforms_fail(
+    hass: HomeAssistant, mock_config_entry: MockConfigEntry, mock_projector: MagicMock
+) -> None:
+    """Test the connection is closed when the platforms fail to set up."""
+    mock_config_entry.add_to_hass(hass)
+
+    with patch.object(
+        hass.config_entries,
+        "async_forward_entry_setups",
+        side_effect=RuntimeError("Boom"),
+    ):
+        await hass.config_entries.async_setup(mock_config_entry.entry_id)
+        await hass.async_block_till_done()
+
+    assert mock_config_entry.state is ConfigEntryState.SETUP_ERROR
+    mock_projector.disconnect.assert_awaited_once()
 
 
 @pytest.mark.usefixtures("mock_no_platforms")
