@@ -1,1 +1,1 @@
-benqprojector==0.2.0rc3
+benqprojector==0.2.0rc4
