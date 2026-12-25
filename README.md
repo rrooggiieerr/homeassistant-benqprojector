@@ -348,7 +348,8 @@ If your projector supports a setting that has no entity, [contribute your projec
 ### The entities are unavailable
 
 Most entities are only available while the projector is on.
-If the media player is unavailable too, the projector can't be reached, for example because it's disconnected from the mains or the cable is loose.
+While the projector is warming up or cooling down the media player is unavailable too, because the projector can't be controlled then.
+If the media player stays unavailable, the projector can't be reached, for example because it's disconnected from the mains or the cable is loose.
 The entities are available again as soon as the projector can be reached.
 
 ### Reporting an issue

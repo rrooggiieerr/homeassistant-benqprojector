@@ -119,7 +119,10 @@ class BenQProjectorMediaPlayer(BenQEntity, MediaPlayerEntity):
                 self.coordinator.video_source
             )
 
-            self._attr_available = True
+            # The projector can't be controlled while it's warming up
+            self._attr_available = (
+                self.coordinator.power_status == BenQProjector.POWERSTATUS_ON
+            )
         elif self.coordinator.power_status == BenQProjector.POWERSTATUS_POWERINGOFF:
             self._attr_state = MediaPlayerState.OFF
             self._attr_available = False
@@ -139,7 +142,10 @@ class BenQProjectorMediaPlayer(BenQEntity, MediaPlayerEntity):
             BenQProjector.POWERSTATUS_ON,
         ]:
             self._attr_state = MediaPlayerState.ON
-            self._attr_available = True
+            # The projector can't be controlled while it's warming up
+            self._attr_available = (
+                self.coordinator.power_status == BenQProjector.POWERSTATUS_ON
+            )
         elif self.coordinator.power_status == BenQProjector.POWERSTATUS_POWERINGOFF:
             self._attr_state = MediaPlayerState.OFF
             self._attr_available = False
@@ -166,6 +172,10 @@ class BenQProjectorMediaPlayer(BenQEntity, MediaPlayerEntity):
         """Turn projector on."""
         if success := await self.coordinator.async_turn_on():
             self._attr_state = MediaPlayerState.ON
+            # Turning on also succeeds when the projector is already on
+            self._attr_available = (
+                self.coordinator.power_status == BenQProjector.POWERSTATUS_ON
+            )
         return success
 
     @handle_benq_action_errors("turn_off_failed")

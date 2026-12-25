@@ -132,7 +132,7 @@ async def test_supported_features(
         (BenQProjector.POWERSTATUS_OFF, STATE_OFF),
         (BenQProjector.POWERSTATUS_POWERINGOFF, STATE_UNAVAILABLE),
         (BenQProjector.POWERSTATUS_UNKNOWN, STATE_UNAVAILABLE),
-        (BenQProjector.POWERSTATUS_POWERINGON, STATE_ON),
+        (BenQProjector.POWERSTATUS_POWERINGON, STATE_UNAVAILABLE),
     ],
 )
 async def test_initial_power_status(
@@ -158,7 +158,7 @@ async def test_initial_power_status(
         (BenQProjector.POWERSTATUS_OFF, STATE_OFF),
         (BenQProjector.POWERSTATUS_POWERINGOFF, STATE_UNAVAILABLE),
         (BenQProjector.POWERSTATUS_UNKNOWN, STATE_UNAVAILABLE),
-        (BenQProjector.POWERSTATUS_POWERINGON, STATE_ON),
+        (BenQProjector.POWERSTATUS_POWERINGON, STATE_UNAVAILABLE),
         (BenQProjector.POWERSTATUS_ON, STATE_ON),
     ],
 )
@@ -214,14 +214,36 @@ async def test_turn_off(
 async def test_turn_on(
     hass: HomeAssistant, mock_config_entry: MockConfigEntry, mock_projector: MagicMock
 ) -> None:
-    """Test turning the projector on."""
+    """Test turning the projector on, it's unavailable until it has warmed up."""
+
+    async def turn_on() -> bool:
+        mock_projector.power_status = BenQProjector.POWERSTATUS_POWERINGON
+        return True
+
     mock_projector.power_status = BenQProjector.POWERSTATUS_OFF
+    mock_projector.turn_on.side_effect = turn_on
     await setup_integration(hass, mock_config_entry)
     entity_id = get_entity_id(hass, MEDIA_PLAYER_DOMAIN, mock_config_entry, "projector")
 
     await _call(hass, SERVICE_TURN_ON, entity_id)
 
     mock_projector.turn_on.assert_awaited_once()
+    assert hass.states.get(entity_id).state == STATE_UNAVAILABLE
+
+    mock_projector.power_status = BenQProjector.POWERSTATUS_ON
+    await push_update(hass, mock_projector, "pow", BenQProjector.POWERSTATUS_ON)
+
+    assert hass.states.get(entity_id).state == STATE_ON
+
+
+async def test_turn_on_when_on(
+    hass: HomeAssistant, entity_id: str, mock_projector: MagicMock
+) -> None:
+    """Test the media player stays available when the projector is already on."""
+    await _call(hass, SERVICE_TURN_ON, entity_id)
+
+    mock_projector.turn_on.assert_awaited_once()
+    assert hass.states.get(entity_id).state == STATE_ON
 
 
 async def test_mute(

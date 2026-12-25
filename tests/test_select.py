@@ -134,6 +134,7 @@ async def test_update(
     [
         (BenQProjector.POWERSTATUS_ON, "cine"),
         (BenQProjector.POWERSTATUS_OFF, STATE_UNAVAILABLE),
+        (BenQProjector.POWERSTATUS_POWERINGON, STATE_UNAVAILABLE),
     ],
 )
 async def test_other_update(
