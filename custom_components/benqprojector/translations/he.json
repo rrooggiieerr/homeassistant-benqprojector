@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "נורית LED",
-                "state": {
-                    "off": "כבוי",
-                    "on": "מופעל"
-                }
-            },
             "ltim": {
                 "name": "זמן נורה"
             },

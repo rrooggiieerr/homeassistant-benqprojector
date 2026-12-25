@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "Táscaire LED",
-                "state": {
-                    "off": "As",
-                    "on": "Ar siúl"
-                }
-            },
             "ltim": {
                 "name": "Am lampa"
             },

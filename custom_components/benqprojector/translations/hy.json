@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "LED ցուցիչ",
-                "state": {
-                    "off": "Անջատված",
-                    "on": "Միացված"
-                }
-            },
             "ltim": {
                 "name": "Լամպի ժամանակ"
             },

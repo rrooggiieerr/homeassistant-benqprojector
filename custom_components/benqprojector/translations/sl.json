@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "LED-indikator",
-                "state": {
-                    "off": "Izklopljeno",
-                    "on": "Vklopljeno"
-                }
-            },
             "ltim": {
                 "name": "Čas žarnice"
             },

@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "LED adierazlea",
-                "state": {
-                    "off": "Itzalita",
-                    "on": "Piztuta"
-                }
-            },
             "ltim": {
                 "name": "Lanpararen denbora"
             },

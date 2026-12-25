@@ -145,14 +145,21 @@ async def test_telemetry(
     entity_registry: er.EntityRegistry,
 ) -> None:
     """Only subscribed telemetry is read, and zero is a valid fan speed."""
-    mock_projector.telemetry_commands = {"fan1", "tmp1", "led"}
-    mock_projector.values["fan1"] = 0
+    mock_projector.supports_command.side_effect = lambda key: (
+        key in {"fan1", "tmp1", "menu"}
+    )
+    mock_projector.values["fan1"] = "0"
     await setup_integration(hass, mock_config_entry)
 
     fan = get_entity_id(hass, SENSOR_DOMAIN, mock_config_entry, "fan1")
     temperature = get_entity_id(hass, SENSOR_DOMAIN, mock_config_entry, "tmp1")
-    led = get_entity_id(hass, SENSOR_DOMAIN, mock_config_entry, "led")
-    assert entity_registry.async_get(led).disabled
+    menu = get_entity_id(hass, SENSOR_DOMAIN, mock_config_entry, "menu")
+    assert entity_registry.async_get(menu).disabled
+    mock_projector.add_listener.assert_any_call(command="fan1")
+    assert all(
+        call.kwargs.get("command") != "menu"
+        for call in mock_projector.add_listener.call_args_list
+    )
     assert float(hass.states.get(fan).state) == 0
     assert (
         hass.states.get(fan).attributes["unit_of_measurement"] == REVOLUTIONS_PER_MINUTE
@@ -164,11 +171,12 @@ async def test_telemetry(
         hass.states.get(temperature).attributes["unit_of_measurement"]
         == UnitOfTemperature.CELSIUS
     )
-    await push_update(hass, mock_projector, "fan1", 1507)
+    await push_update(hass, mock_projector, "fan1", "1507")
     assert float(hass.states.get(fan).state) == 1507
-    await push_update(hass, mock_projector, "fan1", None)
-    assert hass.states.get(fan).state == STATE_UNAVAILABLE
+    await push_update(hass, mock_projector, "fan1", "invalid")
+    assert float(hass.states.get(fan).state) == 1507
     assert float(hass.states.get(temperature).state) == 32.1
     mock_projector.power_status = mock_projector.POWERSTATUS_OFF
     await push_update(hass, mock_projector, "pow", mock_projector.power_status)
+    assert hass.states.get(fan).state == STATE_UNAVAILABLE
     assert hass.states.get(temperature).state == STATE_UNAVAILABLE

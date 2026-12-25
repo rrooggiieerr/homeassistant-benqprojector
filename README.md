@@ -208,11 +208,11 @@ On the W4000i and HT4550i, the projector library reports three fan speeds and
 the internal temperature at the configured polling interval. For faster fan
 readings, set the interval to 1 second in the integration options. This also
 affects the other regularly polled settings. The library reads the system, MCU,
-LAN, scaler and formatter firmware versions at most once a minute.
+LAN, scaler and formatter firmware versions once each time the projector turns on.
 
-Enable the optional sensors on the device page to see the LED and menu status,
+Enable the optional sensors on the device page to see the menu status,
 custom light level, tint, flesh tone, gamma and calibration values for the
-selected primary color. The library reads these at most once a minute.
+selected primary color. The library only polls settings with active listeners.
 
 ## Actions
 

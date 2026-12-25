@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "LED-yndikator",
-                "state": {
-                    "off": "Út",
-                    "on": "Oan"
-                }
-            },
             "ltim": {
                 "name": "Lamptiid"
             },

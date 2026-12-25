@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "LED സൂചകം",
-                "state": {
-                    "off": "ഓഫ്",
-                    "on": "ഓൺ"
-                }
-            },
             "ltim": {
                 "name": "ലാമ്പ് സമയം"
             },

@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "LED-Aazeig",
-                "state": {
-                    "off": "Uus",
-                    "on": "Anne"
-                }
-            },
             "ltim": {
                 "name": "Lampebetriebsziit"
             },

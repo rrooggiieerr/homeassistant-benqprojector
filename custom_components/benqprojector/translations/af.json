@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "LED-aanwyser",
-                "state": {
-                    "off": "Af",
-                    "on": "Aan"
-                }
-            },
             "ltim": {
                 "name": "Lamptyd"
             },

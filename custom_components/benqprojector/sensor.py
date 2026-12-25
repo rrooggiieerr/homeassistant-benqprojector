@@ -70,7 +70,7 @@ TELEMETRY_SENSORS = (
             options=["off", "on"],
             entity_registry_enabled_default=False,
         )
-        for key in ("led", "menu", "sourmenu")
+        for key in ("menu", "sourmenu")
     ),
     *(
         SensorEntityDescription(
@@ -149,7 +149,7 @@ async def async_setup_entry(
     entities.extend(
         BenQTelemetrySensor(coordinator, config_entry.entry_id, description)
         for description in TELEMETRY_SENSORS
-        if description.key in coordinator.telemetry_commands
+        if coordinator.supports_command(description.key)
     )
     async_add_entities(entities)
 
@@ -161,22 +161,33 @@ class BenQTelemetrySensor(BenQEntity, SensorEntity):
         """Pick up a reading that arrived during platform setup."""
         await super().async_added_to_hass()
         if self.coordinator.power_status == BenQProjector.POWERSTATUS_ON:
-            self._attr_native_value = self.coordinator.projector.values.get(
-                self.entity_description.key
+            self._set_reading(
+                self.coordinator.projector.values.get(self.entity_description.key)
             )
-            self._attr_available = self._attr_native_value is not None
+
+    def _set_reading(self, value: str | float | None) -> None:
+        """Validate numeric readings before publishing them to Home Assistant."""
+        if value is not None and self.entity_description.native_unit_of_measurement in (
+            REVOLUTIONS_PER_MINUTE,
+            PERCENTAGE,
+        ):
+            try:
+                value = int(value)
+            except ValueError:
+                return
+        self._attr_native_value = value
+        self._attr_available = value is not None
 
     @callback
     def _handle_coordinator_update(self) -> None:
         """Discard stale readings when the projector leaves normal operation."""
         key = self.entity_description.key
         if self.coordinator.power_status != BenQProjector.POWERSTATUS_ON:
-            self._attr_native_value = None
+            self._set_reading(None)
         elif key in self.coordinator.data:
-            self._attr_native_value = self.coordinator.data[key]
+            self._set_reading(self.coordinator.data[key])
         else:
             return
-        self._attr_available = self._attr_native_value is not None
         self.async_write_ha_state()
 
 

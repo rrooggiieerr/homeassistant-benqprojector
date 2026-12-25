@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "LED indikator",
-                "state": {
-                    "off": "Isključeno",
-                    "on": "Uključeno"
-                }
-            },
             "ltim": {
                 "name": "Vrijeme lampe"
             },

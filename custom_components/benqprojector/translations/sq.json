@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "Treguesi LED",
-                "state": {
-                    "off": "Fikur",
-                    "on": "Ndezur"
-                }
-            },
             "ltim": {
                 "name": "Koha e llambës"
             },

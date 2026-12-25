@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "Đèn báo LED",
-                "state": {
-                    "off": "Tắt",
-                    "on": "Bật"
-                }
-            },
             "ltim": {
                 "name": "Thời gian đèn"
             },

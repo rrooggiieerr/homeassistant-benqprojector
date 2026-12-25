@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "LED-jelző",
-                "state": {
-                    "off": "Ki",
-                    "on": "Be"
-                }
-            },
             "ltim": {
                 "name": "Lámpaidő"
             },

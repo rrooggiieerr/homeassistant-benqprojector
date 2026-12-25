@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "LED-Uweisung",
-                "state": {
-                    "off": "Aus",
-                    "on": "Un"
-                }
-            },
             "ltim": {
                 "name": "Lampebetribszäit"
             },

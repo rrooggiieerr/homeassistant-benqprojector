@@ -72,19 +72,17 @@ async def test_entities(
 
 
 @pytest.mark.usefixtures("mock_projector_class")
-async def test_read_only_led(
+async def test_led_switch(
     hass: HomeAssistant,
     entity_registry: er.EntityRegistry,
     mock_config_entry: MockConfigEntry,
     mock_projector: MagicMock,
 ) -> None:
-    """A projector that reports LED status as telemetry gets no LED switch."""
+    """Keep the existing optional LED switch when the command is supported."""
     mock_projector.supports_command.side_effect = lambda key: key == "led"
-    mock_projector.telemetry_commands = frozenset({"led"})
     await setup_integration(hass, mock_config_entry)
-    assert not er.async_entries_for_config_entry(
-        entity_registry, mock_config_entry.entry_id
-    )
+    led = get_entity_id(hass, SWITCH_DOMAIN, mock_config_entry, "led")
+    assert entity_registry.async_get(led).disabled
 
 
 @pytest.mark.usefixtures("mock_projector_class")

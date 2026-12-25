@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "Ένδειξη LED",
-                "state": {
-                    "off": "Ανενεργό",
-                    "on": "Ενεργό"
-                }
-            },
             "ltim": {
                 "name": "Χρόνος λάμπας"
             },

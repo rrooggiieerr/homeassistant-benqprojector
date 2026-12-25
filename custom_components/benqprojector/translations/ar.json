@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "مؤشر LED",
-                "state": {
-                    "off": "إيقاف",
-                    "on": "تشغيل"
-                }
-            },
             "ltim": {
                 "name": "وقت المصباح"
             },

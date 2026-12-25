@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "LED göstergesi",
-                "state": {
-                    "off": "Kapalı",
-                    "on": "Açık"
-                }
-            },
             "ltim": {
                 "name": "Lamba süresi"
             },

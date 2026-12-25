@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "Indikator LED",
-                "state": {
-                    "off": "Mati",
-                    "on": "Nyala"
-                }
-            },
             "ltim": {
                 "name": "Waktu lampu"
             },

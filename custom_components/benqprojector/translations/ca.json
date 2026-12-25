@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "Indicador LED",
-                "state": {
-                    "off": "OFF",
-                    "on": "ON"
-                }
-            },
             "ltim": {
                 "name": "Temps de la làmpada"
             },

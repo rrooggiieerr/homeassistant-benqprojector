@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "LED indikatorius",
-                "state": {
-                    "off": "Išjungta",
-                    "on": "Įjungta"
-                }
-            },
             "ltim": {
                 "name": "Lempos laikas"
             },

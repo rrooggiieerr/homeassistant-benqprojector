@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "LAN firmware version"
             },
-            "led": {
-                "name": "LED Indicator",
-                "state": {
-                    "off": "Off",
-                    "on": "On"
-                }
-            },
             "ltim": {
                 "name": "Lamp Time"
             },

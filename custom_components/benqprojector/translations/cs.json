@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Verze firmwaru LAN"
             },
-            "led": {
-                "name": "LED indikátor",
-                "state": {
-                    "off": "Vypnuto",
-                    "on": "Zapnuto"
-                }
-            },
             "ltim": {
                 "name": "Doba lampy"
             },

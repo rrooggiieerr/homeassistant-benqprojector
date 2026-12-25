@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "Dangosydd LED",
-                "state": {
-                    "off": "I ffwrdd",
-                    "on": "Ymlaen"
-                }
-            },
             "ltim": {
                 "name": "Amser lamp"
             },

@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "Penunjuk LED",
-                "state": {
-                    "off": "Mati",
-                    "on": "Hidup"
-                }
-            },
             "ltim": {
                 "name": "Masa lampu"
             },

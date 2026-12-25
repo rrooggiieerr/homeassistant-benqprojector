@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "Indicator LED",
-                "state": {
-                    "off": "Oprit",
-                    "on": "Pornit"
-                }
-            },
             "ltim": {
                 "name": "Timp lampă"
             },

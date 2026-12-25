@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "LED-ljós",
-                "state": {
-                    "off": "Slökkt",
-                    "on": "Í gangi"
-                }
-            },
             "ltim": {
                 "name": "Perutími"
             },

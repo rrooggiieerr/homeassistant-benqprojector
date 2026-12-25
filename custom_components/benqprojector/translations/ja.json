@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "LED インジケーター",
-                "state": {
-                    "off": "オフ",
-                    "on": "オン"
-                }
-            },
             "ltim": {
                 "name": "ランプ使用時間"
             },

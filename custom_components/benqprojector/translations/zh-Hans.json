@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "LED 指示灯",
-                "state": {
-                    "off": "关",
-                    "on": "开"
-                }
-            },
             "ltim": {
                 "name": "灯泡时长"
             },

@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "LED-merkkivalo",
-                "state": {
-                    "off": "Pois",
-                    "on": "Päällä"
-                }
-            },
             "ltim": {
                 "name": "Lampun aika"
             },

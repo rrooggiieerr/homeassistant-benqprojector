@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "LED ინდიკატორი",
-                "state": {
-                    "off": "გამორთული",
-                    "on": "ჩართული"
-                }
-            },
             "ltim": {
                 "name": "ნათურის დრო"
             },

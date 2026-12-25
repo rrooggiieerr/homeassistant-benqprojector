@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "LED-indikilo",
-                "state": {
-                    "off": "Malŝaltita",
-                    "on": "Ŝaltita"
-                }
-            },
             "ltim": {
                 "name": "Lampa tempo"
             },

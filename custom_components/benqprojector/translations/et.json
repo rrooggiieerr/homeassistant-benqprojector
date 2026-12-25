@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "LED-tuli",
-                "state": {
-                    "off": "Väljas",
-                    "on": "Sees"
-                }
-            },
             "ltim": {
                 "name": "Lambi aeg"
             },

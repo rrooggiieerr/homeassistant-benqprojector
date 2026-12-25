@@ -299,13 +299,6 @@
             "lanfwversion": {
                 "name": "Firmware LAN"
             },
-            "led": {
-                "name": "Indicatore LED",
-                "state": {
-                    "off": "Spento",
-                    "on": "Acceso"
-                }
-            },
             "ltim": {
                 "name": "Ore lampada"
             },
