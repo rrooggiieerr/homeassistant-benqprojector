@@ -127,13 +127,10 @@ class BenQProjectorSelect(BenQEntity, SelectEntity):
                 self.coordinator.data[self.entity_description.key]
             )
             self._attr_available = True
-        elif self.coordinator.power_status in [
-            BenQProjector.POWERSTATUS_POWERINGON,
-            BenQProjector.POWERSTATUS_ON,
-        ]:
-            self._attr_available = True
         else:
-            self._attr_available = False
+            self._attr_available = (
+                self.coordinator.power_status == BenQProjector.POWERSTATUS_ON
+            )
 
         self.async_write_ha_state()
 

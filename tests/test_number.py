@@ -149,6 +149,7 @@ async def test_invalid_value(
     [
         (BenQProjector.POWERSTATUS_ON, "50.0"),
         (BenQProjector.POWERSTATUS_OFF, STATE_UNAVAILABLE),
+        (BenQProjector.POWERSTATUS_POWERINGON, STATE_UNAVAILABLE),
     ],
 )
 async def test_other_update(
