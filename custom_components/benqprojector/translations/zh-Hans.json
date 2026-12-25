@@ -8,7 +8,7 @@
             "cannot_detect_model_when_off": "在投影仪关闭时无法检测型号，请打开投影仪并重试",
             "nonexisting_serial_port": "串口不存在",
             "not_same_device": "这不是已配置的投影仪",
-            "unknown": "未知错误"
+            "unknown": "意外错误"
         },
         "step": {
             "reconfigure": {
@@ -200,7 +200,7 @@
                     "hdmi": "HDMI 1",
                     "hdmi2": "HDMI 2",
                     "hdmi3": "HDMI 3",
-                    "off": "无",
+                    "off": "关闭",
                     "rgb": "电脑 1",
                     "rgb2": "电脑 2",
                     "vid": "视频/S-Video",
@@ -226,7 +226,7 @@
                     "dualbr": "dualbr",
                     "dualre": "dualre",
                     "eco": "省电模式",
-                    "lnor": "正常模式",
+                    "lnor": "正常",
                     "seco": "SmartEco",
                     "seco2": "SmartEco 2",
                     "seco3": "SmartEco 3",
@@ -259,8 +259,8 @@
                 "state": {
                     "f": "前",
                     "fr": "前后",
-                    "off": "关",
-                    "on": "开",
+                    "off": "关闭",
+                    "on": "开启",
                     "r": "后",
                     "t": "顶部",
                     "tf": "顶部+前",

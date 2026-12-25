@@ -5,7 +5,7 @@
         },
         "error": {
             "cannot_connect": "連線失敗",
-            "cannot_detect_model_when_off": "投影機關閉時無法偵測其型號。請開啟投影機後再試一次。",
+            "cannot_detect_model_when_off": "在投影機關閉時無法偵測型號，請開啟投影機並重試",
             "nonexisting_serial_port": "序列埠不存在",
             "not_same_device": "這不是已設定的投影機",
             "unknown": "未預期錯誤"
@@ -57,13 +57,13 @@
                             "rgb2": "電腦 2",
                             "rgb3": "電腦 3",
                             "sdi": "3G-SDI",
-                            "smartsystem": "Smart System",
-                            "svid": "S-Video",
+                            "smartsystem": "智慧系統",
+                            "svid": "視訊/S-Video",
                             "usbdisplay": "USB 顯示",
-                            "usbreader": "USB 讀卡機",
+                            "usbreader": "USB 裝置",
                             "vid": "複合視訊",
                             "wireless": "無線",
-                            "ypbr": "色差端子",
+                            "ypbr": "色差",
                             "ypbr1": "色差 1",
                             "ypbr2": "色差 2"
                         }
@@ -82,13 +82,13 @@
                 "name": "亮度"
             },
             "color": {
-                "name": "色彩"
+                "name": "顏色"
             },
             "con": {
-                "name": "對比"
+                "name": "對比度"
             },
             "gamma": {
-                "name": "Gamma"
+                "name": "灰階係數"
             },
             "ggain": {
                 "name": "綠色增益"
@@ -100,10 +100,10 @@
                 "name": "HDR 亮度"
             },
             "hkeystone": {
-                "name": "水平梯形修正"
+                "name": "水平梯形校正"
             },
             "keyst": {
-                "name": "梯形修正"
+                "name": "梯形校正"
             },
             "micvol": {
                 "name": "麥克風音量"
@@ -118,34 +118,34 @@
                 "name": "銳利度"
             },
             "vkeystone": {
-                "name": "垂直梯形修正"
+                "name": "垂直梯形校正"
             }
         },
         "select": {
             "3d": {
-                "name": "3D 同步",
+                "name": "3D 模式",
                 "state": {
-                    "2d3d": "2D 轉 3D",
+                    "2d3d": "2D轉3D",
                     "auto": "自動",
-                    "da": "關閉反轉",
-                    "fp": "Frame Packing",
-                    "fs": "Sync Frame Sequential",
-                    "iv": "反轉",
+                    "da": "停用反向",
+                    "fp": "幀封裝",
+                    "fs": "幀序列",
+                    "iv": "反向",
                     "nvidia": "NVIDIA",
                     "off": "關閉",
-                    "sbs": "Side by Side",
-                    "tb": "Sync Top Bottom"
+                    "sbs": "並排",
+                    "tb": "頂部-底部"
                 }
             },
             "appmod": {
-                "name": "圖片模式",
+                "name": "影像模式",
                 "state": {
                     "aicine": "AI Cinema",
                     "bright": "明亮",
                     "brightcine": "Bright Cinema",
-                    "cine": "劇院/Rec.709",
+                    "cine": "影院/Rec.709",
                     "d_cinema": "D. Cinema",
-                    "dci_p3": "DCI-P3 mode/D. Cinema",
+                    "dci_p3": "DCI-P3 模式/D. Cinema",
                     "dicom": "DICOM",
                     "dynamic": "動態",
                     "filmmaker": "FilmMaker",
@@ -158,9 +158,9 @@
                     "hdraicine": "HDR AI Cinema",
                     "hdrplus": "HDR+",
                     "hlg": "HLG",
-                    "infographic": "資訊圖表",
-                    "isfday": "ISF Day",
-                    "isfnight": "ISF Night",
+                    "infographic": "圖表",
+                    "isfday": "ISF 白天",
+                    "isfnight": "ISF 夜晚",
                     "livingroom": "客廳",
                     "preset": "簡報",
                     "silence": "靜音",
@@ -169,9 +169,9 @@
                     "std": "標準/鮮豔",
                     "threed": "3D",
                     "thx": "THX",
-                    "user1": "使用者 1",
-                    "user2": "使用者 2",
-                    "user3": "使用者 3",
+                    "user1": "使用者預設 1",
+                    "user2": "使用者預設 2",
+                    "user3": "使用者預設 3",
                     "vivid": "鮮豔"
                 }
             },
@@ -185,13 +185,13 @@
                     "16_10": "16:10",
                     "16_6": "16:6",
                     "16_9": "16:9",
-                    "anam": "變形寬銀幕",
-                    "anam16_9": "變形寬銀幕 16:9",
-                    "anam2_35": "變形寬銀幕 2.35:1",
+                    "anam": "變形",
+                    "anam16_9": "變形 16:9",
+                    "anam2_35": "變形 2.35:1",
                     "auto": "自動",
-                    "lbox": "Letterbox",
+                    "lbox": "信箱",
                     "real": "真實",
-                    "wide": "寬螢幕"
+                    "wide": "寬"
                 }
             },
             "audiosour": {
@@ -204,25 +204,25 @@
                     "rgb": "電腦 1",
                     "rgb2": "電腦 2",
                     "vid": "視訊/S-Video",
-                    "ypbr": "色差端子"
+                    "ypbr": "複合視訊"
                 }
             },
             "ct": {
                 "name": "色溫",
                 "state": {
-                    "cool": "冷色",
-                    "cooler": "更冷",
-                    "native": "原生",
+                    "cool": "冷",
+                    "cooler": "較冷",
+                    "native": "原始",
                     "normal": "正常",
-                    "warm": "溫暖",
-                    "warmer": "更暖"
+                    "warm": "暖",
+                    "warmer": "較暖"
                 }
             },
             "lampm": {
                 "name": "燈泡模式",
                 "state": {
                     "custom": "自訂",
-                    "dimming": "調光",
+                    "dimming": "調暗",
                     "dualbr": "dualbr",
                     "dualre": "dualre",
                     "eco": "節能",
@@ -237,34 +237,34 @@
             "menuposition": {
                 "name": "選單位置",
                 "state": {
-                    "bl": "左下",
-                    "br": "右下",
+                    "bl": "左下角",
+                    "br": "右下角",
                     "cen": "置中",
                     "center": "置中",
-                    "tl": "左上",
-                    "tr": "右上"
+                    "tl": "左上角",
+                    "tr": "右上角"
                 }
             },
             "pp": {
                 "name": "投影機位置",
                 "state": {
-                    "fc": "前方吊掛",
-                    "ft": "前方桌面",
-                    "rc": "後方吊掛",
-                    "re": "後方桌面"
+                    "fc": "倒掛正投",
+                    "ft": "前",
+                    "rc": "倒掛背投",
+                    "re": "後"
                 }
             },
             "rr": {
                 "name": "遙控接收器",
                 "state": {
-                    "f": "前方",
-                    "fr": "前方 + 後方",
+                    "f": "前",
+                    "fr": "前後",
                     "off": "關閉",
                     "on": "開啟",
-                    "r": "後方",
+                    "r": "後",
                     "t": "頂部",
-                    "tf": "頂部 + 前方",
-                    "tr": "頂部 + 後方"
+                    "tf": "頂部+前",
+                    "tr": "頂部+後"
                 }
             }
         },
@@ -281,10 +281,10 @@
         },
         "switch": {
             "amxdd": {
-                "name": "AMX Device Discovery"
+                "name": "AMX 裝置探索"
             },
             "autopower": {
-                "name": "訊號開機"
+                "name": "訊號電源"
             },
             "bc": {
                 "name": "Brilliant Color"
@@ -296,37 +296,37 @@
                 "name": "廣播"
             },
             "directpower": {
-                "name": "直接開機"
+                "name": "直接電源"
             },
             "freeze": {
-                "name": "結凍"
+                "name": "畫面凍結"
             },
             "highaltitude": {
                 "name": "高海拔模式"
             },
             "ins": {
-                "name": "即時開機"
+                "name": "直接開機"
             },
             "led": {
                 "name": "LED 指示燈"
             },
             "lpsaver": {
-                "name": "燈泡節能模式"
+                "name": "燈泡省電模式"
             },
             "prjlogincode": {
-                "name": "投影登入碼"
+                "name": "密碼"
             },
             "qas": {
                 "name": "快速自動搜尋"
             },
             "standbymic": {
-                "name": "待機設定 麥克風"
+                "name": "待機麥克風設定"
             },
             "standbymnt": {
-                "name": "待機設定 顯示器輸出"
+                "name": "待機顯示輸出設定"
             },
             "standbynet": {
-                "name": "待機設定 網路"
+                "name": "待機網路設定"
             }
         }
     },
@@ -366,7 +366,7 @@
         "step": {
             "init": {
                 "data": {
-                    "interval": "間隔"
+                    "interval": "更新間隔"
                 },
                 "data_description": {}
             }
