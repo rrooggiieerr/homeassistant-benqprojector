@@ -269,6 +269,43 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Blæserhastighed 1"
+            },
+            "fan2": {
+                "name": "Blæserhastighed 2"
+            },
+            "fan3": {
+                "name": "Blæserhastighed 3"
+            },
+            "fleshtone": {
+                "name": "Hudtone"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Forstærkning"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Farvenuance"
+            },
+            "lampcustom": {
+                "name": "Brugerdefineret lysniveau"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
+            "led": {
+                "name": "LED-indikator",
+                "state": {
+                    "off": "Fra",
+                    "on": "Til"
+                }
+            },
             "ltim": {
                 "name": "Lampetid"
             },
@@ -277,6 +314,41 @@
             },
             "ltim2": {
                 "name": "Lampe 2-tid"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Skærmmenu",
+                "state": {
+                    "off": "Fra",
+                    "on": "Til"
+                }
+            },
+            "primcr": {
+                "name": "Primærfarve"
+            },
+            "saturation": {
+                "name": "Mætning"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Kildemenu",
+                "state": {
+                    "off": "Fra",
+                    "on": "Til"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Farvetone"
+            },
+            "tmp1": {
+                "name": "Intern temperatur"
             }
         },
         "switch": {

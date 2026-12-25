@@ -269,6 +269,43 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "سرعت فن 1"
+            },
+            "fan2": {
+                "name": "سرعت فن 2"
+            },
+            "fan3": {
+                "name": "سرعت فن 3"
+            },
+            "fleshtone": {
+                "name": "رنگ پوست"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "بهره"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "فام"
+            },
+            "lampcustom": {
+                "name": "سطح نور سفارشی"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
+            "led": {
+                "name": "نشانگر LED",
+                "state": {
+                    "off": "خاموش",
+                    "on": "روشن"
+                }
+            },
             "ltim": {
                 "name": "زمان لامپ"
             },
@@ -277,6 +314,41 @@
             },
             "ltim2": {
                 "name": "زمان لامپ 2"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "منوی روی صفحه",
+                "state": {
+                    "off": "خاموش",
+                    "on": "روشن"
+                }
+            },
+            "primcr": {
+                "name": "رنگ اصلی"
+            },
+            "saturation": {
+                "name": "اشباع"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "منوی منبع",
+                "state": {
+                    "off": "خاموش",
+                    "on": "روشن"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "ته‌رنگ"
+            },
+            "tmp1": {
+                "name": "دمای داخلی"
             }
         },
         "switch": {

@@ -269,6 +269,43 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Fan 1 hızı"
+            },
+            "fan2": {
+                "name": "Fan 2 hızı"
+            },
+            "fan3": {
+                "name": "Fan 3 hızı"
+            },
+            "fleshtone": {
+                "name": "Cilt tonu"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Kazanç"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Kalibrasyon tonu"
+            },
+            "lampcustom": {
+                "name": "Özel ışık seviyesi"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
+            "led": {
+                "name": "LED göstergesi",
+                "state": {
+                    "off": "Kapalı",
+                    "on": "Açık"
+                }
+            },
             "ltim": {
                 "name": "Lamba süresi"
             },
@@ -277,6 +314,41 @@
             },
             "ltim2": {
                 "name": "Lamba 2 süresi"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Ekran menüsü",
+                "state": {
+                    "off": "Kapalı",
+                    "on": "Açık"
+                }
+            },
+            "primcr": {
+                "name": "Ana renk"
+            },
+            "saturation": {
+                "name": "Doygunluk"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Kaynak menüsü",
+                "state": {
+                    "off": "Kapalı",
+                    "on": "Açık"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Renk tonu"
+            },
+            "tmp1": {
+                "name": "İç sıcaklık"
             }
         },
         "switch": {

@@ -269,6 +269,43 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Fan 1 speed"
+            },
+            "fan2": {
+                "name": "Fan 2 speed"
+            },
+            "fan3": {
+                "name": "Fan 3 speed"
+            },
+            "fleshtone": {
+                "name": "Flesh tone"
+            },
+            "formatfwversion": {
+                "name": "Formatter firmware version"
+            },
+            "gain": {
+                "name": "Calibration gain"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Calibration hue"
+            },
+            "lampcustom": {
+                "name": "Custom light level"
+            },
+            "lanfwversion": {
+                "name": "LAN firmware version"
+            },
+            "led": {
+                "name": "LED Indicator",
+                "state": {
+                    "off": "Off",
+                    "on": "On"
+                }
+            },
             "ltim": {
                 "name": "Lamp Time"
             },
@@ -277,6 +314,41 @@
             },
             "ltim2": {
                 "name": "Lamp 2 Time"
+            },
+            "mcufwversion": {
+                "name": "MCU firmware version"
+            },
+            "menu": {
+                "name": "On-screen menu",
+                "state": {
+                    "off": "Off",
+                    "on": "On"
+                }
+            },
+            "primcr": {
+                "name": "Primary calibration color"
+            },
+            "saturation": {
+                "name": "Calibration saturation"
+            },
+            "scalerfwversion": {
+                "name": "Scaler firmware version"
+            },
+            "sourmenu": {
+                "name": "Source menu",
+                "state": {
+                    "off": "Off",
+                    "on": "On"
+                }
+            },
+            "sysfwversion": {
+                "name": "System firmware version"
+            },
+            "tint": {
+                "name": "Tint"
+            },
+            "tmp1": {
+                "name": "Internal temperature"
             }
         },
         "switch": {

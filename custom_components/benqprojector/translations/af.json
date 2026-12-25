@@ -269,6 +269,43 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Waaier 1 se spoed"
+            },
+            "fan2": {
+                "name": "Waaier 2 se spoed"
+            },
+            "fan3": {
+                "name": "Waaier 3 se spoed"
+            },
+            "fleshtone": {
+                "name": "Velkleur"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Versterking"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Kleurtoon"
+            },
+            "lampcustom": {
+                "name": "Pasgemaakte ligvlak"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
+            "led": {
+                "name": "LED-aanwyser",
+                "state": {
+                    "off": "Af",
+                    "on": "Aan"
+                }
+            },
             "ltim": {
                 "name": "Lamptyd"
             },
@@ -277,6 +314,41 @@
             },
             "ltim2": {
                 "name": "Lamp 2-tyd"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Skermkieslys",
+                "state": {
+                    "off": "Af",
+                    "on": "Aan"
+                }
+            },
+            "primcr": {
+                "name": "Primêre kleur"
+            },
+            "saturation": {
+                "name": "Versadiging"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Bronkieslys",
+                "state": {
+                    "off": "Af",
+                    "on": "Aan"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Tint"
+            },
+            "tmp1": {
+                "name": "Interne temperatuur"
             }
         },
         "switch": {

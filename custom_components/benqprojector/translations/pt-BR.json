@@ -269,6 +269,43 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Velocidade do ventilador 1"
+            },
+            "fan2": {
+                "name": "Velocidade do ventilador 2"
+            },
+            "fan3": {
+                "name": "Velocidade do ventilador 3"
+            },
+            "fleshtone": {
+                "name": "Tom de pele"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Ganho"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Matiz"
+            },
+            "lampcustom": {
+                "name": "Nível de luz personalizado"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
+            "led": {
+                "name": "Indicador LED",
+                "state": {
+                    "off": "Desligado",
+                    "on": "Ligado"
+                }
+            },
             "ltim": {
                 "name": "Tempo da lâmpada"
             },
@@ -277,6 +314,41 @@
             },
             "ltim2": {
                 "name": "Tempo da lâmpada 2"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Menu na tela",
+                "state": {
+                    "off": "Desligado",
+                    "on": "Ligado"
+                }
+            },
+            "primcr": {
+                "name": "Cor primária"
+            },
+            "saturation": {
+                "name": "Saturação"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Menu de fontes",
+                "state": {
+                    "off": "Desligado",
+                    "on": "Ligado"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Tonalidade"
+            },
+            "tmp1": {
+                "name": "Temperatura interna"
             }
         },
         "switch": {

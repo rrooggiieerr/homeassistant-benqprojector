@@ -269,6 +269,43 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Обороти на вентилатор 1"
+            },
+            "fan2": {
+                "name": "Обороти на вентилатор 2"
+            },
+            "fan3": {
+                "name": "Обороти на вентилатор 3"
+            },
+            "fleshtone": {
+                "name": "Тон на кожата"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Усилване"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Цветови тон"
+            },
+            "lampcustom": {
+                "name": "Персонализирано ниво на светлината"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
+            "led": {
+                "name": "LED индикатор",
+                "state": {
+                    "off": "Изключено",
+                    "on": "Включено"
+                }
+            },
             "ltim": {
                 "name": "Време на лампата"
             },
@@ -277,6 +314,41 @@
             },
             "ltim2": {
                 "name": "Време на лампа 2"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Екранно меню",
+                "state": {
+                    "off": "Изключено",
+                    "on": "Включено"
+                }
+            },
+            "primcr": {
+                "name": "Основен цвят"
+            },
+            "saturation": {
+                "name": "Наситеност"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Меню за източник",
+                "state": {
+                    "off": "Изключено",
+                    "on": "Включено"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Нюанс"
+            },
+            "tmp1": {
+                "name": "Вътрешна температура"
             }
         },
         "switch": {

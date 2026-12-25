@@ -269,6 +269,43 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Tuulettimen 1 nopeus"
+            },
+            "fan2": {
+                "name": "Tuulettimen 2 nopeus"
+            },
+            "fan3": {
+                "name": "Tuulettimen 3 nopeus"
+            },
+            "fleshtone": {
+                "name": "Ihonsävy"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Vahvistus"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Värisävy"
+            },
+            "lampcustom": {
+                "name": "Mukautettu valotaso"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
+            "led": {
+                "name": "LED-merkkivalo",
+                "state": {
+                    "off": "Pois",
+                    "on": "Päällä"
+                }
+            },
             "ltim": {
                 "name": "Lampun aika"
             },
@@ -277,6 +314,41 @@
             },
             "ltim2": {
                 "name": "Lampun 2 aika"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Näyttövalikko",
+                "state": {
+                    "off": "Pois",
+                    "on": "Päällä"
+                }
+            },
+            "primcr": {
+                "name": "Pääväri"
+            },
+            "saturation": {
+                "name": "Värikylläisyys"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Lähdevalikko",
+                "state": {
+                    "off": "Pois",
+                    "on": "Päällä"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Sävy"
+            },
+            "tmp1": {
+                "name": "Sisälämpötila"
             }
         },
         "switch": {

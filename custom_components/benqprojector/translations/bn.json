@@ -269,6 +269,43 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "ফ্যান 1 এর গতি"
+            },
+            "fan2": {
+                "name": "ফ্যান 2 এর গতি"
+            },
+            "fan3": {
+                "name": "ফ্যান 3 এর গতি"
+            },
+            "fleshtone": {
+                "name": "ত্বকের রং"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "গেইন"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "রঙের ছায়া"
+            },
+            "lampcustom": {
+                "name": "কাস্টম আলোর মাত্রা"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
+            "led": {
+                "name": "LED নির্দেশক",
+                "state": {
+                    "off": "বন্ধ",
+                    "on": "চালু"
+                }
+            },
             "ltim": {
                 "name": "ল্যাম্প সময়"
             },
@@ -277,6 +314,41 @@
             },
             "ltim2": {
                 "name": "ল্যাম্প 2 সময়"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "পর্দার মেনু",
+                "state": {
+                    "off": "বন্ধ",
+                    "on": "চালু"
+                }
+            },
+            "primcr": {
+                "name": "প্রাথমিক রং"
+            },
+            "saturation": {
+                "name": "সম্পৃক্ততা"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "উৎস মেনু",
+                "state": {
+                    "off": "বন্ধ",
+                    "on": "চালু"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "আভা"
+            },
+            "tmp1": {
+                "name": "অভ্যন্তরীণ তাপমাত্রা"
             }
         },
         "switch": {

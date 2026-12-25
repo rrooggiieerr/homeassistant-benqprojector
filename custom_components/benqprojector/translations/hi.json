@@ -269,6 +269,43 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "पंखे 1 की गति"
+            },
+            "fan2": {
+                "name": "पंखे 2 की गति"
+            },
+            "fan3": {
+                "name": "पंखे 3 की गति"
+            },
+            "fleshtone": {
+                "name": "त्वचा का रंग"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "गेन"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "रंग छटा"
+            },
+            "lampcustom": {
+                "name": "कस्टम प्रकाश स्तर"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
+            "led": {
+                "name": "LED संकेतक",
+                "state": {
+                    "off": "बंद",
+                    "on": "चालू"
+                }
+            },
             "ltim": {
                 "name": "लैंप समय"
             },
@@ -277,6 +314,41 @@
             },
             "ltim2": {
                 "name": "लैंप 2 समय"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "स्क्रीन मेनू",
+                "state": {
+                    "off": "बंद",
+                    "on": "चालू"
+                }
+            },
+            "primcr": {
+                "name": "प्राथमिक रंग"
+            },
+            "saturation": {
+                "name": "संतृप्ति"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "स्रोत मेनू",
+                "state": {
+                    "off": "बंद",
+                    "on": "चालू"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "रंगत"
+            },
+            "tmp1": {
+                "name": "आंतरिक तापमान"
             }
         },
         "switch": {

@@ -41,6 +41,10 @@ class BenQProjectorCoordinator(DataUpdateCoordinator[dict[str, Any]]):
         self._reachable = True
 
         self.model = self.projector.model
+        # Older library releases do not advertise typed telemetry.
+        self.telemetry_commands: frozenset[str] = getattr(
+            projector, "telemetry_commands", frozenset()
+        )
 
         # The MAC address if the projector reports it, else the config entry
         self.unique_id = entry.unique_id or entry.entry_id

@@ -269,6 +269,43 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "מהירות מאוורר 1"
+            },
+            "fan2": {
+                "name": "מהירות מאוורר 2"
+            },
+            "fan3": {
+                "name": "מהירות מאוורר 3"
+            },
+            "fleshtone": {
+                "name": "גוון עור"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "הגבר"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "גוון לכיול"
+            },
+            "lampcustom": {
+                "name": "עוצמת אור מותאמת אישית"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
+            "led": {
+                "name": "נורית LED",
+                "state": {
+                    "off": "כבוי",
+                    "on": "מופעל"
+                }
+            },
             "ltim": {
                 "name": "זמן נורה"
             },
@@ -277,6 +314,41 @@
             },
             "ltim2": {
                 "name": "זמן נורה 2"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "תפריט מסך",
+                "state": {
+                    "off": "כבוי",
+                    "on": "מופעל"
+                }
+            },
+            "primcr": {
+                "name": "צבע יסוד"
+            },
+            "saturation": {
+                "name": "רוויה"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "תפריט מקורות",
+                "state": {
+                    "off": "כבוי",
+                    "on": "מופעל"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "גוון"
+            },
+            "tmp1": {
+                "name": "טמפרטורה פנימית"
             }
         },
         "switch": {

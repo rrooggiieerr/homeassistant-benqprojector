@@ -269,6 +269,43 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Otáčky ventilátora 1"
+            },
+            "fan2": {
+                "name": "Otáčky ventilátora 2"
+            },
+            "fan3": {
+                "name": "Otáčky ventilátora 3"
+            },
+            "fleshtone": {
+                "name": "Pleťový tón"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Zosilnenie"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Odtieň kalibrácie"
+            },
+            "lampcustom": {
+                "name": "Vlastná úroveň osvetlenia"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
+            "led": {
+                "name": "LED indikátor",
+                "state": {
+                    "off": "Neaktívny",
+                    "on": "Aktívny"
+                }
+            },
             "ltim": {
                 "name": "Čas lampy"
             },
@@ -277,6 +314,41 @@
             },
             "ltim2": {
                 "name": "Čas lampy 2"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Ponuka na obrazovke",
+                "state": {
+                    "off": "Neaktívny",
+                    "on": "Aktívny"
+                }
+            },
+            "primcr": {
+                "name": "Základná farba"
+            },
+            "saturation": {
+                "name": "Sýtosť"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Ponuka vstupov",
+                "state": {
+                    "off": "Neaktívny",
+                    "on": "Aktívny"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Odtieň"
+            },
+            "tmp1": {
+                "name": "Vnútorná teplota"
             }
         },
         "switch": {

@@ -122,6 +122,7 @@ async def async_setup_entry(
         BenQProjectorSwitch(coordinator, config_entry.entry_id, entity_description)
         for entity_description in entity_descriptions
         if coordinator.supports_command(entity_description.key)
+        and entity_description.key not in coordinator.telemetry_commands
     ]
 
     async_add_entities(entities)

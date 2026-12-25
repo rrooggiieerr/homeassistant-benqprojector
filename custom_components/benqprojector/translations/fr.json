@@ -269,6 +269,43 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Vitesse du ventilateur 1"
+            },
+            "fan2": {
+                "name": "Vitesse du ventilateur 2"
+            },
+            "fan3": {
+                "name": "Vitesse du ventilateur 3"
+            },
+            "fleshtone": {
+                "name": "Ton chair"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Gain"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Nuance"
+            },
+            "lampcustom": {
+                "name": "Niveau de lumière personnalisé"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
+            "led": {
+                "name": "Indicateur LED",
+                "state": {
+                    "off": "Désactivé",
+                    "on": "Activé"
+                }
+            },
             "ltim": {
                 "name": "Temps de Lampe"
             },
@@ -277,6 +314,41 @@
             },
             "ltim2": {
                 "name": "Temps de Lampe 2"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Menu à l’écran",
+                "state": {
+                    "off": "Désactivé",
+                    "on": "Activé"
+                }
+            },
+            "primcr": {
+                "name": "Couleur primaire"
+            },
+            "saturation": {
+                "name": "Saturation"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Menu des sources",
+                "state": {
+                    "off": "Désactivé",
+                    "on": "Activé"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Teinte"
+            },
+            "tmp1": {
+                "name": "Température interne"
             }
         },
         "switch": {

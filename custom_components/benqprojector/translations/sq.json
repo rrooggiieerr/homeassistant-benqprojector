@@ -269,6 +269,43 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Shpejtësia e ventilatorit 1"
+            },
+            "fan2": {
+                "name": "Shpejtësia e ventilatorit 2"
+            },
+            "fan3": {
+                "name": "Shpejtësia e ventilatorit 3"
+            },
+            "fleshtone": {
+                "name": "Toni i lëkurës"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Përforcimi"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Toni i ngjyrës"
+            },
+            "lampcustom": {
+                "name": "Niveli i personalizuar i dritës"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
+            "led": {
+                "name": "Treguesi LED",
+                "state": {
+                    "off": "Fikur",
+                    "on": "Ndezur"
+                }
+            },
             "ltim": {
                 "name": "Koha e llambës"
             },
@@ -277,6 +314,41 @@
             },
             "ltim2": {
                 "name": "Koha e llambës 2"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Menyja në ekran",
+                "state": {
+                    "off": "Fikur",
+                    "on": "Ndezur"
+                }
+            },
+            "primcr": {
+                "name": "Ngjyra kryesore"
+            },
+            "saturation": {
+                "name": "Ngopja"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Menyja e burimeve",
+                "state": {
+                    "off": "Fikur",
+                    "on": "Ndezur"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Nuanca"
+            },
+            "tmp1": {
+                "name": "Temperatura e brendshme"
             }
         },
         "switch": {

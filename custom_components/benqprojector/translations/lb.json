@@ -269,6 +269,43 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Dréizuel vum Ventilator 1"
+            },
+            "fan2": {
+                "name": "Dréizuel vum Ventilator 2"
+            },
+            "fan3": {
+                "name": "Dréizuel vum Ventilator 3"
+            },
+            "fleshtone": {
+                "name": "Hauttoun"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Verstäerkung"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Faarfnuance"
+            },
+            "lampcustom": {
+                "name": "Benotzerdefinéiert Liichtstäerkt"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
+            "led": {
+                "name": "LED-Uweisung",
+                "state": {
+                    "off": "Aus",
+                    "on": "Un"
+                }
+            },
             "ltim": {
                 "name": "Lampebetribszäit"
             },
@@ -277,6 +314,41 @@
             },
             "ltim2": {
                 "name": "Lamp 2 Betribszäit"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Bildschiermmenü",
+                "state": {
+                    "off": "Aus",
+                    "on": "Un"
+                }
+            },
+            "primcr": {
+                "name": "Primärfaarf"
+            },
+            "saturation": {
+                "name": "Sättegung"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Quellemenü",
+                "state": {
+                    "off": "Aus",
+                    "on": "Un"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Faarftoun"
+            },
+            "tmp1": {
+                "name": "Bannentemperatur"
             }
         },
         "switch": {

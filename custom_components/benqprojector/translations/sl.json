@@ -269,6 +269,43 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Hitrost ventilatorja 1"
+            },
+            "fan2": {
+                "name": "Hitrost ventilatorja 2"
+            },
+            "fan3": {
+                "name": "Hitrost ventilatorja 3"
+            },
+            "fleshtone": {
+                "name": "Ten kože"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Ojačanje"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Barvni ton"
+            },
+            "lampcustom": {
+                "name": "Raven svetlobe po meri"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
+            "led": {
+                "name": "LED-indikator",
+                "state": {
+                    "off": "Izklopljeno",
+                    "on": "Vklopljeno"
+                }
+            },
             "ltim": {
                 "name": "Čas žarnice"
             },
@@ -277,6 +314,41 @@
             },
             "ltim2": {
                 "name": "Čas žarnice 2"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Zaslonski meni",
+                "state": {
+                    "off": "Izklopljeno",
+                    "on": "Vklopljeno"
+                }
+            },
+            "primcr": {
+                "name": "Osnovna barva"
+            },
+            "saturation": {
+                "name": "Nasičenost"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Meni virov",
+                "state": {
+                    "off": "Izklopljeno",
+                    "on": "Vklopljeno"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Odtenek"
+            },
+            "tmp1": {
+                "name": "Notranja temperatura"
             }
         },
         "switch": {

@@ -269,6 +269,43 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Prędkość wentylatora 1"
+            },
+            "fan2": {
+                "name": "Prędkość wentylatora 2"
+            },
+            "fan3": {
+                "name": "Prędkość wentylatora 3"
+            },
+            "fleshtone": {
+                "name": "Odcień skóry"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Wzmocnienie"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Odcień kalibracji"
+            },
+            "lampcustom": {
+                "name": "Niestandardowy poziom światła"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
+            "led": {
+                "name": "Wskaźnik LED",
+                "state": {
+                    "off": "wyłączono",
+                    "on": "włączono"
+                }
+            },
             "ltim": {
                 "name": "Czas lampy"
             },
@@ -277,6 +314,41 @@
             },
             "ltim2": {
                 "name": "Czas lampy 2"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Menu ekranowe",
+                "state": {
+                    "off": "wyłączono",
+                    "on": "włączono"
+                }
+            },
+            "primcr": {
+                "name": "Kolor podstawowy"
+            },
+            "saturation": {
+                "name": "Nasycenie"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Menu źródeł",
+                "state": {
+                    "off": "wyłączono",
+                    "on": "włączono"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Odcień"
+            },
+            "tmp1": {
+                "name": "Temperatura wewnętrzna"
             }
         },
         "switch": {

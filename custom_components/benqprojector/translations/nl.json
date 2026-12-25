@@ -269,6 +269,43 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Toerental ventilator 1"
+            },
+            "fan2": {
+                "name": "Toerental ventilator 2"
+            },
+            "fan3": {
+                "name": "Toerental ventilator 3"
+            },
+            "fleshtone": {
+                "name": "Huidskleur"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Versterking"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Kleurtoon"
+            },
+            "lampcustom": {
+                "name": "Aangepast lichtniveau"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
+            "led": {
+                "name": "Ledindicator",
+                "state": {
+                    "off": "Uit",
+                    "on": "Aan"
+                }
+            },
             "ltim": {
                 "name": "Lamp Tijd"
             },
@@ -277,6 +314,41 @@
             },
             "ltim2": {
                 "name": "Lamp 2 Tijd"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Schermmenu",
+                "state": {
+                    "off": "Uit",
+                    "on": "Aan"
+                }
+            },
+            "primcr": {
+                "name": "Primaire kleur"
+            },
+            "saturation": {
+                "name": "Verzadiging"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Bronmenu",
+                "state": {
+                    "off": "Uit",
+                    "on": "Aan"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Tint"
+            },
+            "tmp1": {
+                "name": "Interne temperatuur"
             }
         },
         "switch": {

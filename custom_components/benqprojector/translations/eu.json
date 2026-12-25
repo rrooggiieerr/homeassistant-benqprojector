@@ -269,6 +269,43 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "1. haizagailuaren abiadura"
+            },
+            "fan2": {
+                "name": "2. haizagailuaren abiadura"
+            },
+            "fan3": {
+                "name": "3. haizagailuaren abiadura"
+            },
+            "fleshtone": {
+                "name": "Azal-tonua"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Irabazia"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Kolore-tonua"
+            },
+            "lampcustom": {
+                "name": "Argi-maila pertsonalizatua"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
+            "led": {
+                "name": "LED adierazlea",
+                "state": {
+                    "off": "Itzalita",
+                    "on": "Piztuta"
+                }
+            },
             "ltim": {
                 "name": "Lanpararen denbora"
             },
@@ -277,6 +314,41 @@
             },
             "ltim2": {
                 "name": "2. lanpararen denbora"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Pantailako menua",
+                "state": {
+                    "off": "Itzalita",
+                    "on": "Piztuta"
+                }
+            },
+            "primcr": {
+                "name": "Kolore primarioa"
+            },
+            "saturation": {
+                "name": "Asetasuna"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Iturrien menua",
+                "state": {
+                    "off": "Itzalita",
+                    "on": "Piztuta"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Ñabardura"
+            },
+            "tmp1": {
+                "name": "Barneko tenperatura"
             }
         },
         "switch": {

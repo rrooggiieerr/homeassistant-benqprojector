@@ -269,6 +269,43 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Hraði viftu 1"
+            },
+            "fan2": {
+                "name": "Hraði viftu 2"
+            },
+            "fan3": {
+                "name": "Hraði viftu 3"
+            },
+            "fleshtone": {
+                "name": "Húðlitur"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Mögnun"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Litatónn"
+            },
+            "lampcustom": {
+                "name": "Sérsniðið ljósstig"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
+            "led": {
+                "name": "LED-ljós",
+                "state": {
+                    "off": "Slökkt",
+                    "on": "Í gangi"
+                }
+            },
             "ltim": {
                 "name": "Perutími"
             },
@@ -277,6 +314,41 @@
             },
             "ltim2": {
                 "name": "Tími peru 2"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Skjávalmynd",
+                "state": {
+                    "off": "Slökkt",
+                    "on": "Í gangi"
+                }
+            },
+            "primcr": {
+                "name": "Frumlitur"
+            },
+            "saturation": {
+                "name": "Mettun"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Valmynd inntaka",
+                "state": {
+                    "off": "Slökkt",
+                    "on": "Í gangi"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Litblær"
+            },
+            "tmp1": {
+                "name": "Innra hitastig"
             }
         },
         "switch": {

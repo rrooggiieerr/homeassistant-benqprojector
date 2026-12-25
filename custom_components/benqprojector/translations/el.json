@@ -269,6 +269,43 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Ταχύτητα ανεμιστήρα 1"
+            },
+            "fan2": {
+                "name": "Ταχύτητα ανεμιστήρα 2"
+            },
+            "fan3": {
+                "name": "Ταχύτητα ανεμιστήρα 3"
+            },
+            "fleshtone": {
+                "name": "Τόνος δέρματος"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Ενίσχυση"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Απόχρωση"
+            },
+            "lampcustom": {
+                "name": "Προσαρμοσμένο επίπεδο φωτός"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
+            "led": {
+                "name": "Ένδειξη LED",
+                "state": {
+                    "off": "Ανενεργό",
+                    "on": "Ενεργό"
+                }
+            },
             "ltim": {
                 "name": "Χρόνος λάμπας"
             },
@@ -277,6 +314,41 @@
             },
             "ltim2": {
                 "name": "Χρόνος λάμπας 2"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Μενού οθόνης",
+                "state": {
+                    "off": "Ανενεργό",
+                    "on": "Ενεργό"
+                }
+            },
+            "primcr": {
+                "name": "Βασικό χρώμα"
+            },
+            "saturation": {
+                "name": "Κορεσμός"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Μενού πηγών",
+                "state": {
+                    "off": "Ανενεργό",
+                    "on": "Ενεργό"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Χροιά"
+            },
+            "tmp1": {
+                "name": "Εσωτερική θερμοκρασία"
             }
         },
         "switch": {

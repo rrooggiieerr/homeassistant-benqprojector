@@ -269,6 +269,43 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Kecepatan kipas 1"
+            },
+            "fan2": {
+                "name": "Kecepatan kipas 2"
+            },
+            "fan3": {
+                "name": "Kecepatan kipas 3"
+            },
+            "fleshtone": {
+                "name": "Warna kulit"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Penguatan"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Rona"
+            },
+            "lampcustom": {
+                "name": "Tingkat cahaya khusus"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
+            "led": {
+                "name": "Indikator LED",
+                "state": {
+                    "off": "Mati",
+                    "on": "Nyala"
+                }
+            },
             "ltim": {
                 "name": "Waktu lampu"
             },
@@ -277,6 +314,41 @@
             },
             "ltim2": {
                 "name": "Waktu lampu 2"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Menu layar",
+                "state": {
+                    "off": "Mati",
+                    "on": "Nyala"
+                }
+            },
+            "primcr": {
+                "name": "Warna primer"
+            },
+            "saturation": {
+                "name": "Saturasi"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Menu sumber",
+                "state": {
+                    "off": "Mati",
+                    "on": "Nyala"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Semburat"
+            },
+            "tmp1": {
+                "name": "Suhu internal"
             }
         },
         "switch": {

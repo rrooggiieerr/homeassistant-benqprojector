@@ -269,6 +269,43 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "ვენტილატორი 1 სიჩქარე"
+            },
+            "fan2": {
+                "name": "ვენტილატორი 2 სიჩქარე"
+            },
+            "fan3": {
+                "name": "ვენტილატორი 3 სიჩქარე"
+            },
+            "fleshtone": {
+                "name": "კანის ტონი"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "გაძლიერება"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "ფერის ტონი"
+            },
+            "lampcustom": {
+                "name": "განათების მორგებული დონე"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
+            "led": {
+                "name": "LED ინდიკატორი",
+                "state": {
+                    "off": "გამორთული",
+                    "on": "ჩართული"
+                }
+            },
             "ltim": {
                 "name": "ნათურის დრო"
             },
@@ -277,6 +314,41 @@
             },
             "ltim2": {
                 "name": "ნათურა 2-ის დრო"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "ეკრანის მენიუ",
+                "state": {
+                    "off": "გამორთული",
+                    "on": "ჩართული"
+                }
+            },
+            "primcr": {
+                "name": "ძირითადი ფერი"
+            },
+            "saturation": {
+                "name": "გაჯერება"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "წყაროს მენიუ",
+                "state": {
+                    "off": "გამორთული",
+                    "on": "ჩართული"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "შეფერილობა"
+            },
+            "tmp1": {
+                "name": "შიდა ტემპერატურა"
             }
         },
         "switch": {

@@ -269,6 +269,43 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Otáčky ventilátoru 1"
+            },
+            "fan2": {
+                "name": "Otáčky ventilátoru 2"
+            },
+            "fan3": {
+                "name": "Otáčky ventilátoru 3"
+            },
+            "fleshtone": {
+                "name": "Pleťový tón"
+            },
+            "formatfwversion": {
+                "name": "Verze firmwaru formátovače"
+            },
+            "gain": {
+                "name": "Zesílení při kalibraci"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Odstín při kalibraci"
+            },
+            "lampcustom": {
+                "name": "Vlastní úroveň osvětlení"
+            },
+            "lanfwversion": {
+                "name": "Verze firmwaru LAN"
+            },
+            "led": {
+                "name": "LED indikátor",
+                "state": {
+                    "off": "Vypnuto",
+                    "on": "Zapnuto"
+                }
+            },
             "ltim": {
                 "name": "Doba lampy"
             },
@@ -277,6 +314,41 @@
             },
             "ltim2": {
                 "name": "Doba lampy 2"
+            },
+            "mcufwversion": {
+                "name": "Verze firmwaru MCU"
+            },
+            "menu": {
+                "name": "Nabídka na obrazovce",
+                "state": {
+                    "off": "Vypnuto",
+                    "on": "Zapnuto"
+                }
+            },
+            "primcr": {
+                "name": "Základní barva"
+            },
+            "saturation": {
+                "name": "Sytost při kalibraci"
+            },
+            "scalerfwversion": {
+                "name": "Verze firmwaru škálovače"
+            },
+            "sourmenu": {
+                "name": "Nabídka vstupů",
+                "state": {
+                    "off": "Vypnuto",
+                    "on": "Zapnuto"
+                }
+            },
+            "sysfwversion": {
+                "name": "Verze firmwaru systému"
+            },
+            "tint": {
+                "name": "Odstín"
+            },
+            "tmp1": {
+                "name": "Vnitřní teplota"
             }
         },
         "switch": {

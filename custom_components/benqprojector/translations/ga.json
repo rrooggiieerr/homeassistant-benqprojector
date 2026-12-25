@@ -269,6 +269,43 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Luas lucht leanúna 1"
+            },
+            "fan2": {
+                "name": "Luas lucht leanúna 2"
+            },
+            "fan3": {
+                "name": "Luas lucht leanúna 3"
+            },
+            "fleshtone": {
+                "name": "Ton craicinn"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Gnóthachan"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Ton datha"
+            },
+            "lampcustom": {
+                "name": "Leibhéal solais saincheaptha"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
+            "led": {
+                "name": "Táscaire LED",
+                "state": {
+                    "off": "As",
+                    "on": "Ar siúl"
+                }
+            },
             "ltim": {
                 "name": "Am lampa"
             },
@@ -277,6 +314,41 @@
             },
             "ltim2": {
                 "name": "Am lampa 2"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Roghchlár ar an scáileán",
+                "state": {
+                    "off": "As",
+                    "on": "Ar siúl"
+                }
+            },
+            "primcr": {
+                "name": "Bundath"
+            },
+            "saturation": {
+                "name": "Sáithiú"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Roghchlár foinsí",
+                "state": {
+                    "off": "As",
+                    "on": "Ar siúl"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Lí"
+            },
+            "tmp1": {
+                "name": "Teocht inmheánach"
             }
         },
         "switch": {
