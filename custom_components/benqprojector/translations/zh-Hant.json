@@ -5,7 +5,7 @@
         },
         "error": {
             "cannot_connect": "連線失敗",
-            "cannot_detect_model_when_off": "在投影機關閉時無法偵測型號，請開啟投影機並重試",
+            "cannot_detect_model_when_off": "投影機關機時無法辨識型號，請開機後再試一次",
             "nonexisting_serial_port": "序列埠不存在",
             "not_same_device": "這不是已設定的投影機",
             "unknown": "未預期錯誤"
@@ -13,11 +13,11 @@
         "step": {
             "reconfigure": {
                 "data": {
-                    "baud_rate": "傳輸率",
+                    "baud_rate": "傳輸速率",
                     "serial_port": "序列埠"
                 },
                 "data_description": {
-                    "baud_rate": "投影機設定的鮑率。",
+                    "baud_rate": "投影機的傳輸速率。",
                     "serial_port": "BenQ 投影機所連接的序列埠。"
                 },
                 "description": "我在開發與維護此整合上投入了大量時間與心力。如果您覺得它實用，請考慮透過[在 GitHub 上贊助我]({github_sponsors_url})或[請我喝杯咖啡 ☕️]({buymeacoffee_url})來支持它的持續開發。\n\n非常感謝您的支持，這讓我有動力繼續開發與維護此整合！",
@@ -25,14 +25,14 @@
             },
             "user": {
                 "data": {
-                    "baud_rate": "傳輸率",
+                    "baud_rate": "傳輸速率",
                     "serial_port": "序列埠"
                 },
                 "data_description": {
-                    "baud_rate": "投影機設定的鮑率。",
+                    "baud_rate": "投影機的傳輸速率。",
                     "serial_port": "BenQ 投影機所連接的序列埠。"
                 },
-                "description": "部分投影機關閉時無法被偵測到。如果投影機目前處於關閉狀態，請開啟投影機後再試一次。\n\n我在開發與維護此整合上投入了大量時間與心力。如果您覺得它實用，請考慮透過[在 GitHub 上贊助我]({github_sponsors_url})或[請我喝杯咖啡 ☕️]({buymeacoffee_url})來支持它的持續開發。\n\n非常感謝您的支持，這讓我有動力繼續開發與維護此整合！",
+                "description": "部分投影機在關機時無法被偵測到。如果投影機已關機，請開機後再試一次。\n\n我在開發與維護此整合上投入了大量時間與心力。如果您覺得它實用，請考慮透過[在 GitHub 上贊助我]({github_sponsors_url})或[請我喝杯咖啡 ☕️]({buymeacoffee_url})來支持它的持續開發。\n\n非常感謝您的支持，這讓我有動力繼續開發與維護此整合！",
                 "title": "BenQ 投影機"
             }
         }
@@ -60,7 +60,7 @@
                             "smartsystem": "智慧系統",
                             "svid": "S-Video",
                             "usbdisplay": "USB 顯示",
-                            "usbreader": "USB 裝置",
+                            "usbreader": "USB 讀取器",
                             "vid": "複合視訊",
                             "wireless": "無線",
                             "ypbr": "色差",
@@ -82,13 +82,13 @@
                 "name": "亮度"
             },
             "color": {
-                "name": "顏色"
+                "name": "色彩"
             },
             "con": {
-                "name": "對比度"
+                "name": "對比"
             },
             "gamma": {
-                "name": "灰階係數"
+                "name": "Gamma"
             },
             "ggain": {
                 "name": "綠色增益"
@@ -125,16 +125,16 @@
             "3d": {
                 "name": "3D 模式",
                 "state": {
-                    "2d3d": "2D轉3D",
+                    "2d3d": "2D 轉 3D",
                     "auto": "自動",
-                    "da": "停用反向",
+                    "da": "停用同步反轉",
                     "fp": "幀封裝",
-                    "fs": "幀序列",
-                    "iv": "反向",
+                    "fs": "影格順序",
+                    "iv": "同步反轉",
                     "nvidia": "NVIDIA",
                     "off": "關閉",
-                    "sbs": "並排",
-                    "tb": "頂部-底部"
+                    "sbs": "左右併列",
+                    "tb": "頂端-底部"
                 }
             },
             "appmod": {
@@ -210,11 +210,11 @@
             "ct": {
                 "name": "色溫",
                 "state": {
-                    "cool": "冷",
+                    "cool": "冷色",
                     "cooler": "較冷",
                     "native": "原始",
                     "normal": "正常",
-                    "warm": "暖",
+                    "warm": "暖色",
                     "warmer": "較暖"
                 }
             },
@@ -270,13 +270,13 @@
         },
         "sensor": {
             "ltim": {
-                "name": "燈泡時數"
+                "name": "燈泡使用時間"
             },
             "ltim1": {
-                "name": "燈泡 1 時數"
+                "name": "燈泡 1 使用時間"
             },
             "ltim2": {
-                "name": "燈泡 2 時數"
+                "name": "燈泡 2 使用時間"
             }
         },
         "switch": {
@@ -356,10 +356,10 @@
             "message": "未知裝置 {device_id}"
         },
         "value_unknown": {
-            "message": "尚不知道 {entity} 的目前值"
+            "message": "{entity} 的目前值尚不明確"
         },
         "volume_failed": {
-            "message": "無法變更投影機的音量"
+            "message": "無法調整投影機的音量"
         }
     },
     "options": {
