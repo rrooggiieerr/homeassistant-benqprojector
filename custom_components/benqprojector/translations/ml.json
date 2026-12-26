@@ -269,6 +269,36 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "ഫാൻ 1 വേഗത"
+            },
+            "fan2": {
+                "name": "ഫാൻ 2 വേഗത"
+            },
+            "fan3": {
+                "name": "ഫാൻ 3 വേഗത"
+            },
+            "fleshtone": {
+                "name": "ചർമ്മനിറം"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "ഗെയിൻ"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "വർണ്ണഭാവം"
+            },
+            "lampcustom": {
+                "name": "ഇഷ്‌ടാനുസൃത പ്രകാശനില"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
             "ltim": {
                 "name": "ലാമ്പ് സമയം"
             },
@@ -277,6 +307,41 @@
             },
             "ltim2": {
                 "name": "ലാമ്പ് 2 സമയം"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "സ്‌ക്രീൻ മെനു",
+                "state": {
+                    "off": "ഓഫ്",
+                    "on": "ഓൺ"
+                }
+            },
+            "primcr": {
+                "name": "പ്രാഥമിക നിറം"
+            },
+            "saturation": {
+                "name": "സാന്ദ്രത"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "ഉറവിട മെനു",
+                "state": {
+                    "off": "ഓഫ്",
+                    "on": "ഓൺ"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "നിറഭേദം"
+            },
+            "tmp1": {
+                "name": "ആന്തരിക താപനില"
             }
         },
         "switch": {

@@ -269,6 +269,36 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Velocità ventola 1"
+            },
+            "fan2": {
+                "name": "Velocità ventola 2"
+            },
+            "fan3": {
+                "name": "Velocità ventola 3"
+            },
+            "fleshtone": {
+                "name": "Tonalità della pelle"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Guadagno"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Tonalità"
+            },
+            "lampcustom": {
+                "name": "Livello luce personalizzato"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
             "ltim": {
                 "name": "Ore lampada"
             },
@@ -277,6 +307,41 @@
             },
             "ltim2": {
                 "name": "Ore lampada 2"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Menu a schermo",
+                "state": {
+                    "off": "Spento",
+                    "on": "Acceso"
+                }
+            },
+            "primcr": {
+                "name": "Colore primario"
+            },
+            "saturation": {
+                "name": "Saturazione"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Menu sorgenti",
+                "state": {
+                    "off": "Spento",
+                    "on": "Acceso"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Tinta"
+            },
+            "tmp1": {
+                "name": "Temperatura interna"
             }
         },
         "switch": {

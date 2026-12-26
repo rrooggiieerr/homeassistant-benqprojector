@@ -269,6 +269,36 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "팬 1 회전 속도"
+            },
+            "fan2": {
+                "name": "팬 2 회전 속도"
+            },
+            "fan3": {
+                "name": "팬 3 회전 속도"
+            },
+            "fleshtone": {
+                "name": "피부색"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "게인"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "색상"
+            },
+            "lampcustom": {
+                "name": "사용자 지정 광량"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
             "ltim": {
                 "name": "램프 사용 시간"
             },
@@ -277,6 +307,41 @@
             },
             "ltim2": {
                 "name": "램프 2 사용 시간"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "화면 메뉴",
+                "state": {
+                    "off": "꺼짐",
+                    "on": "켜짐"
+                }
+            },
+            "primcr": {
+                "name": "기본색"
+            },
+            "saturation": {
+                "name": "채도"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "입력 소스 메뉴",
+                "state": {
+                    "off": "꺼짐",
+                    "on": "켜짐"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "색조"
+            },
+            "tmp1": {
+                "name": "내부 온도"
             }
         },
         "switch": {

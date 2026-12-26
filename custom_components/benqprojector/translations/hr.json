@@ -269,6 +269,36 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Brzina ventilatora 1"
+            },
+            "fan2": {
+                "name": "Brzina ventilatora 2"
+            },
+            "fan3": {
+                "name": "Brzina ventilatora 3"
+            },
+            "fleshtone": {
+                "name": "Ton kože"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Pojačanje"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Ton boje"
+            },
+            "lampcustom": {
+                "name": "Prilagođena razina svjetla"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
             "ltim": {
                 "name": "Vrijeme lampe"
             },
@@ -277,6 +307,41 @@
             },
             "ltim2": {
                 "name": "Vrijeme lampe 2"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Izbornik na zaslonu",
+                "state": {
+                    "off": "Isključeno",
+                    "on": "Uključeno"
+                }
+            },
+            "primcr": {
+                "name": "Primarna boja"
+            },
+            "saturation": {
+                "name": "Zasićenost"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Izbornik izvora",
+                "state": {
+                    "off": "Isključeno",
+                    "on": "Uključeno"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Nijansa"
+            },
+            "tmp1": {
+                "name": "Unutarnja temperatura"
             }
         },
         "switch": {

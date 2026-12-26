@@ -269,6 +269,36 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Tốc độ quạt 1"
+            },
+            "fan2": {
+                "name": "Tốc độ quạt 2"
+            },
+            "fan3": {
+                "name": "Tốc độ quạt 3"
+            },
+            "fleshtone": {
+                "name": "Tông màu da"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Độ khuếch đại"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Sắc màu"
+            },
+            "lampcustom": {
+                "name": "Mức sáng tùy chỉnh"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
             "ltim": {
                 "name": "Thời gian đèn"
             },
@@ -277,6 +307,41 @@
             },
             "ltim2": {
                 "name": "Thời gian đèn 2"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Menu trên màn hình",
+                "state": {
+                    "off": "Tắt",
+                    "on": "Bật"
+                }
+            },
+            "primcr": {
+                "name": "Màu chính"
+            },
+            "saturation": {
+                "name": "Độ bão hòa"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Menu nguồn vào",
+                "state": {
+                    "off": "Tắt",
+                    "on": "Bật"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Sắc độ"
+            },
+            "tmp1": {
+                "name": "Nhiệt độ bên trong"
             }
         },
         "switch": {

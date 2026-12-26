@@ -269,6 +269,36 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Rapido de ventumilo 1"
+            },
+            "fan2": {
+                "name": "Rapido de ventumilo 2"
+            },
+            "fan3": {
+                "name": "Rapido de ventumilo 3"
+            },
+            "fleshtone": {
+                "name": "Haŭtnuanco"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Amplifo"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Kolortono"
+            },
+            "lampcustom": {
+                "name": "Propra lumnivelo"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
             "ltim": {
                 "name": "Lampa tempo"
             },
@@ -277,6 +307,41 @@
             },
             "ltim2": {
                 "name": "Tempo de lampo 2"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Ekrana menuo",
+                "state": {
+                    "off": "Malŝaltita",
+                    "on": "Ŝaltita"
+                }
+            },
+            "primcr": {
+                "name": "Ĉefa koloro"
+            },
+            "saturation": {
+                "name": "Satureco"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Fonta menuo",
+                "state": {
+                    "off": "Malŝaltita",
+                    "on": "Ŝaltita"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Nuanco"
+            },
+            "tmp1": {
+                "name": "Interna temperaturo"
             }
         },
         "switch": {

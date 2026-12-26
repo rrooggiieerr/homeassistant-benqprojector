@@ -269,6 +269,36 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Брзина на вентилатор 1"
+            },
+            "fan2": {
+                "name": "Брзина на вентилатор 2"
+            },
+            "fan3": {
+                "name": "Брзина на вентилатор 3"
+            },
+            "fleshtone": {
+                "name": "Тон на кожа"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Засилување"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Тон на бојата"
+            },
+            "lampcustom": {
+                "name": "Приспособено ниво на светлина"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
             "ltim": {
                 "name": "Време на ламбата"
             },
@@ -277,6 +307,41 @@
             },
             "ltim2": {
                 "name": "Време на ламба 2"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Мени на екранот",
+                "state": {
+                    "off": "Исклучено",
+                    "on": "Вклучено"
+                }
+            },
+            "primcr": {
+                "name": "Основна боја"
+            },
+            "saturation": {
+                "name": "Заситеност"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Мени за извори",
+                "state": {
+                    "off": "Исклучено",
+                    "on": "Вклучено"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Нијанса"
+            },
+            "tmp1": {
+                "name": "Внатрешна температура"
             }
         },
         "switch": {

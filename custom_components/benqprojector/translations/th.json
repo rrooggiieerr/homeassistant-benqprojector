@@ -269,6 +269,36 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "ความเร็วพัดลม 1"
+            },
+            "fan2": {
+                "name": "ความเร็วพัดลม 2"
+            },
+            "fan3": {
+                "name": "ความเร็วพัดลม 3"
+            },
+            "fleshtone": {
+                "name": "สีผิว"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "เกน"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "เฉดสี"
+            },
+            "lampcustom": {
+                "name": "ระดับแสงที่กำหนดเอง"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
             "ltim": {
                 "name": "เวลาหลอด"
             },
@@ -277,6 +307,41 @@
             },
             "ltim2": {
                 "name": "เวลาหลอด 2"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "เมนูบนหน้าจอ",
+                "state": {
+                    "off": "ปิด",
+                    "on": "เปิด"
+                }
+            },
+            "primcr": {
+                "name": "แม่สี"
+            },
+            "saturation": {
+                "name": "ความอิ่มตัว"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "เมนูแหล่งสัญญาณ",
+                "state": {
+                    "off": "ปิด",
+                    "on": "เปิด"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "โทนสี"
+            },
+            "tmp1": {
+                "name": "อุณหภูมิภายใน"
             }
         },
         "switch": {

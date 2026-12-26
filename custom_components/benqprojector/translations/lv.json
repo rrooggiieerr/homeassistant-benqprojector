@@ -269,6 +269,36 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Ventilatora Nr. 1 ātrums"
+            },
+            "fan2": {
+                "name": "Ventilatora Nr. 2 ātrums"
+            },
+            "fan3": {
+                "name": "Ventilatora Nr. 3 ātrums"
+            },
+            "fleshtone": {
+                "name": "Ādas tonis"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Pastiprinājums"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Krāsas tonis"
+            },
+            "lampcustom": {
+                "name": "Pielāgots gaismas līmenis"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
             "ltim": {
                 "name": "Lampas laiks"
             },
@@ -277,6 +307,41 @@
             },
             "ltim2": {
                 "name": "2. lampas laiks"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Ekrāna izvēlne",
+                "state": {
+                    "off": "Izslēgts",
+                    "on": "Ieslēgts"
+                }
+            },
+            "primcr": {
+                "name": "Pamatkrāsa"
+            },
+            "saturation": {
+                "name": "Piesātinājums"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Avotu izvēlne",
+                "state": {
+                    "off": "Izslēgts",
+                    "on": "Ieslēgts"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Nokrāsa"
+            },
+            "tmp1": {
+                "name": "Iekšējā temperatūra"
             }
         },
         "switch": {

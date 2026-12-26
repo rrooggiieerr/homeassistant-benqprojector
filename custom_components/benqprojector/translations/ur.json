@@ -269,6 +269,36 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "پنکھے 1 کی رفتار"
+            },
+            "fan2": {
+                "name": "پنکھے 2 کی رفتار"
+            },
+            "fan3": {
+                "name": "پنکھے 3 کی رفتار"
+            },
+            "fleshtone": {
+                "name": "جلد کی رنگت"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "گین"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "رنگ کا سایہ"
+            },
+            "lampcustom": {
+                "name": "روشنی کی حسب ضرورت سطح"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
             "ltim": {
                 "name": "لیمپ کا وقت"
             },
@@ -277,6 +307,41 @@
             },
             "ltim2": {
                 "name": "لیمپ 2 کا وقت"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "اسکرین مینو",
+                "state": {
+                    "off": "بند",
+                    "on": "آن"
+                }
+            },
+            "primcr": {
+                "name": "بنیادی رنگ"
+            },
+            "saturation": {
+                "name": "رنگ کی شدت"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "ماخذ کا مینو",
+                "state": {
+                    "off": "بند",
+                    "on": "آن"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "رنگت"
+            },
+            "tmp1": {
+                "name": "اندرونی درجہ حرارت"
             }
         },
         "switch": {

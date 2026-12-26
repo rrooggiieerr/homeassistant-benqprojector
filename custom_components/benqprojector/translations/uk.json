@@ -269,6 +269,36 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Швидкість вентилятора 1"
+            },
+            "fan2": {
+                "name": "Швидкість вентилятора 2"
+            },
+            "fan3": {
+                "name": "Швидкість вентилятора 3"
+            },
+            "fleshtone": {
+                "name": "Тон шкіри"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Підсилення"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Колірний тон"
+            },
+            "lampcustom": {
+                "name": "Власний рівень освітлення"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
             "ltim": {
                 "name": "Час лампи"
             },
@@ -277,6 +307,41 @@
             },
             "ltim2": {
                 "name": "Час лампи 2"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Екранне меню",
+                "state": {
+                    "off": "Вимкнено",
+                    "on": "Увімкнено"
+                }
+            },
+            "primcr": {
+                "name": "Основний колір"
+            },
+            "saturation": {
+                "name": "Насиченість"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Меню джерел",
+                "state": {
+                    "off": "Вимкнено",
+                    "on": "Увімкнено"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Відтінок"
+            },
+            "tmp1": {
+                "name": "Внутрішня температура"
             }
         },
         "switch": {

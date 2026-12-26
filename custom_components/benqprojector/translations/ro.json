@@ -269,6 +269,36 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Viteza ventilatorului 1"
+            },
+            "fan2": {
+                "name": "Viteza ventilatorului 2"
+            },
+            "fan3": {
+                "name": "Viteza ventilatorului 3"
+            },
+            "fleshtone": {
+                "name": "Tonul pielii"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Amplificare"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Nuanță"
+            },
+            "lampcustom": {
+                "name": "Nivel de lumină personalizat"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
             "ltim": {
                 "name": "Timp lampă"
             },
@@ -277,6 +307,41 @@
             },
             "ltim2": {
                 "name": "Timp lampă 2"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Meniu pe ecran",
+                "state": {
+                    "off": "Oprit",
+                    "on": "Pornit"
+                }
+            },
+            "primcr": {
+                "name": "Culoare primară"
+            },
+            "saturation": {
+                "name": "Saturație"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Meniu surse",
+                "state": {
+                    "off": "Oprit",
+                    "on": "Pornit"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Tentă"
+            },
+            "tmp1": {
+                "name": "Temperatură internă"
             }
         },
         "switch": {

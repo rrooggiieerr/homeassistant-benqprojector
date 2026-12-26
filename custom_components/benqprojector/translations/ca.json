@@ -269,6 +269,36 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Velocitat del ventilador 1"
+            },
+            "fan2": {
+                "name": "Velocitat del ventilador 2"
+            },
+            "fan3": {
+                "name": "Velocitat del ventilador 3"
+            },
+            "fleshtone": {
+                "name": "To de pell"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Guany"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "To del color"
+            },
+            "lampcustom": {
+                "name": "Nivell de llum personalitzat"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
             "ltim": {
                 "name": "Temps de la làmpada"
             },
@@ -277,6 +307,41 @@
             },
             "ltim2": {
                 "name": "Temps de la làmpada 2"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Menú en pantalla",
+                "state": {
+                    "off": "OFF",
+                    "on": "ON"
+                }
+            },
+            "primcr": {
+                "name": "Color primari"
+            },
+            "saturation": {
+                "name": "Saturació"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Menú de fonts",
+                "state": {
+                    "off": "OFF",
+                    "on": "ON"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Matís"
+            },
+            "tmp1": {
+                "name": "Temperatura interna"
             }
         },
         "switch": {

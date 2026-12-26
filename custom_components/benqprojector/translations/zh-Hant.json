@@ -269,6 +269,36 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "風扇 1 轉速"
+            },
+            "fan2": {
+                "name": "風扇 2 轉速"
+            },
+            "fan3": {
+                "name": "風扇 3 轉速"
+            },
+            "fleshtone": {
+                "name": "膚色"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "增益"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "色相"
+            },
+            "lampcustom": {
+                "name": "自訂光源亮度"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
             "ltim": {
                 "name": "燈泡時數"
             },
@@ -277,6 +307,41 @@
             },
             "ltim2": {
                 "name": "燈泡 2 時數"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "螢幕選單",
+                "state": {
+                    "off": "關閉",
+                    "on": "開啟"
+                }
+            },
+            "primcr": {
+                "name": "原色"
+            },
+            "saturation": {
+                "name": "飽和度"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "訊號源選單",
+                "state": {
+                    "off": "關閉",
+                    "on": "開啟"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "色調"
+            },
+            "tmp1": {
+                "name": "內部溫度"
             }
         },
         "switch": {

@@ -269,6 +269,36 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "ファン1の回転数"
+            },
+            "fan2": {
+                "name": "ファン2の回転数"
+            },
+            "fan3": {
+                "name": "ファン3の回転数"
+            },
+            "fleshtone": {
+                "name": "肌色"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "ゲイン"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "色相"
+            },
+            "lampcustom": {
+                "name": "カスタム光量"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
             "ltim": {
                 "name": "ランプ使用時間"
             },
@@ -277,6 +307,41 @@
             },
             "ltim2": {
                 "name": "ランプ2使用時間"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "画面メニュー",
+                "state": {
+                    "off": "オフ",
+                    "on": "オン"
+                }
+            },
+            "primcr": {
+                "name": "原色"
+            },
+            "saturation": {
+                "name": "彩度"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "入力ソースメニュー",
+                "state": {
+                    "off": "オフ",
+                    "on": "オン"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "色合い"
+            },
+            "tmp1": {
+                "name": "内部温度"
             }
         },
         "switch": {

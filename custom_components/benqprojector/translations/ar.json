@@ -269,6 +269,36 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "سرعة المروحة 1"
+            },
+            "fan2": {
+                "name": "سرعة المروحة 2"
+            },
+            "fan3": {
+                "name": "سرعة المروحة 3"
+            },
+            "fleshtone": {
+                "name": "لون البشرة"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "الكسب"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "درجة اللون"
+            },
+            "lampcustom": {
+                "name": "مستوى الإضاءة المخصص"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
             "ltim": {
                 "name": "وقت المصباح"
             },
@@ -277,6 +307,41 @@
             },
             "ltim2": {
                 "name": "وقت المصباح 2"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "القائمة على الشاشة",
+                "state": {
+                    "off": "إيقاف",
+                    "on": "تشغيل"
+                }
+            },
+            "primcr": {
+                "name": "اللون الأساسي"
+            },
+            "saturation": {
+                "name": "التشبع"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "قائمة المصادر",
+                "state": {
+                    "off": "إيقاف",
+                    "on": "تشغيل"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "الصبغة"
+            },
+            "tmp1": {
+                "name": "درجة الحرارة الداخلية"
             }
         },
         "switch": {

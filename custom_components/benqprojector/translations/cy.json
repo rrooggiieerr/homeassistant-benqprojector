@@ -269,6 +269,36 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Cyflymder gwyntyll 1"
+            },
+            "fan2": {
+                "name": "Cyflymder gwyntyll 2"
+            },
+            "fan3": {
+                "name": "Cyflymder gwyntyll 3"
+            },
+            "fleshtone": {
+                "name": "Tôn croen"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Ennill"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Tôn lliw"
+            },
+            "lampcustom": {
+                "name": "Lefel golau bersonol"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
             "ltim": {
                 "name": "Amser lamp"
             },
@@ -277,6 +307,41 @@
             },
             "ltim2": {
                 "name": "Amser lamp 2"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Dewislen ar y sgrin",
+                "state": {
+                    "off": "I ffwrdd",
+                    "on": "Ymlaen"
+                }
+            },
+            "primcr": {
+                "name": "Prif liw"
+            },
+            "saturation": {
+                "name": "Dirlawnder"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Dewislen ffynonellau",
+                "state": {
+                    "off": "I ffwrdd",
+                    "on": "Ymlaen"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Arlliw"
+            },
+            "tmp1": {
+                "name": "Tymheredd mewnol"
             }
         },
         "switch": {

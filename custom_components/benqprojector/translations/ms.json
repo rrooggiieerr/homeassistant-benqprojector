@@ -269,6 +269,36 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Kelajuan kipas 1"
+            },
+            "fan2": {
+                "name": "Kelajuan kipas 2"
+            },
+            "fan3": {
+                "name": "Kelajuan kipas 3"
+            },
+            "fleshtone": {
+                "name": "Tona kulit"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Gandaan"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Rona"
+            },
+            "lampcustom": {
+                "name": "Tahap cahaya tersuai"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
             "ltim": {
                 "name": "Masa lampu"
             },
@@ -277,6 +307,41 @@
             },
             "ltim2": {
                 "name": "Masa lampu 2"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Menu pada skrin",
+                "state": {
+                    "off": "Mati",
+                    "on": "Hidup"
+                }
+            },
+            "primcr": {
+                "name": "Warna primer"
+            },
+            "saturation": {
+                "name": "Ketepuan"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Menu sumber",
+                "state": {
+                    "off": "Mati",
+                    "on": "Hidup"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Seri warna"
+            },
+            "tmp1": {
+                "name": "Suhu dalaman"
             }
         },
         "switch": {

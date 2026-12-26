@@ -269,6 +269,36 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "விசிறி 1 வேகம்"
+            },
+            "fan2": {
+                "name": "விசிறி 2 வேகம்"
+            },
+            "fan3": {
+                "name": "விசிறி 3 வேகம்"
+            },
+            "fleshtone": {
+                "name": "தோல் நிறம்"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "ஆதாயம்"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "வண்ணச் சாயல்"
+            },
+            "lampcustom": {
+                "name": "தனிப்பயன் ஒளி அளவு"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
             "ltim": {
                 "name": "விளக்கு நேரம்"
             },
@@ -277,6 +307,41 @@
             },
             "ltim2": {
                 "name": "விளக்கு 2 நேரம்"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "திரை மெனு",
+                "state": {
+                    "off": "அணை",
+                    "on": "இயக்கு"
+                }
+            },
+            "primcr": {
+                "name": "முதன்மை நிறம்"
+            },
+            "saturation": {
+                "name": "செறிவு"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "மூல மெனு",
+                "state": {
+                    "off": "அணை",
+                    "on": "இயக்கு"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "சாயல்"
+            },
+            "tmp1": {
+                "name": "உள் வெப்பநிலை"
             }
         },
         "switch": {

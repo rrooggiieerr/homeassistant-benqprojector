@@ -269,6 +269,36 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Drehzahl Lüfter 1"
+            },
+            "fan2": {
+                "name": "Drehzahl Lüfter 2"
+            },
+            "fan3": {
+                "name": "Drehzahl Lüfter 3"
+            },
+            "fleshtone": {
+                "name": "Hautton"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Verstärkung"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Farbtonkalibrierung"
+            },
+            "lampcustom": {
+                "name": "Benutzerdefinierte Lichtleistung"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
             "ltim": {
                 "name": "Lampebetriebsziit"
             },
@@ -277,6 +307,41 @@
             },
             "ltim2": {
                 "name": "Lampe 2 Betriebsziit"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Bildschirmmenü",
+                "state": {
+                    "off": "Uus",
+                    "on": "Anne"
+                }
+            },
+            "primcr": {
+                "name": "Primärfarbe"
+            },
+            "saturation": {
+                "name": "Sättigung"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Quellenmenü",
+                "state": {
+                    "off": "Uus",
+                    "on": "Anne"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Farbton"
+            },
+            "tmp1": {
+                "name": "Innentemperatur"
             }
         },
         "switch": {

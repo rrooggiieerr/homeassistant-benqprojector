@@ -269,6 +269,36 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Ventilaatori 1 kiirus"
+            },
+            "fan2": {
+                "name": "Ventilaatori 2 kiirus"
+            },
+            "fan3": {
+                "name": "Ventilaatori 3 kiirus"
+            },
+            "fleshtone": {
+                "name": "Nahatoon"
+            },
+            "formatfwversion": {
+                "name": "Firmware Formatter"
+            },
+            "gain": {
+                "name": "Võimendus"
+            },
+            "gamma": {
+                "name": "Gamma"
+            },
+            "hue": {
+                "name": "Värvivarjund"
+            },
+            "lampcustom": {
+                "name": "Kohandatud valgustase"
+            },
+            "lanfwversion": {
+                "name": "Firmware LAN"
+            },
             "ltim": {
                 "name": "Lambi aeg"
             },
@@ -277,6 +307,41 @@
             },
             "ltim2": {
                 "name": "Lambi 2 aeg"
+            },
+            "mcufwversion": {
+                "name": "Firmware MCU"
+            },
+            "menu": {
+                "name": "Ekraanimenüü",
+                "state": {
+                    "off": "Väljas",
+                    "on": "Sees"
+                }
+            },
+            "primcr": {
+                "name": "Põhivärv"
+            },
+            "saturation": {
+                "name": "Küllastus"
+            },
+            "scalerfwversion": {
+                "name": "Firmware Scaler"
+            },
+            "sourmenu": {
+                "name": "Allikamenüü",
+                "state": {
+                    "off": "Väljas",
+                    "on": "Sees"
+                }
+            },
+            "sysfwversion": {
+                "name": "Firmware System"
+            },
+            "tint": {
+                "name": "Värvitoon"
+            },
+            "tmp1": {
+                "name": "Sisetemperatuur"
             }
         },
         "switch": {

@@ -25,7 +25,7 @@ Serial to network bridges, like [esp-link](https://github.com/jeelabs/esp-link),
 - Media player to turn the projector on and off, select the source, and control the volume and mute.
 - Entities for the settings the projector model supports, like the picture mode, aspect ratio, brightness, keystone, and lamp mode.
   Many are disabled by default.
-- Sensors for the lamp time.
+- Sensors for lamp time and model-specific telemetry.
 - Reconfigure the serial port or baud rate without removing the projector.
 - Send any command to the projector with the **Send command** and **Send Raw command** actions.
 
@@ -203,6 +203,16 @@ Settings with a choice, like **Picture Mode**, **Aspect Ratio**, **Audio Source*
 ### Sensors
 
 **Lamp Time**, or **Lamp 1 Time** and **Lamp 2 Time** on projectors with two lamps.
+
+On the W4000i and HT4550i, the projector library reports three fan speeds and
+the internal temperature at the configured polling interval. For faster fan
+readings, set the interval to 1 second in the integration options. This also
+affects the other regularly polled settings. The library reads the system, MCU,
+LAN, scaler and formatter firmware versions once each time the projector turns on.
+
+Enable the optional sensors on the device page to see the menu status,
+custom light level, tint, flesh tone, gamma and calibration values for the
+selected primary color. The library only polls settings with active listeners.
 
 ## Actions
 
