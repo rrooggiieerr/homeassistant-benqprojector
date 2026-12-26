@@ -126,13 +126,13 @@
                 "name": "Synchronisation 3D",
                 "state": {
                     "2d3d": "2D vers 3D",
-                    "auto": "Automatique",
+                    "auto": "Auto",
                     "da": "Désactiver Inverseur",
                     "fp": "Emballage de Cadres",
                     "fs": "Synchronisation Séquentielle",
                     "iv": "Inverseur",
                     "nvidia": "NVIDIA",
-                    "off": "Éteint",
+                    "off": "Désactivé",
                     "sbs": "Côté à Côté",
                     "tb": "Synchronisation Haut-Bas"
                 }
@@ -188,7 +188,7 @@
                     "anam": "Anamorphique",
                     "anam16_9": "Anamorphique 16:9",
                     "anam2_35": "Anamorphique 2.35:1",
-                    "auto": "Automatique",
+                    "auto": "Auto",
                     "lbox": "Letterbox",
                     "real": "Réel",
                     "wide": "Large"
@@ -200,7 +200,7 @@
                     "hdmi": "HDMI 1",
                     "hdmi2": "HDMI 2",
                     "hdmi3": "HDMI 3",
-                    "off": "Éteint",
+                    "off": "Désactivé",
                     "rgb": "Ordinateur 1",
                     "rgb2": "Ordinateur 2",
                     "vid": "Vidéo/S-Vidéo",
