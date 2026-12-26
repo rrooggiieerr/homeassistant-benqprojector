@@ -58,7 +58,7 @@
                             "rgb3": "电脑 3",
                             "sdi": "3G-SDI",
                             "smartsystem": "智能系统",
-                            "svid": "视频/S-Video",
+                            "svid": "S-Video",
                             "usbdisplay": "USB 显示",
                             "usbreader": "USB 设备",
                             "vid": "复合视频",
@@ -204,7 +204,7 @@
                     "rgb": "电脑 1",
                     "rgb2": "电脑 2",
                     "vid": "视频/S-Video",
-                    "ypbr": "复合视频"
+                    "ypbr": "分量视频"
                 }
             },
             "ct": {
@@ -248,10 +248,10 @@
             "pp": {
                 "name": "投影机位置",
                 "state": {
-                    "fc": "倒挂正投",
-                    "ft": "前",
-                    "rc": "倒挂背投",
-                    "re": "后"
+                    "fc": "吊装正投",
+                    "ft": "桌上正投",
+                    "rc": "吊装背投",
+                    "re": "桌上背投"
                 }
             },
             "rr": {
@@ -284,7 +284,7 @@
                 "name": "AMX 设备发现"
             },
             "autopower": {
-                "name": "信号电源"
+                "name": "信号开机"
             },
             "bc": {
                 "name": "Brilliant Color"
@@ -296,7 +296,7 @@
                 "name": "广播"
             },
             "directpower": {
-                "name": "直接电源"
+                "name": "直接开机"
             },
             "freeze": {
                 "name": "画面冻结"
@@ -305,7 +305,7 @@
                 "name": "高海拔模式"
             },
             "ins": {
-                "name": "直接开机"
+                "name": "即时开机"
             },
             "led": {
                 "name": "LED 指示灯"
@@ -314,7 +314,7 @@
                 "name": "灯泡省电模式"
             },
             "prjlogincode": {
-                "name": "密码"
+                "name": "投影登录代码"
             },
             "qas": {
                 "name": "快速自动搜索"
