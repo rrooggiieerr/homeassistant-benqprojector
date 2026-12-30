@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "منوی روی صفحه"
+            },
+            "sourmenu": {
+                "name": "منوی منبع"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "سرعت فن 1"
+            },
+            "fan2": {
+                "name": "سرعت فن 2"
+            },
+            "fan3": {
+                "name": "سرعت فن 3"
+            },
             "ltim": {
                 "name": "زمان لامپ"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "زمان لامپ 2"
+            },
+            "tmp1": {
+                "name": "دمای داخلی"
             }
         },
         "switch": {

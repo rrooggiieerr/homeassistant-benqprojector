@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Nabídka na obrazovce"
+            },
+            "sourmenu": {
+                "name": "Nabídka vstupů"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Otáčky ventilátoru 1"
+            },
+            "fan2": {
+                "name": "Otáčky ventilátoru 2"
+            },
+            "fan3": {
+                "name": "Otáčky ventilátoru 3"
+            },
             "ltim": {
                 "name": "Doba lampy"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "Doba lampy 2"
+            },
+            "tmp1": {
+                "name": "Vnitřní teplota"
             }
         },
         "switch": {

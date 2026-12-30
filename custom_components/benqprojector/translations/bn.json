@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "পর্দার মেনু"
+            },
+            "sourmenu": {
+                "name": "উৎস মেনু"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "ফ্যান 1 এর গতি"
+            },
+            "fan2": {
+                "name": "ফ্যান 2 এর গতি"
+            },
+            "fan3": {
+                "name": "ফ্যান 3 এর গতি"
+            },
             "ltim": {
                 "name": "ল্যাম্প সময়"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "ল্যাম্প 2 সময়"
+            },
+            "tmp1": {
+                "name": "অভ্যন্তরীণ তাপমাত্রা"
             }
         },
         "switch": {

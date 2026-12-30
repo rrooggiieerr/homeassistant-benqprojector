@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Bildschirmmenü"
+            },
+            "sourmenu": {
+                "name": "Quellenmenü"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Drehzahl Lüfter 1"
+            },
+            "fan2": {
+                "name": "Drehzahl Lüfter 2"
+            },
+            "fan3": {
+                "name": "Drehzahl Lüfter 3"
+            },
             "ltim": {
                 "name": "Lichtquellenbetriebsdauer"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "Betriebsdauer Lichtquelle 2"
+            },
+            "tmp1": {
+                "name": "Innentemperatur"
             }
         },
         "switch": {

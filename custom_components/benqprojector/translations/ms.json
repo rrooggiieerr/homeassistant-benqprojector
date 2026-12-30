@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Menu pada skrin"
+            },
+            "sourmenu": {
+                "name": "Menu sumber"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Kelajuan kipas 1"
+            },
+            "fan2": {
+                "name": "Kelajuan kipas 2"
+            },
+            "fan3": {
+                "name": "Kelajuan kipas 3"
+            },
             "ltim": {
                 "name": "Masa lampu"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "Masa lampu 2"
+            },
+            "tmp1": {
+                "name": "Suhu dalaman"
             }
         },
         "switch": {

@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Menyja në ekran"
+            },
+            "sourmenu": {
+                "name": "Menyja e burimeve"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Shpejtësia e ventilatorit 1"
+            },
+            "fan2": {
+                "name": "Shpejtësia e ventilatorit 2"
+            },
+            "fan3": {
+                "name": "Shpejtësia e ventilatorit 3"
+            },
             "ltim": {
                 "name": "Koha e llambës"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "Koha e llambës 2"
+            },
+            "tmp1": {
+                "name": "Temperatura e brendshme"
             }
         },
         "switch": {

@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "स्क्रीन मेनू"
+            },
+            "sourmenu": {
+                "name": "स्रोत मेनू"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "पंखे 1 की गति"
+            },
+            "fan2": {
+                "name": "पंखे 2 की गति"
+            },
+            "fan3": {
+                "name": "पंखे 3 की गति"
+            },
             "ltim": {
                 "name": "लैंप समय"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "लैंप 2 समय"
+            },
+            "tmp1": {
+                "name": "आंतरिक तापमान"
             }
         },
         "switch": {

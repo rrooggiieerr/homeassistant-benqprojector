@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Ekrano meniu"
+            },
+            "sourmenu": {
+                "name": "Šaltinių meniu"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Ventiliatoriaus Nr. 1 greitis"
+            },
+            "fan2": {
+                "name": "Ventiliatoriaus Nr. 2 greitis"
+            },
+            "fan3": {
+                "name": "Ventiliatoriaus Nr. 3 greitis"
+            },
             "ltim": {
                 "name": "Lempos laikas"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "2 lempos laikas"
+            },
+            "tmp1": {
+                "name": "Vidinė temperatūra"
             }
         },
         "switch": {

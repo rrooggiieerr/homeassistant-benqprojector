@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "תפריט מסך"
+            },
+            "sourmenu": {
+                "name": "תפריט מקורות"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "מהירות מאוורר 1"
+            },
+            "fan2": {
+                "name": "מהירות מאוורר 2"
+            },
+            "fan3": {
+                "name": "מהירות מאוורר 3"
+            },
             "ltim": {
                 "name": "זמן נורה"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "זמן נורה 2"
+            },
+            "tmp1": {
+                "name": "טמפרטורה פנימית"
             }
         },
         "switch": {

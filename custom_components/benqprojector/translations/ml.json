@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "സ്‌ക്രീൻ മെനു"
+            },
+            "sourmenu": {
+                "name": "ഉറവിട മെനു"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "ഫാൻ 1 വേഗത"
+            },
+            "fan2": {
+                "name": "ഫാൻ 2 വേഗത"
+            },
+            "fan3": {
+                "name": "ഫാൻ 3 വേഗത"
+            },
             "ltim": {
                 "name": "ലാമ്പ് സമയം"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "ലാമ്പ് 2 സമയം"
+            },
+            "tmp1": {
+                "name": "ആന്തരിക താപനില"
             }
         },
         "switch": {

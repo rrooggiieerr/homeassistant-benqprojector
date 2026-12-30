@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "画面メニュー"
+            },
+            "sourmenu": {
+                "name": "入力ソースメニュー"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "ファン1の回転数"
+            },
+            "fan2": {
+                "name": "ファン2の回転数"
+            },
+            "fan3": {
+                "name": "ファン3の回転数"
+            },
             "ltim": {
                 "name": "ランプ使用時間"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "ランプ2使用時間"
+            },
+            "tmp1": {
+                "name": "内部温度"
             }
         },
         "switch": {

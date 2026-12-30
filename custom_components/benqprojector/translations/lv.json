@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Ekrāna izvēlne"
+            },
+            "sourmenu": {
+                "name": "Avotu izvēlne"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Ventilatora Nr. 1 ātrums"
+            },
+            "fan2": {
+                "name": "Ventilatora Nr. 2 ātrums"
+            },
+            "fan3": {
+                "name": "Ventilatora Nr. 3 ātrums"
+            },
             "ltim": {
                 "name": "Lampas laiks"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "2. lampas laiks"
+            },
+            "tmp1": {
+                "name": "Iekšējā temperatūra"
             }
         },
         "switch": {

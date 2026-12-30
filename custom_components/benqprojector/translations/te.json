@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "తెర మెను"
+            },
+            "sourmenu": {
+                "name": "మూలం మెను"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "ఫ్యాన్ 1 వేగం"
+            },
+            "fan2": {
+                "name": "ఫ్యాన్ 2 వేగం"
+            },
+            "fan3": {
+                "name": "ఫ్యాన్ 3 వేగం"
+            },
             "ltim": {
                 "name": "ల్యాంప్ సమయం"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "ల్యాంప్ 2 సమయం"
+            },
+            "tmp1": {
+                "name": "అంతర్గత ఉష్ణోగ్రత"
             }
         },
         "switch": {

@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Ekrana menuo"
+            },
+            "sourmenu": {
+                "name": "Fonta menuo"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Rapido de ventumilo 1"
+            },
+            "fan2": {
+                "name": "Rapido de ventumilo 2"
+            },
+            "fan3": {
+                "name": "Rapido de ventumilo 3"
+            },
             "ltim": {
                 "name": "Lampa tempo"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "Tempo de lampo 2"
+            },
+            "tmp1": {
+                "name": "Interna temperaturo"
             }
         },
         "switch": {

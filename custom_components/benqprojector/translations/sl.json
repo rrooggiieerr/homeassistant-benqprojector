@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Zaslonski meni"
+            },
+            "sourmenu": {
+                "name": "Meni virov"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Hitrost ventilatorja 1"
+            },
+            "fan2": {
+                "name": "Hitrost ventilatorja 2"
+            },
+            "fan3": {
+                "name": "Hitrost ventilatorja 3"
+            },
             "ltim": {
                 "name": "Čas žarnice"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "Čas žarnice 2"
+            },
+            "tmp1": {
+                "name": "Notranja temperatura"
             }
         },
         "switch": {

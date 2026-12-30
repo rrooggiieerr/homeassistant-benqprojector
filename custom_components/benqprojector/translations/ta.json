@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "திரை மெனு"
+            },
+            "sourmenu": {
+                "name": "மூல மெனு"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "விசிறி 1 வேகம்"
+            },
+            "fan2": {
+                "name": "விசிறி 2 வேகம்"
+            },
+            "fan3": {
+                "name": "விசிறி 3 வேகம்"
+            },
             "ltim": {
                 "name": "விளக்கு நேரம்"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "விளக்கு 2 நேரம்"
+            },
+            "tmp1": {
+                "name": "உள் வெப்பநிலை"
             }
         },
         "switch": {

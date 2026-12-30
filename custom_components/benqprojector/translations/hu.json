@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Képernyőmenü"
+            },
+            "sourmenu": {
+                "name": "Forrásmenü"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "1. ventilátor fordulatszáma"
+            },
+            "fan2": {
+                "name": "2. ventilátor fordulatszáma"
+            },
+            "fan3": {
+                "name": "3. ventilátor fordulatszáma"
+            },
             "ltim": {
                 "name": "Lámpaidő"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "2. lámpa ideje"
+            },
+            "tmp1": {
+                "name": "Belső hőmérséklet"
             }
         },
         "switch": {

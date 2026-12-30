@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Skermmenu"
+            },
+            "sourmenu": {
+                "name": "Boarnemenu"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Faasje fan fentilator 1"
+            },
+            "fan2": {
+                "name": "Faasje fan fentilator 2"
+            },
+            "fan3": {
+                "name": "Faasje fan fentilator 3"
+            },
             "ltim": {
                 "name": "Lamptiid"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "Lamp 2-tiid"
+            },
+            "tmp1": {
+                "name": "Ynterne temperatuer"
             }
         },
         "switch": {

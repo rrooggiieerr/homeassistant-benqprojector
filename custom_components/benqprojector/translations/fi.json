@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Näyttövalikko"
+            },
+            "sourmenu": {
+                "name": "Lähdevalikko"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Tuulettimen 1 nopeus"
+            },
+            "fan2": {
+                "name": "Tuulettimen 2 nopeus"
+            },
+            "fan3": {
+                "name": "Tuulettimen 3 nopeus"
+            },
             "ltim": {
                 "name": "Lampun aika"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "Lampun 2 aika"
+            },
+            "tmp1": {
+                "name": "Sisälämpötila"
             }
         },
         "switch": {

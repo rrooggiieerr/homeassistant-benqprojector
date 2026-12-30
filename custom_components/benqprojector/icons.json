@@ -1,5 +1,13 @@
 {
   "entity": {
+    "binary_sensor": {
+      "menu": {
+        "default": "mdi:menu"
+      },
+      "sourmenu": {
+        "default": "mdi:video-input-hdmi"
+      }
+    },
     "media_player": {
       "projector": {
         "default": "mdi:projector",
@@ -89,6 +97,15 @@
       }
     },
     "sensor": {
+      "fan1": {
+        "default": "mdi:fan"
+      },
+      "fan2": {
+        "default": "mdi:fan"
+      },
+      "fan3": {
+        "default": "mdi:fan"
+      },
       "ltim": {
         "default": "mdi:timer-outline"
       },
@@ -97,6 +114,9 @@
       },
       "ltim2": {
         "default": "mdi:timer-outline"
+      },
+      "tmp1": {
+        "default": "mdi:thermometer"
       }
     },
     "switch": {

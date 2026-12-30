@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Meniu pe ecran"
+            },
+            "sourmenu": {
+                "name": "Meniu surse"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Viteza ventilatorului 1"
+            },
+            "fan2": {
+                "name": "Viteza ventilatorului 2"
+            },
+            "fan3": {
+                "name": "Viteza ventilatorului 3"
+            },
             "ltim": {
                 "name": "Timp lampă"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "Timp lampă 2"
+            },
+            "tmp1": {
+                "name": "Temperatură internă"
             }
         },
         "switch": {

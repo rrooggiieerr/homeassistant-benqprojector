@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Ekraanimenüü"
+            },
+            "sourmenu": {
+                "name": "Allikamenüü"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Ventilaatori 1 kiirus"
+            },
+            "fan2": {
+                "name": "Ventilaatori 2 kiirus"
+            },
+            "fan3": {
+                "name": "Ventilaatori 3 kiirus"
+            },
             "ltim": {
                 "name": "Lambi aeg"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "Lambi 2 aeg"
+            },
+            "tmp1": {
+                "name": "Sisetemperatuur"
             }
         },
         "switch": {

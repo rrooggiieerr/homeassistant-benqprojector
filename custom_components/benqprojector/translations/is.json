@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Skjávalmynd"
+            },
+            "sourmenu": {
+                "name": "Valmynd inntaka"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Hraði viftu 1"
+            },
+            "fan2": {
+                "name": "Hraði viftu 2"
+            },
+            "fan3": {
+                "name": "Hraði viftu 3"
+            },
             "ltim": {
                 "name": "Perutími"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "Tími peru 2"
+            },
+            "tmp1": {
+                "name": "Innra hitastig"
             }
         },
         "switch": {

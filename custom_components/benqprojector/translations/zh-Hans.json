@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "屏幕菜单"
+            },
+            "sourmenu": {
+                "name": "信号源菜单"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "风扇 1 转速"
+            },
+            "fan2": {
+                "name": "风扇 2 转速"
+            },
+            "fan3": {
+                "name": "风扇 3 转速"
+            },
             "ltim": {
                 "name": "灯泡使用时间"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "灯泡 2 使用时间"
+            },
+            "tmp1": {
+                "name": "内部温度"
             }
         },
         "switch": {

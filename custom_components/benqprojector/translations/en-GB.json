@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "On-screen menu"
+            },
+            "sourmenu": {
+                "name": "Source menu"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Fan 1 speed"
+            },
+            "fan2": {
+                "name": "Fan 2 speed"
+            },
+            "fan3": {
+                "name": "Fan 3 speed"
+            },
             "ltim": {
                 "name": "Lamp Time"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "Lamp 2 Time"
+            },
+            "tmp1": {
+                "name": "Internal temperature"
             }
         },
         "switch": {

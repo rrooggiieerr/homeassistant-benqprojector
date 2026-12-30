@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Schermmenu"
+            },
+            "sourmenu": {
+                "name": "Bronmenu"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Toerental ventilator 1"
+            },
+            "fan2": {
+                "name": "Toerental ventilator 2"
+            },
+            "fan3": {
+                "name": "Toerental ventilator 3"
+            },
             "ltim": {
                 "name": "Lamp Tijd"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "Lamp 2 Tijd"
+            },
+            "tmp1": {
+                "name": "Interne temperatuur"
             }
         },
         "switch": {

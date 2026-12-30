@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Meni na ekranu"
+            },
+            "sourmenu": {
+                "name": "Meni izvora"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Brzina ventilatora 1"
+            },
+            "fan2": {
+                "name": "Brzina ventilatora 2"
+            },
+            "fan3": {
+                "name": "Brzina ventilatora 3"
+            },
             "ltim": {
                 "name": "Vreme lampe"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "Vreme lampe 2"
+            },
+            "tmp1": {
+                "name": "Unutrašnja temperatura"
             }
         },
         "switch": {

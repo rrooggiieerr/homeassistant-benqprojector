@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Roghchlár ar an scáileán"
+            },
+            "sourmenu": {
+                "name": "Roghchlár foinsí"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Luas lucht leanúna 1"
+            },
+            "fan2": {
+                "name": "Luas lucht leanúna 2"
+            },
+            "fan3": {
+                "name": "Luas lucht leanúna 3"
+            },
             "ltim": {
                 "name": "Am lampa"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "Am lampa 2"
+            },
+            "tmp1": {
+                "name": "Teocht inmheánach"
             }
         },
         "switch": {

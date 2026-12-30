@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Menu na tela"
+            },
+            "sourmenu": {
+                "name": "Menu de fontes"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Velocidade do ventilador 1"
+            },
+            "fan2": {
+                "name": "Velocidade do ventilador 2"
+            },
+            "fan3": {
+                "name": "Velocidade do ventilador 3"
+            },
             "ltim": {
                 "name": "Tempo da lâmpada"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "Tempo da lâmpada 2"
+            },
+            "tmp1": {
+                "name": "Temperatura interna"
             }
         },
         "switch": {

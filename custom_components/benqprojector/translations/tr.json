@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Ekran menüsü"
+            },
+            "sourmenu": {
+                "name": "Kaynak menüsü"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Fan 1 hızı"
+            },
+            "fan2": {
+                "name": "Fan 2 hızı"
+            },
+            "fan3": {
+                "name": "Fan 3 hızı"
+            },
             "ltim": {
                 "name": "Lamba süresi"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "Lamba 2 süresi"
+            },
+            "tmp1": {
+                "name": "İç sıcaklık"
             }
         },
         "switch": {

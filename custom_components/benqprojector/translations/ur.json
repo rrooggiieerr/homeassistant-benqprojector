@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "اسکرین مینو"
+            },
+            "sourmenu": {
+                "name": "ماخذ کا مینو"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "پنکھے 1 کی رفتار"
+            },
+            "fan2": {
+                "name": "پنکھے 2 کی رفتار"
+            },
+            "fan3": {
+                "name": "پنکھے 3 کی رفتار"
+            },
             "ltim": {
                 "name": "لیمپ کا وقت"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "لیمپ 2 کا وقت"
+            },
+            "tmp1": {
+                "name": "اندرونی درجہ حرارت"
             }
         },
         "switch": {

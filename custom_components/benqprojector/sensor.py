@@ -1,6 +1,7 @@
 """Creates Sensor entities for the BenQ Projector Home Assistant integration."""
 
 import logging
+from math import isfinite
 
 from benqprojector import BenQProjector
 from homeassistant.components.sensor import (
@@ -10,7 +11,12 @@ from homeassistant.components.sensor import (
     SensorStateClass,
 )
 from homeassistant.config_entries import ConfigEntry
-from homeassistant.const import EntityCategory, UnitOfTime
+from homeassistant.const import (
+    REVOLUTIONS_PER_MINUTE,
+    EntityCategory,
+    UnitOfTemperature,
+    UnitOfTime,
+)
 from homeassistant.core import HomeAssistant, callback
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 
@@ -31,9 +37,9 @@ async def async_setup_entry(
     """Set up the BenQ Projector sensors."""
     coordinator: BenQProjectorCoordinator = config_entry.runtime_data
 
-    entity_descriptions = []
+    lamp_time_descriptions = []
     if coordinator.supports_command("ltim2"):
-        entity_descriptions.append(
+        lamp_time_descriptions.append(
             SensorEntityDescription(
                 key="ltim",
                 translation_key="ltim1",
@@ -44,7 +50,7 @@ async def async_setup_entry(
                 suggested_display_precision=0,
             )
         )
-        entity_descriptions.append(
+        lamp_time_descriptions.append(
             SensorEntityDescription(
                 key="ltim2",
                 translation_key="ltim2",
@@ -56,7 +62,7 @@ async def async_setup_entry(
             )
         )
     elif coordinator.supports_command("ltim"):
-        entity_descriptions.append(
+        lamp_time_descriptions.append(
             SensorEntityDescription(
                 key="ltim",
                 translation_key="ltim",
@@ -68,13 +74,54 @@ async def async_setup_entry(
             )
         )
 
-    entities = [
+    measurement_descriptions = [
+        SensorEntityDescription(
+            key="fan1",
+            translation_key="fan1",
+            entity_category=EntityCategory.DIAGNOSTIC,
+            native_unit_of_measurement=REVOLUTIONS_PER_MINUTE,
+            state_class=SensorStateClass.MEASUREMENT,
+            suggested_display_precision=0,
+        ),
+        SensorEntityDescription(
+            key="fan2",
+            translation_key="fan2",
+            entity_category=EntityCategory.DIAGNOSTIC,
+            native_unit_of_measurement=REVOLUTIONS_PER_MINUTE,
+            state_class=SensorStateClass.MEASUREMENT,
+            suggested_display_precision=0,
+        ),
+        SensorEntityDescription(
+            key="fan3",
+            translation_key="fan3",
+            entity_category=EntityCategory.DIAGNOSTIC,
+            native_unit_of_measurement=REVOLUTIONS_PER_MINUTE,
+            state_class=SensorStateClass.MEASUREMENT,
+            suggested_display_precision=0,
+        ),
+        SensorEntityDescription(
+            key="tmp1",
+            translation_key="tmp1",
+            entity_category=EntityCategory.DIAGNOSTIC,
+            device_class=SensorDeviceClass.TEMPERATURE,
+            native_unit_of_measurement=UnitOfTemperature.CELSIUS,
+            state_class=SensorStateClass.MEASUREMENT,
+            suggested_display_precision=1,
+        ),
+    ]
+
+    entities: list[BenQProjectorSensor] = [
         BenQProjectorLampTimeSensor(
             coordinator, config_entry.entry_id, entity_description
         )
-        for entity_description in entity_descriptions
+        for entity_description in lamp_time_descriptions
         if coordinator.supports_command(entity_description.key)
     ]
+    entities.extend(
+        BenQProjectorMeasurementSensor(coordinator, config_entry.entry_id, description)
+        for description in measurement_descriptions
+        if coordinator.supports_command(description.key)
+    )
 
     async_add_entities(entities)
 
@@ -88,6 +135,11 @@ class BenQProjectorSensor(BenQEntity, SensorEntity):
         """Called when sensor is added to Home Assistant."""
         await super().async_added_to_hass()
 
+        self._set_initial_value()
+        self.async_write_ha_state()
+
+    def _set_initial_value(self) -> None:
+        """Read the initial value from the latest coordinator update."""
         if self.coordinator.data and (
             native_value := self.coordinator.data.get(self.entity_description.key)
         ):
@@ -96,8 +148,6 @@ class BenQProjectorSensor(BenQEntity, SensorEntity):
         else:
             _LOGGER.debug("%s is not available", self.entity_description.key)
             self._attr_available = False
-
-        self.async_write_ha_state()
 
     @callback
     def _handle_coordinator_update(self) -> None:
@@ -138,4 +188,39 @@ class BenQProjectorLampTimeSensor(BenQProjectorSensor):
                 )
                 self._attr_available = False
 
+            self.async_write_ha_state()
+
+
+class BenQProjectorMeasurementSensor(BenQProjectorSensor):
+    """Fan speed or temperature, available while the projector is running."""
+
+    def _set_initial_value(self) -> None:
+        """Pick up measurements received during setup, including zero RPM."""
+        if self.coordinator.power_status == BenQProjector.POWERSTATUS_ON:
+            key = self.entity_description.key
+            if key in self.coordinator.projector.values:
+                self._update_value(self.coordinator.projector.values[key])
+
+    def _update_value(self, value: str | float) -> None:
+        """Keep the last valid measurement until the projector turns off."""
+        try:
+            reading = float(value)
+        except TypeError, ValueError:
+            return
+        if isfinite(reading):
+            self._attr_native_value = reading
+            self._attr_available = True
+
+    @callback
+    def _handle_coordinator_update(self) -> None:
+        """Discard measurements when the projector leaves normal operation."""
+        if self.coordinator.power_status != BenQProjector.POWERSTATUS_ON:
+            if self._attr_available:
+                self._attr_available = False
+                self._attr_native_value = None
+                self.async_write_ha_state()
+            return
+        key = self.entity_description.key
+        if key in self.coordinator.data:
+            self._update_value(self.coordinator.data[key])
             self.async_write_ha_state()

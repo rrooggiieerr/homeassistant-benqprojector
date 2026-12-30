@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Skärmmeny"
+            },
+            "sourmenu": {
+                "name": "Källmeny"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -269,6 +277,15 @@
             }
         },
         "sensor": {
+            "fan1": {
+                "name": "Fläkthastighet 1"
+            },
+            "fan2": {
+                "name": "Fläkthastighet 2"
+            },
+            "fan3": {
+                "name": "Fläkthastighet 3"
+            },
             "ltim": {
                 "name": "Lamptid"
             },
@@ -277,6 +294,9 @@
             },
             "ltim2": {
                 "name": "Lampa 2-tid"
+            },
+            "tmp1": {
+                "name": "Intern temperatur"
             }
         },
         "switch": {
