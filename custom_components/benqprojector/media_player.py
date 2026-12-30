@@ -183,7 +183,10 @@ class BenQProjectorMediaPlayer(BenQEntity, MediaPlayerEntity):
         """Turn projector off."""
         if success := await self.coordinator.async_turn_off():
             self._attr_state = MediaPlayerState.OFF
-            self._attr_available = False
+            # Turning off also succeeds when the projector is already off
+            self._attr_available = (
+                self.coordinator.power_status == BenQProjector.POWERSTATUS_OFF
+            )
         return success
 
     @handle_benq_action_errors("volume_failed")
