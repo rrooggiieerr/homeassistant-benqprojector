@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "منوی روی صفحه"
+            },
+            "sourmenu": {
+                "name": "منوی منبع"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "کنتراست"
             },
+            "fleshtone": {
+                "name": "رنگ پوست"
+            },
+            "gain": {
+                "name": "بهره"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "اصلاح ذوزنقه‌ای افقی"
             },
+            "hue": {
+                "name": "فام"
+            },
             "keyst": {
                 "name": "اصلاح ذوزنقه‌ای"
+            },
+            "lampcustom": {
+                "name": "سطح نور سفارشی"
             },
             "micvol": {
                 "name": "بلندی صدای میکروفون"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "آفست قرمز"
             },
+            "saturation": {
+                "name": "اشباع"
+            },
             "sharp": {
                 "name": "وضوح"
+            },
+            "tint": {
+                "name": "ته‌رنگ"
             },
             "vkeystone": {
                 "name": "اصلاح ذوزنقه‌ای عمودی"
@@ -254,6 +280,17 @@
                     "re": "میز عقب"
                 }
             },
+            "primcr": {
+                "name": "رنگ اصلی",
+                "state": {
+                    "blue": "آبی",
+                    "cyan": "فیروزه‌ای",
+                    "green": "سبز",
+                    "magenta": "سرخابی",
+                    "red": "قرمز",
+                    "yellow": "زرد"
+                }
+            },
             "rr": {
                 "name": "گیرنده کنترل از راه دور",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "سرعت فن 3"
             },
-            "fleshtone": {
-                "name": "رنگ پوست"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "بهره"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "فام"
-            },
-            "lampcustom": {
-                "name": "سطح نور سفارشی"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "زمان لامپ"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "زمان لامپ 2"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "منوی روی صفحه",
-                "state": {
-                    "off": "خاموش",
-                    "on": "روشن"
-                }
-            },
-            "primcr": {
-                "name": "رنگ اصلی"
-            },
-            "saturation": {
-                "name": "اشباع"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "منوی منبع",
-                "state": {
-                    "off": "خاموش",
-                    "on": "روشن"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "ته‌رنگ"
             },
             "tmp1": {
                 "name": "دمای داخلی"

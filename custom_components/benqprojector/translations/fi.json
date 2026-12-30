@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Näyttövalikko"
+            },
+            "sourmenu": {
+                "name": "Lähdevalikko"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Kontrasti"
             },
+            "fleshtone": {
+                "name": "Ihonsävy"
+            },
+            "gain": {
+                "name": "Vahvistus"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Vaakasuora trapetsikorjaus"
             },
+            "hue": {
+                "name": "Värisävy"
+            },
             "keyst": {
                 "name": "Trapetsikorjaus"
+            },
+            "lampcustom": {
+                "name": "Mukautettu valotaso"
             },
             "micvol": {
                 "name": "Mikrofonin äänenvoimakkuus"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Punaisen siirtymä"
             },
+            "saturation": {
+                "name": "Värikylläisyys"
+            },
             "sharp": {
                 "name": "Terävyys"
+            },
+            "tint": {
+                "name": "Sävy"
             },
             "vkeystone": {
                 "name": "Pystysuora trapetsikorjaus"
@@ -254,6 +280,17 @@
                     "re": "Pöytä takana"
                 }
             },
+            "primcr": {
+                "name": "Pääväri",
+                "state": {
+                    "blue": "Sininen",
+                    "cyan": "Syaani",
+                    "green": "Vihreä",
+                    "magenta": "Magenta",
+                    "red": "Punainen",
+                    "yellow": "Keltainen"
+                }
+            },
             "rr": {
                 "name": "Kaukosäätimen vastaanotin",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Tuulettimen 3 nopeus"
             },
-            "fleshtone": {
-                "name": "Ihonsävy"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Vahvistus"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Värisävy"
-            },
-            "lampcustom": {
-                "name": "Mukautettu valotaso"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Lampun aika"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "Lampun 2 aika"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Näyttövalikko",
-                "state": {
-                    "off": "Pois",
-                    "on": "Päällä"
-                }
-            },
-            "primcr": {
-                "name": "Pääväri"
-            },
-            "saturation": {
-                "name": "Värikylläisyys"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Lähdevalikko",
-                "state": {
-                    "off": "Pois",
-                    "on": "Päällä"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Sävy"
             },
             "tmp1": {
                 "name": "Sisälämpötila"

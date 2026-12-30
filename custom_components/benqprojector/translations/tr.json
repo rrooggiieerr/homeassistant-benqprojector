@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Ekran menüsü"
+            },
+            "sourmenu": {
+                "name": "Kaynak menüsü"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Kontrast"
             },
+            "fleshtone": {
+                "name": "Cilt tonu"
+            },
+            "gain": {
+                "name": "Kazanç"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Yatay keystone düzeltmesi"
             },
+            "hue": {
+                "name": "Kalibrasyon tonu"
+            },
             "keyst": {
                 "name": "Keystone düzeltmesi"
+            },
+            "lampcustom": {
+                "name": "Özel ışık seviyesi"
             },
             "micvol": {
                 "name": "Mikrofon ses seviyesi"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Kırmızı ofseti"
             },
+            "saturation": {
+                "name": "Doygunluk"
+            },
             "sharp": {
                 "name": "Keskinlik"
+            },
+            "tint": {
+                "name": "Renk tonu"
             },
             "vkeystone": {
                 "name": "Dikey keystone düzeltmesi"
@@ -254,6 +280,17 @@
                     "re": "Arka masa"
                 }
             },
+            "primcr": {
+                "name": "Ana renk",
+                "state": {
+                    "blue": "Mavi",
+                    "cyan": "Camgöbeği",
+                    "green": "Yeşil",
+                    "magenta": "Macenta",
+                    "red": "Kırmızı",
+                    "yellow": "Sarı"
+                }
+            },
             "rr": {
                 "name": "Uzaktan kumanda alıcısı",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Fan 3 hızı"
             },
-            "fleshtone": {
-                "name": "Cilt tonu"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Kazanç"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Kalibrasyon tonu"
-            },
-            "lampcustom": {
-                "name": "Özel ışık seviyesi"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Lamba süresi"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "Lamba 2 süresi"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Ekran menüsü",
-                "state": {
-                    "off": "Kapalı",
-                    "on": "Açık"
-                }
-            },
-            "primcr": {
-                "name": "Ana renk"
-            },
-            "saturation": {
-                "name": "Doygunluk"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Kaynak menüsü",
-                "state": {
-                    "off": "Kapalı",
-                    "on": "Açık"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Renk tonu"
             },
             "tmp1": {
                 "name": "İç sıcaklık"

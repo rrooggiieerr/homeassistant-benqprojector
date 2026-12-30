@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Ekraanimenüü"
+            },
+            "sourmenu": {
+                "name": "Allikamenüü"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Kontrast"
             },
+            "fleshtone": {
+                "name": "Nahatoon"
+            },
+            "gain": {
+                "name": "Võimendus"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Horisontaalne trapetsikorrektsioon"
             },
+            "hue": {
+                "name": "Värvivarjund"
+            },
             "keyst": {
                 "name": "Trapetsikorrektsioon"
+            },
+            "lampcustom": {
+                "name": "Kohandatud valgustase"
             },
             "micvol": {
                 "name": "Mikrofoni helitugevus"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Punase nihe"
             },
+            "saturation": {
+                "name": "Küllastus"
+            },
             "sharp": {
                 "name": "Teravus"
+            },
+            "tint": {
+                "name": "Värvitoon"
             },
             "vkeystone": {
                 "name": "Vertikaalne trapetsikorrektsioon"
@@ -254,6 +280,17 @@
                     "re": "Laud taga"
                 }
             },
+            "primcr": {
+                "name": "Põhivärv",
+                "state": {
+                    "blue": "Sinine",
+                    "cyan": "Tsüaan",
+                    "green": "Roheline",
+                    "magenta": "Magenta",
+                    "red": "Punane",
+                    "yellow": "Kollane"
+                }
+            },
             "rr": {
                 "name": "Kaugjuhtimispuldi vastuvõtja",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Ventilaatori 3 kiirus"
             },
-            "fleshtone": {
-                "name": "Nahatoon"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Võimendus"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Värvivarjund"
-            },
-            "lampcustom": {
-                "name": "Kohandatud valgustase"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Lambi aeg"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "Lambi 2 aeg"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Ekraanimenüü",
-                "state": {
-                    "off": "Väljas",
-                    "on": "Sees"
-                }
-            },
-            "primcr": {
-                "name": "Põhivärv"
-            },
-            "saturation": {
-                "name": "Küllastus"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Allikamenüü",
-                "state": {
-                    "off": "Väljas",
-                    "on": "Sees"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Värvitoon"
             },
             "tmp1": {
                 "name": "Sisetemperatuur"

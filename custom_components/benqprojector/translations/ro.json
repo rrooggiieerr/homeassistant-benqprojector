@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Meniu pe ecran"
+            },
+            "sourmenu": {
+                "name": "Meniu surse"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Contrast"
             },
+            "fleshtone": {
+                "name": "Tonul pielii"
+            },
+            "gain": {
+                "name": "Amplificare"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Corecție trapez orizontală"
             },
+            "hue": {
+                "name": "Nuanță"
+            },
             "keyst": {
                 "name": "Corecție trapez"
+            },
+            "lampcustom": {
+                "name": "Nivel de lumină personalizat"
             },
             "micvol": {
                 "name": "Volum microfon"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Decalaj roșu"
             },
+            "saturation": {
+                "name": "Saturație"
+            },
             "sharp": {
                 "name": "Claritate"
+            },
+            "tint": {
+                "name": "Tentă"
             },
             "vkeystone": {
                 "name": "Corecție trapez verticală"
@@ -254,6 +280,17 @@
                     "re": "Masă spate"
                 }
             },
+            "primcr": {
+                "name": "Culoare primară",
+                "state": {
+                    "blue": "Albastru",
+                    "cyan": "Cian",
+                    "green": "Verde",
+                    "magenta": "Magenta",
+                    "red": "Roșu",
+                    "yellow": "Galben"
+                }
+            },
             "rr": {
                 "name": "Receptor telecomandă",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Viteza ventilatorului 3"
             },
-            "fleshtone": {
-                "name": "Tonul pielii"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Amplificare"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Nuanță"
-            },
-            "lampcustom": {
-                "name": "Nivel de lumină personalizat"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Timp lampă"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "Timp lampă 2"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Meniu pe ecran",
-                "state": {
-                    "off": "Oprit",
-                    "on": "Pornit"
-                }
-            },
-            "primcr": {
-                "name": "Culoare primară"
-            },
-            "saturation": {
-                "name": "Saturație"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Meniu surse",
-                "state": {
-                    "off": "Oprit",
-                    "on": "Pornit"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Tentă"
             },
             "tmp1": {
                 "name": "Temperatură internă"

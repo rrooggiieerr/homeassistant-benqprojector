@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Էկրանի ընտրացանկ"
+            },
+            "sourmenu": {
+                "name": "Աղբյուրի ընտրացանկ"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Կոնտրաստ"
             },
+            "fleshtone": {
+                "name": "Մաշկի երանգ"
+            },
+            "gain": {
+                "name": "Ուժեղացում"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Հորիզոնական սեղանաձև ուղղում"
             },
+            "hue": {
+                "name": "Գուներանգ"
+            },
             "keyst": {
                 "name": "Սեղանաձև ուղղում"
+            },
+            "lampcustom": {
+                "name": "Լույսի անհատական մակարդակ"
             },
             "micvol": {
                 "name": "Խոսափողի ձայնի ուժգնություն"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Կարմիրի շեղում"
             },
+            "saturation": {
+                "name": "Հագեցվածություն"
+            },
             "sharp": {
                 "name": "Սրություն"
+            },
+            "tint": {
+                "name": "Երանգ"
             },
             "vkeystone": {
                 "name": "Ուղղահայաց սեղանաձև ուղղում"
@@ -254,6 +280,17 @@
                     "re": "Սեղան հետևում"
                 }
             },
+            "primcr": {
+                "name": "Հիմնական գույն",
+                "state": {
+                    "blue": "Կապույտ",
+                    "cyan": "Երկնագույն",
+                    "green": "Կանաչ",
+                    "magenta": "Մանուշակագույն",
+                    "red": "Կարմիր",
+                    "yellow": "Դեղին"
+                }
+            },
             "rr": {
                 "name": "Հեռակառավարման ընդունիչ",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Օդափոխիչ 3 արագություն"
             },
-            "fleshtone": {
-                "name": "Մաշկի երանգ"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Ուժեղացում"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Գուներանգ"
-            },
-            "lampcustom": {
-                "name": "Լույսի անհատական մակարդակ"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Լամպի ժամանակ"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "Լամպ 2-ի ժամանակ"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Էկրանի ընտրացանկ",
-                "state": {
-                    "off": "Անջատված",
-                    "on": "Միացված"
-                }
-            },
-            "primcr": {
-                "name": "Հիմնական գույն"
-            },
-            "saturation": {
-                "name": "Հագեցվածություն"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Աղբյուրի ընտրացանկ",
-                "state": {
-                    "off": "Անջատված",
-                    "on": "Միացված"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Երանգ"
             },
             "tmp1": {
                 "name": "Ներքին ջերմաստիճան"

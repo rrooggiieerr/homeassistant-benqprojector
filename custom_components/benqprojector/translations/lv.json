@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Ekrāna izvēlne"
+            },
+            "sourmenu": {
+                "name": "Avotu izvēlne"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Kontrasts"
             },
+            "fleshtone": {
+                "name": "Ādas tonis"
+            },
+            "gain": {
+                "name": "Pastiprinājums"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Horizontālā trapeces korekcija"
             },
+            "hue": {
+                "name": "Krāsas tonis"
+            },
             "keyst": {
                 "name": "Trapeces korekcija"
+            },
+            "lampcustom": {
+                "name": "Pielāgots gaismas līmenis"
             },
             "micvol": {
                 "name": "Mikrofona skaļums"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Sarkanās nobīde"
             },
+            "saturation": {
+                "name": "Piesātinājums"
+            },
             "sharp": {
                 "name": "Asums"
+            },
+            "tint": {
+                "name": "Nokrāsa"
             },
             "vkeystone": {
                 "name": "Vertikālā trapeces korekcija"
@@ -254,6 +280,17 @@
                     "re": "Galds aizmugurē"
                 }
             },
+            "primcr": {
+                "name": "Pamatkrāsa",
+                "state": {
+                    "blue": "Zila",
+                    "cyan": "Ciāna",
+                    "green": "Zaļa",
+                    "magenta": "Fuksīna",
+                    "red": "Sarkana",
+                    "yellow": "Dzeltena"
+                }
+            },
             "rr": {
                 "name": "Tālvadības uztvērējs",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Ventilatora Nr. 3 ātrums"
             },
-            "fleshtone": {
-                "name": "Ādas tonis"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Pastiprinājums"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Krāsas tonis"
-            },
-            "lampcustom": {
-                "name": "Pielāgots gaismas līmenis"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Lampas laiks"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "2. lampas laiks"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Ekrāna izvēlne",
-                "state": {
-                    "off": "Izslēgts",
-                    "on": "Ieslēgts"
-                }
-            },
-            "primcr": {
-                "name": "Pamatkrāsa"
-            },
-            "saturation": {
-                "name": "Piesātinājums"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Avotu izvēlne",
-                "state": {
-                    "off": "Izslēgts",
-                    "on": "Ieslēgts"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Nokrāsa"
             },
             "tmp1": {
                 "name": "Iekšējā temperatūra"

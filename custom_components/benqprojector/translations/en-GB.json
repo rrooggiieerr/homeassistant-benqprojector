@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "On-screen menu"
+            },
+            "sourmenu": {
+                "name": "Source menu"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Contrast"
             },
+            "fleshtone": {
+                "name": "Flesh tone"
+            },
+            "gain": {
+                "name": "Calibration gain"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Horizontal Keystone"
             },
+            "hue": {
+                "name": "Calibration hue"
+            },
             "keyst": {
                 "name": "Keystone"
+            },
+            "lampcustom": {
+                "name": "Custom light level"
             },
             "micvol": {
                 "name": "Microphone Volume"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Red Offset"
             },
+            "saturation": {
+                "name": "Calibration saturation"
+            },
             "sharp": {
                 "name": "Sharpness"
+            },
+            "tint": {
+                "name": "Tint"
             },
             "vkeystone": {
                 "name": "Vertical Keystone"
@@ -254,6 +280,17 @@
                     "re": "Rear Table"
                 }
             },
+            "primcr": {
+                "name": "Primary calibration color",
+                "state": {
+                    "blue": "Blue",
+                    "cyan": "Cyan",
+                    "green": "Green",
+                    "magenta": "Magenta",
+                    "red": "Red",
+                    "yellow": "Yellow"
+                }
+            },
             "rr": {
                 "name": "Remote Receiver",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Fan 3 speed"
             },
-            "fleshtone": {
-                "name": "Flesh tone"
-            },
-            "formatfwversion": {
-                "name": "Formatter firmware version"
-            },
-            "gain": {
-                "name": "Calibration gain"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Calibration hue"
-            },
-            "lampcustom": {
-                "name": "Custom light level"
-            },
-            "lanfwversion": {
-                "name": "LAN firmware version"
-            },
             "ltim": {
                 "name": "Lamp Time"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "Lamp 2 Time"
-            },
-            "mcufwversion": {
-                "name": "MCU firmware version"
-            },
-            "menu": {
-                "name": "On-screen menu",
-                "state": {
-                    "off": "Off",
-                    "on": "On"
-                }
-            },
-            "primcr": {
-                "name": "Primary calibration color"
-            },
-            "saturation": {
-                "name": "Calibration saturation"
-            },
-            "scalerfwversion": {
-                "name": "Scaler firmware version"
-            },
-            "sourmenu": {
-                "name": "Source menu",
-                "state": {
-                    "off": "Off",
-                    "on": "On"
-                }
-            },
-            "sysfwversion": {
-                "name": "System firmware version"
-            },
-            "tint": {
-                "name": "Tint"
             },
             "tmp1": {
                 "name": "Internal temperature"

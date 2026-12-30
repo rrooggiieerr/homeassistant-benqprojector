@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Meni na ekranu"
+            },
+            "sourmenu": {
+                "name": "Meni izvora"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Kontrast"
             },
+            "fleshtone": {
+                "name": "Ton kože"
+            },
+            "gain": {
+                "name": "Pojačanje"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Horizontalna korekcija trapeza"
             },
+            "hue": {
+                "name": "Ton boje"
+            },
             "keyst": {
                 "name": "Korekcija trapeza"
+            },
+            "lampcustom": {
+                "name": "Prilagođeni nivo svetlosti"
             },
             "micvol": {
                 "name": "Jačina mikrofona"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Pomeraj crvene"
             },
+            "saturation": {
+                "name": "Zasićenost"
+            },
             "sharp": {
                 "name": "Oštrina"
+            },
+            "tint": {
+                "name": "Nijansa"
             },
             "vkeystone": {
                 "name": "Vertikalna korekcija trapeza"
@@ -254,6 +280,17 @@
                     "re": "Sto nazad"
                 }
             },
+            "primcr": {
+                "name": "Primarna boja",
+                "state": {
+                    "blue": "Plava",
+                    "cyan": "Cijan",
+                    "green": "Zelena",
+                    "magenta": "Magenta",
+                    "red": "Crvena",
+                    "yellow": "Žuta"
+                }
+            },
             "rr": {
                 "name": "Prijemnik daljinskog upravljača",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Brzina ventilatora 3"
             },
-            "fleshtone": {
-                "name": "Ton kože"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Pojačanje"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Ton boje"
-            },
-            "lampcustom": {
-                "name": "Prilagođeni nivo svetlosti"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Vreme lampe"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "Vreme lampe 2"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Meni na ekranu",
-                "state": {
-                    "off": "Isključeno",
-                    "on": "Uključeno"
-                }
-            },
-            "primcr": {
-                "name": "Primarna boja"
-            },
-            "saturation": {
-                "name": "Zasićenost"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Meni izvora",
-                "state": {
-                    "off": "Isključeno",
-                    "on": "Uključeno"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Nijansa"
             },
             "tmp1": {
                 "name": "Unutrašnja temperatura"

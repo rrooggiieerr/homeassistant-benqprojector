@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "屏幕菜单"
+            },
+            "sourmenu": {
+                "name": "信号源菜单"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "对比度"
             },
+            "fleshtone": {
+                "name": "肤色"
+            },
+            "gain": {
+                "name": "增益"
+            },
             "gamma": {
                 "name": "灰度系数"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "水平梯形校正"
             },
+            "hue": {
+                "name": "色相"
+            },
             "keyst": {
                 "name": "梯形校正"
+            },
+            "lampcustom": {
+                "name": "自定义光源亮度"
             },
             "micvol": {
                 "name": "麦克风音量"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "红色偏移"
             },
+            "saturation": {
+                "name": "饱和度"
+            },
             "sharp": {
                 "name": "清晰度"
+            },
+            "tint": {
+                "name": "色调"
             },
             "vkeystone": {
                 "name": "垂直梯形校正"
@@ -254,6 +280,17 @@
                     "re": "桌上背投"
                 }
             },
+            "primcr": {
+                "name": "原色",
+                "state": {
+                    "blue": "蓝色",
+                    "cyan": "青色",
+                    "green": "绿色",
+                    "magenta": "品红色",
+                    "red": "红色",
+                    "yellow": "黄色"
+                }
+            },
             "rr": {
                 "name": "遥控接收器",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "风扇 3 转速"
             },
-            "fleshtone": {
-                "name": "肤色"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "增益"
-            },
-            "gamma": {
-                "name": "灰度系数"
-            },
-            "hue": {
-                "name": "色相"
-            },
-            "lampcustom": {
-                "name": "自定义光源亮度"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "灯泡使用时间"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "灯泡 2 使用时间"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "屏幕菜单",
-                "state": {
-                    "off": "关",
-                    "on": "开"
-                }
-            },
-            "primcr": {
-                "name": "原色"
-            },
-            "saturation": {
-                "name": "饱和度"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "信号源菜单",
-                "state": {
-                    "off": "关",
-                    "on": "开"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "色调"
             },
             "tmp1": {
                 "name": "内部温度"

@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Μενού οθόνης"
+            },
+            "sourmenu": {
+                "name": "Μενού πηγών"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Αντίθεση"
             },
+            "fleshtone": {
+                "name": "Τόνος δέρματος"
+            },
+            "gain": {
+                "name": "Ενίσχυση"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Οριζόντια διόρθωση τραπεζίου"
             },
+            "hue": {
+                "name": "Απόχρωση"
+            },
             "keyst": {
                 "name": "Διόρθωση τραπεζίου"
+            },
+            "lampcustom": {
+                "name": "Προσαρμοσμένο επίπεδο φωτός"
             },
             "micvol": {
                 "name": "Ένταση μικροφώνου"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Μετατόπιση κόκκινου"
             },
+            "saturation": {
+                "name": "Κορεσμός"
+            },
             "sharp": {
                 "name": "Οξύτητα"
+            },
+            "tint": {
+                "name": "Χροιά"
             },
             "vkeystone": {
                 "name": "Κάθετη διόρθωση τραπεζίου"
@@ -254,6 +280,17 @@
                     "re": "Τραπέζι πίσω"
                 }
             },
+            "primcr": {
+                "name": "Βασικό χρώμα",
+                "state": {
+                    "blue": "Μπλε",
+                    "cyan": "Κυανό",
+                    "green": "Πράσινο",
+                    "magenta": "Ματζέντα",
+                    "red": "Κόκκινο",
+                    "yellow": "Κίτρινο"
+                }
+            },
             "rr": {
                 "name": "Δέκτης τηλεχειριστηρίου",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Ταχύτητα ανεμιστήρα 3"
             },
-            "fleshtone": {
-                "name": "Τόνος δέρματος"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Ενίσχυση"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Απόχρωση"
-            },
-            "lampcustom": {
-                "name": "Προσαρμοσμένο επίπεδο φωτός"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Χρόνος λάμπας"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "Χρόνος λάμπας 2"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Μενού οθόνης",
-                "state": {
-                    "off": "Ανενεργό",
-                    "on": "Ενεργό"
-                }
-            },
-            "primcr": {
-                "name": "Βασικό χρώμα"
-            },
-            "saturation": {
-                "name": "Κορεσμός"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Μενού πηγών",
-                "state": {
-                    "off": "Ανενεργό",
-                    "on": "Ενεργό"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Χροιά"
             },
             "tmp1": {
                 "name": "Εσωτερική θερμοκρασία"

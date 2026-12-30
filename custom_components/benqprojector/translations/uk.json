@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Екранне меню"
+            },
+            "sourmenu": {
+                "name": "Меню джерел"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Контрастність"
             },
+            "fleshtone": {
+                "name": "Тон шкіри"
+            },
+            "gain": {
+                "name": "Підсилення"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Горизонтальна трапецієподібна корекція"
             },
+            "hue": {
+                "name": "Колірний тон"
+            },
             "keyst": {
                 "name": "Трапецієподібна корекція"
+            },
+            "lampcustom": {
+                "name": "Власний рівень освітлення"
             },
             "micvol": {
                 "name": "Гучність мікрофона"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Зміщення червоного"
             },
+            "saturation": {
+                "name": "Насиченість"
+            },
             "sharp": {
                 "name": "Різкість"
+            },
+            "tint": {
+                "name": "Відтінок"
             },
             "vkeystone": {
                 "name": "Вертикальна трапецієподібна корекція"
@@ -254,6 +280,17 @@
                     "re": "Стіл ззаду"
                 }
             },
+            "primcr": {
+                "name": "Основний колір",
+                "state": {
+                    "blue": "Синій",
+                    "cyan": "Блакитний",
+                    "green": "Зелений",
+                    "magenta": "Пурпуровий",
+                    "red": "Червоний",
+                    "yellow": "Жовтий"
+                }
+            },
             "rr": {
                 "name": "Приймач пульта ДК",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Швидкість вентилятора 3"
             },
-            "fleshtone": {
-                "name": "Тон шкіри"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Підсилення"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Колірний тон"
-            },
-            "lampcustom": {
-                "name": "Власний рівень освітлення"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Час лампи"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "Час лампи 2"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Екранне меню",
-                "state": {
-                    "off": "Вимкнено",
-                    "on": "Увімкнено"
-                }
-            },
-            "primcr": {
-                "name": "Основний колір"
-            },
-            "saturation": {
-                "name": "Насиченість"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Меню джерел",
-                "state": {
-                    "off": "Вимкнено",
-                    "on": "Увімкнено"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Відтінок"
             },
             "tmp1": {
                 "name": "Внутрішня температура"

@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Nabídka na obrazovce"
+            },
+            "sourmenu": {
+                "name": "Nabídka vstupů"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Kontrast"
             },
+            "fleshtone": {
+                "name": "Pleťový tón"
+            },
+            "gain": {
+                "name": "Zesílení při kalibraci"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Vodorovná korekce lichoběžníku"
             },
+            "hue": {
+                "name": "Odstín při kalibraci"
+            },
             "keyst": {
                 "name": "Korekce lichoběžníku"
+            },
+            "lampcustom": {
+                "name": "Vlastní úroveň osvětlení"
             },
             "micvol": {
                 "name": "Hlasitost mikrofonu"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Posun červené"
             },
+            "saturation": {
+                "name": "Sytost při kalibraci"
+            },
             "sharp": {
                 "name": "Ostrost"
+            },
+            "tint": {
+                "name": "Odstín"
             },
             "vkeystone": {
                 "name": "Svislá korekce lichoběžníku"
@@ -254,6 +280,17 @@
                     "re": "Stůl vzadu"
                 }
             },
+            "primcr": {
+                "name": "Základní barva",
+                "state": {
+                    "blue": "Modrá",
+                    "cyan": "Azurová",
+                    "green": "Zelená",
+                    "magenta": "Purpurová",
+                    "red": "Červená",
+                    "yellow": "Žlutá"
+                }
+            },
             "rr": {
                 "name": "Přijímač dálkového ovladače",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Otáčky ventilátoru 3"
             },
-            "fleshtone": {
-                "name": "Pleťový tón"
-            },
-            "formatfwversion": {
-                "name": "Verze firmwaru formátovače"
-            },
-            "gain": {
-                "name": "Zesílení při kalibraci"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Odstín při kalibraci"
-            },
-            "lampcustom": {
-                "name": "Vlastní úroveň osvětlení"
-            },
-            "lanfwversion": {
-                "name": "Verze firmwaru LAN"
-            },
             "ltim": {
                 "name": "Doba lampy"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "Doba lampy 2"
-            },
-            "mcufwversion": {
-                "name": "Verze firmwaru MCU"
-            },
-            "menu": {
-                "name": "Nabídka na obrazovce",
-                "state": {
-                    "off": "Vypnuto",
-                    "on": "Zapnuto"
-                }
-            },
-            "primcr": {
-                "name": "Základní barva"
-            },
-            "saturation": {
-                "name": "Sytost při kalibraci"
-            },
-            "scalerfwversion": {
-                "name": "Verze firmwaru škálovače"
-            },
-            "sourmenu": {
-                "name": "Nabídka vstupů",
-                "state": {
-                    "off": "Vypnuto",
-                    "on": "Zapnuto"
-                }
-            },
-            "sysfwversion": {
-                "name": "Verze firmwaru systému"
-            },
-            "tint": {
-                "name": "Odstín"
             },
             "tmp1": {
                 "name": "Vnitřní teplota"

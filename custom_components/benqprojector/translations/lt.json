@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Ekrano meniu"
+            },
+            "sourmenu": {
+                "name": "Šaltinių meniu"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Kontrastas"
             },
+            "fleshtone": {
+                "name": "Odos tonas"
+            },
+            "gain": {
+                "name": "Stiprinimas"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Horizontalus trapecijos koregavimas"
             },
+            "hue": {
+                "name": "Spalvos tonas"
+            },
             "keyst": {
                 "name": "Trapecijos koregavimas"
+            },
+            "lampcustom": {
+                "name": "Pasirinktinis šviesos lygis"
             },
             "micvol": {
                 "name": "Mikrofono garsumas"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Raudonos poslinkis"
             },
+            "saturation": {
+                "name": "Sodrumas"
+            },
             "sharp": {
                 "name": "Ryškumas"
+            },
+            "tint": {
+                "name": "Atspalvis"
             },
             "vkeystone": {
                 "name": "Vertikalus trapecijos koregavimas"
@@ -254,6 +280,17 @@
                     "re": "Stalas gale"
                 }
             },
+            "primcr": {
+                "name": "Pagrindinė spalva",
+                "state": {
+                    "blue": "Mėlyna",
+                    "cyan": "Žydra",
+                    "green": "Žalia",
+                    "magenta": "Purpurinė",
+                    "red": "Raudona",
+                    "yellow": "Geltona"
+                }
+            },
             "rr": {
                 "name": "Nuotolinio valdymo imtuvas",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Ventiliatoriaus Nr. 3 greitis"
             },
-            "fleshtone": {
-                "name": "Odos tonas"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Stiprinimas"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Spalvos tonas"
-            },
-            "lampcustom": {
-                "name": "Pasirinktinis šviesos lygis"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Lempos laikas"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "2 lempos laikas"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Ekrano meniu",
-                "state": {
-                    "off": "Išjungta",
-                    "on": "Įjungta"
-                }
-            },
-            "primcr": {
-                "name": "Pagrindinė spalva"
-            },
-            "saturation": {
-                "name": "Sodrumas"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Šaltinių meniu",
-                "state": {
-                    "off": "Išjungta",
-                    "on": "Įjungta"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Atspalvis"
             },
             "tmp1": {
                 "name": "Vidinė temperatūra"

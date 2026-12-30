@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "اسکرین مینو"
+            },
+            "sourmenu": {
+                "name": "ماخذ کا مینو"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "کنٹراسٹ"
             },
+            "fleshtone": {
+                "name": "جلد کی رنگت"
+            },
+            "gain": {
+                "name": "گین"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "افقی کی اسٹون"
             },
+            "hue": {
+                "name": "رنگ کا سایہ"
+            },
             "keyst": {
                 "name": "کی اسٹون"
+            },
+            "lampcustom": {
+                "name": "روشنی کی حسب ضرورت سطح"
             },
             "micvol": {
                 "name": "مائیکروفون کی آواز"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "سرخ آفسیٹ"
             },
+            "saturation": {
+                "name": "رنگ کی شدت"
+            },
             "sharp": {
                 "name": "تیزی"
+            },
+            "tint": {
+                "name": "رنگت"
             },
             "vkeystone": {
                 "name": "عمودی کی اسٹون"
@@ -254,6 +280,17 @@
                     "re": "پیچھے میز"
                 }
             },
+            "primcr": {
+                "name": "بنیادی رنگ",
+                "state": {
+                    "blue": "نیلا",
+                    "cyan": "فیروزی",
+                    "green": "سبز",
+                    "magenta": "ارغوانی",
+                    "red": "سرخ",
+                    "yellow": "پیلا"
+                }
+            },
             "rr": {
                 "name": "ریموٹ ریسیور",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "پنکھے 3 کی رفتار"
             },
-            "fleshtone": {
-                "name": "جلد کی رنگت"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "گین"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "رنگ کا سایہ"
-            },
-            "lampcustom": {
-                "name": "روشنی کی حسب ضرورت سطح"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "لیمپ کا وقت"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "لیمپ 2 کا وقت"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "اسکرین مینو",
-                "state": {
-                    "off": "بند",
-                    "on": "آن"
-                }
-            },
-            "primcr": {
-                "name": "بنیادی رنگ"
-            },
-            "saturation": {
-                "name": "رنگ کی شدت"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "ماخذ کا مینو",
-                "state": {
-                    "off": "بند",
-                    "on": "آن"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "رنگت"
             },
             "tmp1": {
                 "name": "اندرونی درجہ حرارت"

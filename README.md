@@ -25,7 +25,7 @@ Serial to network bridges, like [esp-link](https://github.com/jeelabs/esp-link),
 - Media player to turn the projector on and off, select the source, and control the volume and mute.
 - Entities for the settings the projector model supports, like the picture mode, aspect ratio, brightness, keystone, and lamp mode.
   Many are disabled by default.
-- Sensors for lamp time and model-specific telemetry.
+- Sensors for lamp time, fan speeds, internal temperature and menu status on supported models.
 - Reconfigure the serial port or baud rate without removing the projector.
 - Send any command to the projector with the **Send command** and **Send Raw command** actions.
 
@@ -183,6 +183,7 @@ Many of them are disabled by default.
 Enable the ones you need on the device page.
 
 Most entities are only available while the projector is on.
+If the projector reports its system firmware version, it appears on the device page.
 
 ### Media player
 
@@ -195,24 +196,27 @@ Settings that are on or off, like **Blank**, **Freeze**, **Brilliant Color**, **
 ### Numbers
 
 Settings with a value, like **Brightness**, **Contrast**, **Color**, **Sharpness**, the keystone, the red, green, and blue gain and offset, **HDR Brightness**, and **Microphone Volume**.
+You can also enable **Tint**, **Flesh tone**, **Gamma** and **Custom light level** on supported models.
+On the W4000i and HT4550i, the numeric gamma options are 1.8 and 2.0 through 2.6 in steps of 0.1.
+Set the light source mode to Custom to use **Custom light level**.
 
 ### Selects
 
 Settings with a choice, like **Picture Mode**, **Aspect Ratio**, **Audio Source**, **Color Temperature**, **Lamp Mode**, **3D Sync**, **Projector Position**, and **Menu Position**.
+Choose a **Primary calibration color** before adjusting **Calibration hue**, **Calibration saturation** or **Calibration gain**.
+These settings affect the selected color in the current picture mode.
 
 ### Sensors
 
 **Lamp Time**, or **Lamp 1 Time** and **Lamp 2 Time** on projectors with two lamps.
 
-On the W4000i and HT4550i, the projector library reports three fan speeds and
-the internal temperature at the configured polling interval. For faster fan
-readings, set the interval to 1 second in the integration options. This also
-affects the other regularly polled settings. The library reads the system, MCU,
-LAN, scaler and formatter firmware versions once each time the projector turns on.
+The W4000i and HT4550i report three fan speeds in RPM and the internal temperature while the projector is on.
+For faster fan readings, set the polling interval to 1 second in the integration options.
+This also changes how often other settings are checked.
 
-Enable the optional sensors on the device page to see the menu status,
-custom light level, tint, flesh tone, gamma and calibration values for the
-selected primary color. The library only polls settings with active listeners.
+### Binary sensors
+
+Enable **On-screen menu** and **Source menu** to see whether either menu is open.
 
 ## Actions
 

@@ -144,17 +144,21 @@ async def test_telemetry(
     mock_projector: MagicMock,
     entity_registry: er.EntityRegistry,
 ) -> None:
-    """Only subscribed telemetry is read, and zero is a valid fan speed."""
+    """Only fan speed and temperature are measurements, and zero is valid."""
     mock_projector.supports_command.side_effect = lambda key: (
-        key in {"fan1", "tmp1", "menu"}
+        key in {"fan1", "tmp1", "menu", "gain", "primcr", "sysfwversion"}
     )
     mock_projector.values["fan1"] = "0"
     await setup_integration(hass, mock_config_entry)
 
     fan = get_entity_id(hass, SENSOR_DOMAIN, mock_config_entry, "fan1")
     temperature = get_entity_id(hass, SENSOR_DOMAIN, mock_config_entry, "tmp1")
-    menu = get_entity_id(hass, SENSOR_DOMAIN, mock_config_entry, "menu")
-    assert entity_registry.async_get(menu).disabled
+    assert {
+        entry.entity_id
+        for entry in er.async_entries_for_config_entry(
+            entity_registry, mock_config_entry.entry_id
+        )
+    } == {fan, temperature}
     mock_projector.add_listener.assert_any_call(command="fan1")
     assert all(
         call.kwargs.get("command") != "menu"

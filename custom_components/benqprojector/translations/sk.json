@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Ponuka na obrazovke"
+            },
+            "sourmenu": {
+                "name": "Ponuka vstupov"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Kontrast"
             },
+            "fleshtone": {
+                "name": "Pleťový tón"
+            },
+            "gain": {
+                "name": "Zosilnenie"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Vodorovná korekcia lichobežníka"
             },
+            "hue": {
+                "name": "Odtieň kalibrácie"
+            },
             "keyst": {
                 "name": "Korekcia lichobežníka"
+            },
+            "lampcustom": {
+                "name": "Vlastná úroveň osvetlenia"
             },
             "micvol": {
                 "name": "Hlasitosť mikrofónu"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Posun červenej"
             },
+            "saturation": {
+                "name": "Sýtosť"
+            },
             "sharp": {
                 "name": "Ostrosť"
+            },
+            "tint": {
+                "name": "Odtieň"
             },
             "vkeystone": {
                 "name": "Zvislá korekcia lichobežníka"
@@ -254,6 +280,17 @@
                     "re": "Stôl vzadu"
                 }
             },
+            "primcr": {
+                "name": "Základná farba",
+                "state": {
+                    "blue": "Modrá",
+                    "cyan": "Azúrová",
+                    "green": "Zelená",
+                    "magenta": "Purpurová",
+                    "red": "Červená",
+                    "yellow": "Žltá"
+                }
+            },
             "rr": {
                 "name": "Prijímač diaľkového ovládača",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Otáčky ventilátora 3"
             },
-            "fleshtone": {
-                "name": "Pleťový tón"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Zosilnenie"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Odtieň kalibrácie"
-            },
-            "lampcustom": {
-                "name": "Vlastná úroveň osvetlenia"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Čas lampy"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "Čas lampy 2"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Ponuka na obrazovke",
-                "state": {
-                    "off": "Neaktívny",
-                    "on": "Aktívny"
-                }
-            },
-            "primcr": {
-                "name": "Základná farba"
-            },
-            "saturation": {
-                "name": "Sýtosť"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Ponuka vstupov",
-                "state": {
-                    "off": "Neaktívny",
-                    "on": "Aktívny"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Odtieň"
             },
             "tmp1": {
                 "name": "Vnútorná teplota"

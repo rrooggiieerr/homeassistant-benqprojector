@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "സ്‌ക്രീൻ മെനു"
+            },
+            "sourmenu": {
+                "name": "ഉറവിട മെനു"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "കോൺട്രാസ്റ്റ്"
             },
+            "fleshtone": {
+                "name": "ചർമ്മനിറം"
+            },
+            "gain": {
+                "name": "ഗെയിൻ"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "തിരശ്ചീന കീസ്റ്റോൺ"
             },
+            "hue": {
+                "name": "വർണ്ണഭാവം"
+            },
             "keyst": {
                 "name": "കീസ്റ്റോൺ"
+            },
+            "lampcustom": {
+                "name": "ഇഷ്‌ടാനുസൃത പ്രകാശനില"
             },
             "micvol": {
                 "name": "മൈക്രോഫോൺ ശബ്ദം"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "ചുവപ്പ് ഓഫ്സെറ്റ്"
             },
+            "saturation": {
+                "name": "സാന്ദ്രത"
+            },
             "sharp": {
                 "name": "മൂർച്ച"
+            },
+            "tint": {
+                "name": "നിറഭേദം"
             },
             "vkeystone": {
                 "name": "ലംബ കീസ്റ്റോൺ"
@@ -254,6 +280,17 @@
                     "re": "പിന്നിൽ മേശ"
                 }
             },
+            "primcr": {
+                "name": "പ്രാഥമിക നിറം",
+                "state": {
+                    "blue": "നീല",
+                    "cyan": "സയൻ",
+                    "green": "പച്ച",
+                    "magenta": "മജന്ത",
+                    "red": "ചുവപ്പ്",
+                    "yellow": "മഞ്ഞ"
+                }
+            },
             "rr": {
                 "name": "റിമോട്ട് റിസീവർ",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "ഫാൻ 3 വേഗത"
             },
-            "fleshtone": {
-                "name": "ചർമ്മനിറം"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "ഗെയിൻ"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "വർണ്ണഭാവം"
-            },
-            "lampcustom": {
-                "name": "ഇഷ്‌ടാനുസൃത പ്രകാശനില"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "ലാമ്പ് സമയം"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "ലാമ്പ് 2 സമയം"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "സ്‌ക്രീൻ മെനു",
-                "state": {
-                    "off": "ഓഫ്",
-                    "on": "ഓൺ"
-                }
-            },
-            "primcr": {
-                "name": "പ്രാഥമിക നിറം"
-            },
-            "saturation": {
-                "name": "സാന്ദ്രത"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "ഉറവിട മെനു",
-                "state": {
-                    "off": "ഓഫ്",
-                    "on": "ഓൺ"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "നിറഭേദം"
             },
             "tmp1": {
                 "name": "ആന്തരിക താപനില"

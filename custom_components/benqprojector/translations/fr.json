@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Menu à l’écran"
+            },
+            "sourmenu": {
+                "name": "Menu des sources"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Contraste"
             },
+            "fleshtone": {
+                "name": "Ton chair"
+            },
+            "gain": {
+                "name": "Gain"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Trapèze Horizontal"
             },
+            "hue": {
+                "name": "Nuance"
+            },
             "keyst": {
                 "name": "Trapèze"
+            },
+            "lampcustom": {
+                "name": "Niveau de lumière personnalisé"
             },
             "micvol": {
                 "name": "Volume Microphone"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Décalage Rouge"
             },
+            "saturation": {
+                "name": "Saturation"
+            },
             "sharp": {
                 "name": "Netteté"
+            },
+            "tint": {
+                "name": "Teinte"
             },
             "vkeystone": {
                 "name": "Trapèze Vertical"
@@ -254,6 +280,17 @@
                     "re": "Arrière Table"
                 }
             },
+            "primcr": {
+                "name": "Couleur primaire",
+                "state": {
+                    "blue": "Bleu",
+                    "cyan": "Cyan",
+                    "green": "Vert",
+                    "magenta": "Magenta",
+                    "red": "Rouge",
+                    "yellow": "Jaune"
+                }
+            },
             "rr": {
                 "name": "Récepteur Télécommande",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Vitesse du ventilateur 3"
             },
-            "fleshtone": {
-                "name": "Ton chair"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Gain"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Nuance"
-            },
-            "lampcustom": {
-                "name": "Niveau de lumière personnalisé"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Temps de Lampe"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "Temps de Lampe 2"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Menu à l’écran",
-                "state": {
-                    "off": "Désactivé",
-                    "on": "Activé"
-                }
-            },
-            "primcr": {
-                "name": "Couleur primaire"
-            },
-            "saturation": {
-                "name": "Saturation"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Menu des sources",
-                "state": {
-                    "off": "Désactivé",
-                    "on": "Activé"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Teinte"
             },
             "tmp1": {
                 "name": "Température interne"

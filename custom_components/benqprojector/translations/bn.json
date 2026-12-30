@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "পর্দার মেনু"
+            },
+            "sourmenu": {
+                "name": "উৎস মেনু"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "কনট্রাস্ট"
             },
+            "fleshtone": {
+                "name": "ত্বকের রং"
+            },
+            "gain": {
+                "name": "গেইন"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "অনুভূমিক কিস্টোন"
             },
+            "hue": {
+                "name": "রঙের ছায়া"
+            },
             "keyst": {
                 "name": "কিস্টোন"
+            },
+            "lampcustom": {
+                "name": "কাস্টম আলোর মাত্রা"
             },
             "micvol": {
                 "name": "মাইক্রোফোনের ভলিউম"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "লাল অফসেট"
             },
+            "saturation": {
+                "name": "সম্পৃক্ততা"
+            },
             "sharp": {
                 "name": "তীক্ষ্ণতা"
+            },
+            "tint": {
+                "name": "আভা"
             },
             "vkeystone": {
                 "name": "উল্লম্ব কিস্টোন"
@@ -254,6 +280,17 @@
                     "re": "পিছনে টেবিল"
                 }
             },
+            "primcr": {
+                "name": "প্রাথমিক রং",
+                "state": {
+                    "blue": "নীল",
+                    "cyan": "সায়ান",
+                    "green": "সবুজ",
+                    "magenta": "ম্যাজেন্টা",
+                    "red": "লাল",
+                    "yellow": "হলুদ"
+                }
+            },
             "rr": {
                 "name": "রিমোট রিসিভার",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "ফ্যান 3 এর গতি"
             },
-            "fleshtone": {
-                "name": "ত্বকের রং"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "গেইন"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "রঙের ছায়া"
-            },
-            "lampcustom": {
-                "name": "কাস্টম আলোর মাত্রা"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "ল্যাম্প সময়"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "ল্যাম্প 2 সময়"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "পর্দার মেনু",
-                "state": {
-                    "off": "বন্ধ",
-                    "on": "চালু"
-                }
-            },
-            "primcr": {
-                "name": "প্রাথমিক রং"
-            },
-            "saturation": {
-                "name": "সম্পৃক্ততা"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "উৎস মেনু",
-                "state": {
-                    "off": "বন্ধ",
-                    "on": "চালু"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "আভা"
             },
             "tmp1": {
                 "name": "অভ্যন্তরীণ তাপমাত্রা"

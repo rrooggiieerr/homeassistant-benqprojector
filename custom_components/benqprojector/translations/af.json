@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Skermkieslys"
+            },
+            "sourmenu": {
+                "name": "Bronkieslys"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Kontras"
             },
+            "fleshtone": {
+                "name": "Velkleur"
+            },
+            "gain": {
+                "name": "Versterking"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Horisontale trapeesiumkorreksie"
             },
+            "hue": {
+                "name": "Kleurtoon"
+            },
             "keyst": {
                 "name": "Trapeesiumkorreksie"
+            },
+            "lampcustom": {
+                "name": "Pasgemaakte ligvlak"
             },
             "micvol": {
                 "name": "Mikrofoonvolume"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Rooi verskuiwing"
             },
+            "saturation": {
+                "name": "Versadiging"
+            },
             "sharp": {
                 "name": "Skerpte"
+            },
+            "tint": {
+                "name": "Tint"
             },
             "vkeystone": {
                 "name": "Vertikale trapeesiumkorreksie"
@@ -254,6 +280,17 @@
                     "re": "Agter tafel"
                 }
             },
+            "primcr": {
+                "name": "Primêre kleur",
+                "state": {
+                    "blue": "Blou",
+                    "cyan": "Siaan",
+                    "green": "Groen",
+                    "magenta": "Magenta",
+                    "red": "Rooi",
+                    "yellow": "Geel"
+                }
+            },
             "rr": {
                 "name": "Afstandbeheerontvanger",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Waaier 3 se spoed"
             },
-            "fleshtone": {
-                "name": "Velkleur"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Versterking"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Kleurtoon"
-            },
-            "lampcustom": {
-                "name": "Pasgemaakte ligvlak"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Lamptyd"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "Lamp 2-tyd"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Skermkieslys",
-                "state": {
-                    "off": "Af",
-                    "on": "Aan"
-                }
-            },
-            "primcr": {
-                "name": "Primêre kleur"
-            },
-            "saturation": {
-                "name": "Versadiging"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Bronkieslys",
-                "state": {
-                    "off": "Af",
-                    "on": "Aan"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Tint"
             },
             "tmp1": {
                 "name": "Interne temperatuur"

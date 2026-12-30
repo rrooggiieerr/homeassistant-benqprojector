@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Екранно меню"
+            },
+            "sourmenu": {
+                "name": "Меню за източник"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Контраст"
             },
+            "fleshtone": {
+                "name": "Тон на кожата"
+            },
+            "gain": {
+                "name": "Усилване"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Хоризонтална трапецовидна корекция"
             },
+            "hue": {
+                "name": "Цветови тон"
+            },
             "keyst": {
                 "name": "Трапецовидна корекция"
+            },
+            "lampcustom": {
+                "name": "Персонализирано ниво на светлината"
             },
             "micvol": {
                 "name": "Сила на звука на микрофона"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Отместване червено"
             },
+            "saturation": {
+                "name": "Наситеност"
+            },
             "sharp": {
                 "name": "Острота"
+            },
+            "tint": {
+                "name": "Нюанс"
             },
             "vkeystone": {
                 "name": "Вертикална трапецовидна корекция"
@@ -254,6 +280,17 @@
                     "re": "Отзад на маса"
                 }
             },
+            "primcr": {
+                "name": "Основен цвят",
+                "state": {
+                    "blue": "Синьо",
+                    "cyan": "Циан",
+                    "green": "Зелено",
+                    "magenta": "Магента",
+                    "red": "Червено",
+                    "yellow": "Жълто"
+                }
+            },
             "rr": {
                 "name": "Приемник на дистанционното",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Обороти на вентилатор 3"
             },
-            "fleshtone": {
-                "name": "Тон на кожата"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Усилване"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Цветови тон"
-            },
-            "lampcustom": {
-                "name": "Персонализирано ниво на светлината"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Време на лампата"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "Време на лампа 2"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Екранно меню",
-                "state": {
-                    "off": "Изключено",
-                    "on": "Включено"
-                }
-            },
-            "primcr": {
-                "name": "Основен цвят"
-            },
-            "saturation": {
-                "name": "Наситеност"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Меню за източник",
-                "state": {
-                    "off": "Изключено",
-                    "on": "Включено"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Нюанс"
             },
             "tmp1": {
                 "name": "Вътрешна температура"

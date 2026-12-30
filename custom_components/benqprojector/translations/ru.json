@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Экранное меню"
+            },
+            "sourmenu": {
+                "name": "Меню источников"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Контрастность"
             },
+            "fleshtone": {
+                "name": "Тон кожи"
+            },
+            "gain": {
+                "name": "Усиление"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Горизонтальная трапецеидальная коррекция"
             },
+            "hue": {
+                "name": "Цветовой тон"
+            },
             "keyst": {
                 "name": "Трапецеидальная коррекция"
+            },
+            "lampcustom": {
+                "name": "Пользовательский уровень света"
             },
             "micvol": {
                 "name": "Громкость микрофона"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Смещение красного"
             },
+            "saturation": {
+                "name": "Насыщенность"
+            },
             "sharp": {
                 "name": "Резкость"
+            },
+            "tint": {
+                "name": "Оттенок"
             },
             "vkeystone": {
                 "name": "Вертикальная трапецеидальная коррекция"
@@ -254,6 +280,17 @@
                     "re": "Стол сзади"
                 }
             },
+            "primcr": {
+                "name": "Основной цвет",
+                "state": {
+                    "blue": "Синий",
+                    "cyan": "Голубой",
+                    "green": "Зелёный",
+                    "magenta": "Пурпурный",
+                    "red": "Красный",
+                    "yellow": "Жёлтый"
+                }
+            },
             "rr": {
                 "name": "Приёмник пульта ДУ",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Скорость вентилятора 3"
             },
-            "fleshtone": {
-                "name": "Тон кожи"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Усиление"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Цветовой тон"
-            },
-            "lampcustom": {
-                "name": "Пользовательский уровень света"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Время лампы"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "Время лампы 2"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Экранное меню",
-                "state": {
-                    "off": "Выключено",
-                    "on": "Включено"
-                }
-            },
-            "primcr": {
-                "name": "Основной цвет"
-            },
-            "saturation": {
-                "name": "Насыщенность"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Меню источников",
-                "state": {
-                    "off": "Выключено",
-                    "on": "Включено"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Оттенок"
             },
             "tmp1": {
                 "name": "Внутренняя температура"

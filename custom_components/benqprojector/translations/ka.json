@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "ეკრანის მენიუ"
+            },
+            "sourmenu": {
+                "name": "წყაროს მენიუ"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "კონტრასტი"
             },
+            "fleshtone": {
+                "name": "კანის ტონი"
+            },
+            "gain": {
+                "name": "გაძლიერება"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "ჰორიზონტალური ტრაპეციის კორექცია"
             },
+            "hue": {
+                "name": "ფერის ტონი"
+            },
             "keyst": {
                 "name": "ტრაპეციის კორექცია"
+            },
+            "lampcustom": {
+                "name": "განათების მორგებული დონე"
             },
             "micvol": {
                 "name": "მიკროფონის ხმა"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "წითლის წანაცვლება"
             },
+            "saturation": {
+                "name": "გაჯერება"
+            },
             "sharp": {
                 "name": "სიმკვეთრე"
+            },
+            "tint": {
+                "name": "შეფერილობა"
             },
             "vkeystone": {
                 "name": "ვერტიკალური ტრაპეციის კორექცია"
@@ -254,6 +280,17 @@
                     "re": "მაგიდა უკან"
                 }
             },
+            "primcr": {
+                "name": "ძირითადი ფერი",
+                "state": {
+                    "blue": "ლურჯი",
+                    "cyan": "ცისფერი",
+                    "green": "მწვანე",
+                    "magenta": "მაგენტა",
+                    "red": "წითელი",
+                    "yellow": "ყვითელი"
+                }
+            },
             "rr": {
                 "name": "პულტის მიმღები",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "ვენტილატორი 3 სიჩქარე"
             },
-            "fleshtone": {
-                "name": "კანის ტონი"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "გაძლიერება"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "ფერის ტონი"
-            },
-            "lampcustom": {
-                "name": "განათების მორგებული დონე"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "ნათურის დრო"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "ნათურა 2-ის დრო"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "ეკრანის მენიუ",
-                "state": {
-                    "off": "გამორთული",
-                    "on": "ჩართული"
-                }
-            },
-            "primcr": {
-                "name": "ძირითადი ფერი"
-            },
-            "saturation": {
-                "name": "გაჯერება"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "წყაროს მენიუ",
-                "state": {
-                    "off": "გამორთული",
-                    "on": "ჩართული"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "შეფერილობა"
             },
             "tmp1": {
                 "name": "შიდა ტემპერატურა"

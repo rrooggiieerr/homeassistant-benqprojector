@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "القائمة على الشاشة"
+            },
+            "sourmenu": {
+                "name": "قائمة المصادر"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "التباين"
             },
+            "fleshtone": {
+                "name": "لون البشرة"
+            },
+            "gain": {
+                "name": "الكسب"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "تصحيح شبه المنحرف الأفقي"
             },
+            "hue": {
+                "name": "درجة اللون"
+            },
             "keyst": {
                 "name": "تصحيح شبه المنحرف"
+            },
+            "lampcustom": {
+                "name": "مستوى الإضاءة المخصص"
             },
             "micvol": {
                 "name": "مستوى صوت الميكروفون"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "إزاحة الأحمر"
             },
+            "saturation": {
+                "name": "التشبع"
+            },
             "sharp": {
                 "name": "الحدة"
+            },
+            "tint": {
+                "name": "الصبغة"
             },
             "vkeystone": {
                 "name": "تصحيح شبه المنحرف العمودي"
@@ -254,6 +280,17 @@
                     "re": "طاولة خلفية"
                 }
             },
+            "primcr": {
+                "name": "اللون الأساسي",
+                "state": {
+                    "blue": "أزرق",
+                    "cyan": "سماوي",
+                    "green": "أخضر",
+                    "magenta": "أرجواني",
+                    "red": "أحمر",
+                    "yellow": "أصفر"
+                }
+            },
             "rr": {
                 "name": "مستقبل جهاز التحكم عن بعد",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "سرعة المروحة 3"
             },
-            "fleshtone": {
-                "name": "لون البشرة"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "الكسب"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "درجة اللون"
-            },
-            "lampcustom": {
-                "name": "مستوى الإضاءة المخصص"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "وقت المصباح"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "وقت المصباح 2"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "القائمة على الشاشة",
-                "state": {
-                    "off": "إيقاف",
-                    "on": "تشغيل"
-                }
-            },
-            "primcr": {
-                "name": "اللون الأساسي"
-            },
-            "saturation": {
-                "name": "التشبع"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "قائمة المصادر",
-                "state": {
-                    "off": "إيقاف",
-                    "on": "تشغيل"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "الصبغة"
             },
             "tmp1": {
                 "name": "درجة الحرارة الداخلية"

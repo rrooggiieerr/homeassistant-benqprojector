@@ -56,6 +56,66 @@ async def _set_value(hass: HomeAssistant, entity_id: str, value: float) -> None:
 
 
 @pytest.mark.usefixtures("mock_projector_class")
+@pytest.mark.parametrize(
+    ("key", "current", "value", "action", "step"),
+    [
+        ("tint", "50", 55, "55", 1),
+        ("fleshtone", "0", -2, "-2", 1),
+        ("gamma", "2.2", 2.4, "2.4", 0.1),
+        ("gamma", "2.2", 2, "2.0", 0.1),
+        ("lampcustom", "100", 75, "75", 1),
+        ("hue", "232", 210, "210", 1),
+        ("saturation", "195", 200, "200", 1),
+        ("gain", "211", 201, "201", 1),
+    ],
+)
+async def test_picture_setting(
+    hass: HomeAssistant,
+    mock_config_entry: MockConfigEntry,
+    mock_projector: MagicMock,
+    key: str,
+    current: str,
+    value: float,
+    action: str,
+    step: float,
+) -> None:
+    """Set each calibration value in one command, including fractional gamma."""
+    mock_projector.supports_command.side_effect = lambda command: command == key
+    await setup_integration(hass, mock_config_entry)
+    number = get_entity_id(hass, NUMBER_DOMAIN, mock_config_entry, key)
+    await push_update(hass, mock_projector, key, current)
+    state = hass.states.get(number)
+    assert float(state.state) == float(current)
+    assert state.attributes[NumberEntityCapabilityAttribute.STEP] == step
+    mock_projector.send_command.return_value = action
+    await _set_value(hass, number, value)
+    mock_projector.send_command.assert_awaited_once_with(key, action)
+    assert float(hass.states.get(number).state) == value
+
+
+@pytest.mark.usefixtures("mock_projector_class")
+@pytest.mark.parametrize("response", [None, "invalid", "2.2"])
+async def test_gamma_refused(
+    hass: HomeAssistant,
+    mock_config_entry: MockConfigEntry,
+    mock_projector: MagicMock,
+    response: str | None,
+) -> None:
+    """A refused change does not overwrite the previous gamma."""
+    mock_projector.supports_command.side_effect = lambda key: key == "gamma"
+    await setup_integration(hass, mock_config_entry)
+    gamma = get_entity_id(hass, NUMBER_DOMAIN, mock_config_entry, "gamma")
+    await push_update(hass, mock_projector, "gamma", "2.2")
+    mock_projector.send_command.return_value = response
+    with pytest.raises(HomeAssistantError):
+        await _set_value(hass, gamma, 1.9)
+    mock_projector.send_command.assert_not_awaited()
+    with pytest.raises(HomeAssistantError):
+        await _set_value(hass, gamma, 2.4)
+    assert float(hass.states.get(gamma).state) == 2.2
+
+
+@pytest.mark.usefixtures("mock_projector_class")
 async def test_entities(
     hass: HomeAssistant,
     entity_registry: er.EntityRegistry,

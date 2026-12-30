@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "स्क्रीन मेनू"
+            },
+            "sourmenu": {
+                "name": "स्रोत मेनू"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "कंट्रास्ट"
             },
+            "fleshtone": {
+                "name": "त्वचा का रंग"
+            },
+            "gain": {
+                "name": "गेन"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "क्षैतिज कीस्टोन"
             },
+            "hue": {
+                "name": "रंग छटा"
+            },
             "keyst": {
                 "name": "कीस्टोन"
+            },
+            "lampcustom": {
+                "name": "कस्टम प्रकाश स्तर"
             },
             "micvol": {
                 "name": "माइक्रोफ़ोन वॉल्यूम"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "लाल ऑफ़सेट"
             },
+            "saturation": {
+                "name": "संतृप्ति"
+            },
             "sharp": {
                 "name": "तीक्ष्णता"
+            },
+            "tint": {
+                "name": "रंगत"
             },
             "vkeystone": {
                 "name": "ऊर्ध्वाधर कीस्टोन"
@@ -254,6 +280,17 @@
                     "re": "पीछे मेज़"
                 }
             },
+            "primcr": {
+                "name": "प्राथमिक रंग",
+                "state": {
+                    "blue": "नीला",
+                    "cyan": "सियान",
+                    "green": "हरा",
+                    "magenta": "मैजेंटा",
+                    "red": "लाल",
+                    "yellow": "पीला"
+                }
+            },
             "rr": {
                 "name": "रिमोट रिसीवर",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "पंखे 3 की गति"
             },
-            "fleshtone": {
-                "name": "त्वचा का रंग"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "गेन"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "रंग छटा"
-            },
-            "lampcustom": {
-                "name": "कस्टम प्रकाश स्तर"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "लैंप समय"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "लैंप 2 समय"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "स्क्रीन मेनू",
-                "state": {
-                    "off": "बंद",
-                    "on": "चालू"
-                }
-            },
-            "primcr": {
-                "name": "प्राथमिक रंग"
-            },
-            "saturation": {
-                "name": "संतृप्ति"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "स्रोत मेनू",
-                "state": {
-                    "off": "बंद",
-                    "on": "चालू"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "रंगत"
             },
             "tmp1": {
                 "name": "आंतरिक तापमान"

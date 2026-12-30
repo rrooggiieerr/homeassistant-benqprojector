@@ -8,6 +8,7 @@ from benqprojector import BenQProjector
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.const import CONF_MAC
 from homeassistant.core import CALLBACK_TYPE, HomeAssistant, callback
+from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers.device_registry import CONNECTION_NETWORK_MAC, DeviceInfo
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator
 
@@ -35,7 +36,6 @@ class BenQProjectorCoordinator(DataUpdateCoordinator[dict[str, Any]]):
         )
 
         self.projector = projector
-        self.projector.add_listener(self._listener)
 
         # To log once when the projector can't be reached and once when it's back
         self._reachable = True
@@ -52,6 +52,18 @@ class BenQProjectorCoordinator(DataUpdateCoordinator[dict[str, Any]]):
             model=self.model,
             manufacturer="BenQ",
         )
+        # Firmware is read once per power cycle. Component versions are included
+        # in the diagnostic values without creating entities for them.
+        for key in (
+            "sysfwversion",
+            "mcufwversion",
+            "lanfwversion",
+            "scalerfwversion",
+            "formatfwversion",
+        ):
+            if self.supports_command(key):
+                self.projector.add_listener(command=key)
+        self.projector.add_listener(self._listener)
 
     @property
     def power_status(self) -> Any:
@@ -80,6 +92,16 @@ class BenQProjectorCoordinator(DataUpdateCoordinator[dict[str, Any]]):
 
     @callback
     def _listener(self, command: str, data: Any) -> None:
+        if command == "sysfwversion" and data:
+            self.device_info.sw_version = data
+            registry = dr.async_get(self.hass)
+            assert self.config_entry is not None
+            device = registry.async_get_device_by_identifier(
+                (DOMAIN, self.unique_id), self.config_entry.entry_id
+            )
+            if device and device.sw_version != data:
+                registry.async_update_device(device.id, sw_version=data)
+
         if command == "pow":
             if data == BenQProjector.POWERSTATUS_UNKNOWN:
                 if self._reachable:

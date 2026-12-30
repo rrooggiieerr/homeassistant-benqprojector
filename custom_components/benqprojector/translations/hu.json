@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Képernyőmenü"
+            },
+            "sourmenu": {
+                "name": "Forrásmenü"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Kontraszt"
             },
+            "fleshtone": {
+                "name": "Bőrtónus"
+            },
+            "gain": {
+                "name": "Erősítés"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Vízszintes trapézkorrekció"
             },
+            "hue": {
+                "name": "Színárnyalat"
+            },
             "keyst": {
                 "name": "Trapézkorrekció"
+            },
+            "lampcustom": {
+                "name": "Egyéni fényszint"
             },
             "micvol": {
                 "name": "Mikrofon hangereje"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Vörös eltolás"
             },
+            "saturation": {
+                "name": "Telítettség"
+            },
             "sharp": {
                 "name": "Élesség"
+            },
+            "tint": {
+                "name": "Árnyalat"
             },
             "vkeystone": {
                 "name": "Függőleges trapézkorrekció"
@@ -254,6 +280,17 @@
                     "re": "Asztal hátul"
                 }
             },
+            "primcr": {
+                "name": "Elsődleges szín",
+                "state": {
+                    "blue": "Kék",
+                    "cyan": "Cián",
+                    "green": "Zöld",
+                    "magenta": "Bíbor",
+                    "red": "Piros",
+                    "yellow": "Sárga"
+                }
+            },
             "rr": {
                 "name": "Távirányító-vevő",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "3. ventilátor fordulatszáma"
             },
-            "fleshtone": {
-                "name": "Bőrtónus"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Erősítés"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Színárnyalat"
-            },
-            "lampcustom": {
-                "name": "Egyéni fényszint"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Lámpaidő"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "2. lámpa ideje"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Képernyőmenü",
-                "state": {
-                    "off": "Ki",
-                    "on": "Be"
-                }
-            },
-            "primcr": {
-                "name": "Elsődleges szín"
-            },
-            "saturation": {
-                "name": "Telítettség"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Forrásmenü",
-                "state": {
-                    "off": "Ki",
-                    "on": "Be"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Árnyalat"
             },
             "tmp1": {
                 "name": "Belső hőmérséklet"

@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "เมนูบนหน้าจอ"
+            },
+            "sourmenu": {
+                "name": "เมนูแหล่งสัญญาณ"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "คอนทราสต์"
             },
+            "fleshtone": {
+                "name": "สีผิว"
+            },
+            "gain": {
+                "name": "เกน"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "คีย์สโตนแนวนอน"
             },
+            "hue": {
+                "name": "เฉดสี"
+            },
             "keyst": {
                 "name": "คีย์สโตน"
+            },
+            "lampcustom": {
+                "name": "ระดับแสงที่กำหนดเอง"
             },
             "micvol": {
                 "name": "ระดับเสียงไมโครโฟน"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "ออฟเซ็ตสีแดง"
             },
+            "saturation": {
+                "name": "ความอิ่มตัว"
+            },
             "sharp": {
                 "name": "ความคมชัด"
+            },
+            "tint": {
+                "name": "โทนสี"
             },
             "vkeystone": {
                 "name": "คีย์สโตนแนวตั้ง"
@@ -254,6 +280,17 @@
                     "re": "โต๊ะด้านหลัง"
                 }
             },
+            "primcr": {
+                "name": "แม่สี",
+                "state": {
+                    "blue": "น้ำเงิน",
+                    "cyan": "ฟ้าอมเขียว",
+                    "green": "เขียว",
+                    "magenta": "ม่วงแดง",
+                    "red": "แดง",
+                    "yellow": "เหลือง"
+                }
+            },
             "rr": {
                 "name": "ตัวรับสัญญาณรีโมท",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "ความเร็วพัดลม 3"
             },
-            "fleshtone": {
-                "name": "สีผิว"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "เกน"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "เฉดสี"
-            },
-            "lampcustom": {
-                "name": "ระดับแสงที่กำหนดเอง"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "เวลาหลอด"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "เวลาหลอด 2"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "เมนูบนหน้าจอ",
-                "state": {
-                    "off": "ปิด",
-                    "on": "เปิด"
-                }
-            },
-            "primcr": {
-                "name": "แม่สี"
-            },
-            "saturation": {
-                "name": "ความอิ่มตัว"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "เมนูแหล่งสัญญาณ",
-                "state": {
-                    "off": "ปิด",
-                    "on": "เปิด"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "โทนสี"
             },
             "tmp1": {
                 "name": "อุณหภูมิภายใน"

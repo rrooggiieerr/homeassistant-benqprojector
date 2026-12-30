@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "திரை மெனு"
+            },
+            "sourmenu": {
+                "name": "மூல மெனு"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "மாறுபாடு"
             },
+            "fleshtone": {
+                "name": "தோல் நிறம்"
+            },
+            "gain": {
+                "name": "ஆதாயம்"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "கிடைமட்ட கீஸ்டோன்"
             },
+            "hue": {
+                "name": "வண்ணச் சாயல்"
+            },
             "keyst": {
                 "name": "கீஸ்டோன்"
+            },
+            "lampcustom": {
+                "name": "தனிப்பயன் ஒளி அளவு"
             },
             "micvol": {
                 "name": "மைக்ரோஃபோன் ஒலியளவு"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "சிவப்பு ஆஃப்செட்"
             },
+            "saturation": {
+                "name": "செறிவு"
+            },
             "sharp": {
                 "name": "கூர்மை"
+            },
+            "tint": {
+                "name": "சாயல்"
             },
             "vkeystone": {
                 "name": "செங்குத்து கீஸ்டோன்"
@@ -254,6 +280,17 @@
                     "re": "பின் மேசை"
                 }
             },
+            "primcr": {
+                "name": "முதன்மை நிறம்",
+                "state": {
+                    "blue": "நீலம்",
+                    "cyan": "சியான்",
+                    "green": "பச்சை",
+                    "magenta": "மெஜந்தா",
+                    "red": "சிவப்பு",
+                    "yellow": "மஞ்சள்"
+                }
+            },
             "rr": {
                 "name": "ரிமோட் ரிசீவர்",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "விசிறி 3 வேகம்"
             },
-            "fleshtone": {
-                "name": "தோல் நிறம்"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "ஆதாயம்"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "வண்ணச் சாயல்"
-            },
-            "lampcustom": {
-                "name": "தனிப்பயன் ஒளி அளவு"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "விளக்கு நேரம்"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "விளக்கு 2 நேரம்"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "திரை மெனு",
-                "state": {
-                    "off": "அணை",
-                    "on": "இயக்கு"
-                }
-            },
-            "primcr": {
-                "name": "முதன்மை நிறம்"
-            },
-            "saturation": {
-                "name": "செறிவு"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "மூல மெனு",
-                "state": {
-                    "off": "அணை",
-                    "on": "இயக்கு"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "சாயல்"
             },
             "tmp1": {
                 "name": "உள் வெப்பநிலை"

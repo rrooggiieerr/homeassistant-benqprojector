@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Pantailako menua"
+            },
+            "sourmenu": {
+                "name": "Iturrien menua"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Kontrastea"
             },
+            "fleshtone": {
+                "name": "Azal-tonua"
+            },
+            "gain": {
+                "name": "Irabazia"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Zuzenketa trapezoidal horizontala"
             },
+            "hue": {
+                "name": "Kolore-tonua"
+            },
             "keyst": {
                 "name": "Zuzenketa trapezoidala"
+            },
+            "lampcustom": {
+                "name": "Argi-maila pertsonalizatua"
             },
             "micvol": {
                 "name": "Mikrofonoaren bolumena"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Gorriaren desplazamendua"
             },
+            "saturation": {
+                "name": "Asetasuna"
+            },
             "sharp": {
                 "name": "Zorroztasuna"
+            },
+            "tint": {
+                "name": "Ñabardura"
             },
             "vkeystone": {
                 "name": "Zuzenketa trapezoidal bertikala"
@@ -254,6 +280,17 @@
                     "re": "Mahaia atzean"
                 }
             },
+            "primcr": {
+                "name": "Kolore primarioa",
+                "state": {
+                    "blue": "Urdina",
+                    "cyan": "Ziana",
+                    "green": "Berdea",
+                    "magenta": "Magenta",
+                    "red": "Gorria",
+                    "yellow": "Horia"
+                }
+            },
             "rr": {
                 "name": "Urruneko agintearen hargailua",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "3. haizagailuaren abiadura"
             },
-            "fleshtone": {
-                "name": "Azal-tonua"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Irabazia"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Kolore-tonua"
-            },
-            "lampcustom": {
-                "name": "Argi-maila pertsonalizatua"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Lanpararen denbora"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "2. lanpararen denbora"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Pantailako menua",
-                "state": {
-                    "off": "Itzalita",
-                    "on": "Piztuta"
-                }
-            },
-            "primcr": {
-                "name": "Kolore primarioa"
-            },
-            "saturation": {
-                "name": "Asetasuna"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Iturrien menua",
-                "state": {
-                    "off": "Itzalita",
-                    "on": "Piztuta"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Ñabardura"
             },
             "tmp1": {
                 "name": "Barneko tenperatura"

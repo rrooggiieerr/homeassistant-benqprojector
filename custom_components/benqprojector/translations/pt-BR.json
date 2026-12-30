@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Menu na tela"
+            },
+            "sourmenu": {
+                "name": "Menu de fontes"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Contraste"
             },
+            "fleshtone": {
+                "name": "Tom de pele"
+            },
+            "gain": {
+                "name": "Ganho"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Correção trapezoidal horizontal"
             },
+            "hue": {
+                "name": "Matiz"
+            },
             "keyst": {
                 "name": "Correção trapezoidal"
+            },
+            "lampcustom": {
+                "name": "Nível de luz personalizado"
             },
             "micvol": {
                 "name": "Volume do microfone"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Deslocamento de vermelho"
             },
+            "saturation": {
+                "name": "Saturação"
+            },
             "sharp": {
                 "name": "Nitidez"
+            },
+            "tint": {
+                "name": "Tonalidade"
             },
             "vkeystone": {
                 "name": "Correção trapezoidal vertical"
@@ -254,6 +280,17 @@
                     "re": "Mesa traseira"
                 }
             },
+            "primcr": {
+                "name": "Cor primária",
+                "state": {
+                    "blue": "Azul",
+                    "cyan": "Ciano",
+                    "green": "Verde",
+                    "magenta": "Magenta",
+                    "red": "Vermelho",
+                    "yellow": "Amarelo"
+                }
+            },
             "rr": {
                 "name": "Receptor do controle remoto",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Velocidade do ventilador 3"
             },
-            "fleshtone": {
-                "name": "Tom de pele"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Ganho"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Matiz"
-            },
-            "lampcustom": {
-                "name": "Nível de luz personalizado"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Tempo da lâmpada"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "Tempo da lâmpada 2"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Menu na tela",
-                "state": {
-                    "off": "Desligado",
-                    "on": "Ligado"
-                }
-            },
-            "primcr": {
-                "name": "Cor primária"
-            },
-            "saturation": {
-                "name": "Saturação"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Menu de fontes",
-                "state": {
-                    "off": "Desligado",
-                    "on": "Ligado"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Tonalidade"
             },
             "tmp1": {
                 "name": "Temperatura interna"

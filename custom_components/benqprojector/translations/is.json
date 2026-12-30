@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Skjávalmynd"
+            },
+            "sourmenu": {
+                "name": "Valmynd inntaka"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Birtuskil"
             },
+            "fleshtone": {
+                "name": "Húðlitur"
+            },
+            "gain": {
+                "name": "Mögnun"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Lárétt trapisuleiðrétting"
             },
+            "hue": {
+                "name": "Litatónn"
+            },
             "keyst": {
                 "name": "Trapisuleiðrétting"
+            },
+            "lampcustom": {
+                "name": "Sérsniðið ljósstig"
             },
             "micvol": {
                 "name": "Hljóðstyrkur hljóðnema"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Rauð hliðrun"
             },
+            "saturation": {
+                "name": "Mettun"
+            },
             "sharp": {
                 "name": "Skerpa"
+            },
+            "tint": {
+                "name": "Litblær"
             },
             "vkeystone": {
                 "name": "Lóðrétt trapisuleiðrétting"
@@ -254,6 +280,17 @@
                     "re": "Borð að aftan"
                 }
             },
+            "primcr": {
+                "name": "Frumlitur",
+                "state": {
+                    "blue": "Blár",
+                    "cyan": "Blágrænn",
+                    "green": "Grænn",
+                    "magenta": "Purpurarauður",
+                    "red": "Rauður",
+                    "yellow": "Gulur"
+                }
+            },
             "rr": {
                 "name": "Móttakari fjarstýringar",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Hraði viftu 3"
             },
-            "fleshtone": {
-                "name": "Húðlitur"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Mögnun"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Litatónn"
-            },
-            "lampcustom": {
-                "name": "Sérsniðið ljósstig"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Perutími"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "Tími peru 2"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Skjávalmynd",
-                "state": {
-                    "off": "Slökkt",
-                    "on": "Í gangi"
-                }
-            },
-            "primcr": {
-                "name": "Frumlitur"
-            },
-            "saturation": {
-                "name": "Mettun"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Valmynd inntaka",
-                "state": {
-                    "off": "Slökkt",
-                    "on": "Í gangi"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Litblær"
             },
             "tmp1": {
                 "name": "Innra hitastig"

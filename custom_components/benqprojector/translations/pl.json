@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Menu ekranowe"
+            },
+            "sourmenu": {
+                "name": "Menu źródeł"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Kontrast"
             },
+            "fleshtone": {
+                "name": "Odcień skóry"
+            },
+            "gain": {
+                "name": "Wzmocnienie"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Pozioma korekcja trapezu"
             },
+            "hue": {
+                "name": "Odcień kalibracji"
+            },
             "keyst": {
                 "name": "Korekcja trapezu"
+            },
+            "lampcustom": {
+                "name": "Niestandardowy poziom światła"
             },
             "micvol": {
                 "name": "Głośność mikrofonu"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Przesunięcie czerwonego"
             },
+            "saturation": {
+                "name": "Nasycenie"
+            },
             "sharp": {
                 "name": "Ostrość"
+            },
+            "tint": {
+                "name": "Odcień"
             },
             "vkeystone": {
                 "name": "Pionowa korekcja trapezu"
@@ -254,6 +280,17 @@
                     "re": "Stół z tyłu"
                 }
             },
+            "primcr": {
+                "name": "Kolor podstawowy",
+                "state": {
+                    "blue": "Niebieski",
+                    "cyan": "Cyjan",
+                    "green": "Zielony",
+                    "magenta": "Magenta",
+                    "red": "Czerwony",
+                    "yellow": "Żółty"
+                }
+            },
             "rr": {
                 "name": "Odbiornik pilota",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Prędkość wentylatora 3"
             },
-            "fleshtone": {
-                "name": "Odcień skóry"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Wzmocnienie"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Odcień kalibracji"
-            },
-            "lampcustom": {
-                "name": "Niestandardowy poziom światła"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Czas lampy"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "Czas lampy 2"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Menu ekranowe",
-                "state": {
-                    "off": "wyłączono",
-                    "on": "włączono"
-                }
-            },
-            "primcr": {
-                "name": "Kolor podstawowy"
-            },
-            "saturation": {
-                "name": "Nasycenie"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Menu źródeł",
-                "state": {
-                    "off": "wyłączono",
-                    "on": "włączono"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Odcień"
             },
             "tmp1": {
                 "name": "Temperatura wewnętrzna"

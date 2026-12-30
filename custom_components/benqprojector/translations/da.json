@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Skærmmenu"
+            },
+            "sourmenu": {
+                "name": "Kildemenu"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Kontrast"
             },
+            "fleshtone": {
+                "name": "Hudtone"
+            },
+            "gain": {
+                "name": "Forstærkning"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Vandret keystone-korrektion"
             },
+            "hue": {
+                "name": "Farvenuance"
+            },
             "keyst": {
                 "name": "Keystone-korrektion"
+            },
+            "lampcustom": {
+                "name": "Brugerdefineret lysniveau"
             },
             "micvol": {
                 "name": "Mikrofonlydstyrke"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Rød forskydning"
             },
+            "saturation": {
+                "name": "Mætning"
+            },
             "sharp": {
                 "name": "Skarphed"
+            },
+            "tint": {
+                "name": "Farvetone"
             },
             "vkeystone": {
                 "name": "Lodret keystone-korrektion"
@@ -254,6 +280,17 @@
                     "re": "Bord bagved"
                 }
             },
+            "primcr": {
+                "name": "Primærfarve",
+                "state": {
+                    "blue": "Blå",
+                    "cyan": "Cyan",
+                    "green": "Grøn",
+                    "magenta": "Magenta",
+                    "red": "Rød",
+                    "yellow": "Gul"
+                }
+            },
             "rr": {
                 "name": "Fjernbetjeningsmodtager",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Blæserhastighed 3"
             },
-            "fleshtone": {
-                "name": "Hudtone"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Forstærkning"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Farvenuance"
-            },
-            "lampcustom": {
-                "name": "Brugerdefineret lysniveau"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Lampetid"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "Lampe 2-tid"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Skærmmenu",
-                "state": {
-                    "off": "Fra",
-                    "on": "Til"
-                }
-            },
-            "primcr": {
-                "name": "Primærfarve"
-            },
-            "saturation": {
-                "name": "Mætning"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Kildemenu",
-                "state": {
-                    "off": "Fra",
-                    "on": "Til"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Farvetone"
             },
             "tmp1": {
                 "name": "Intern temperatur"

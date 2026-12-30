@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Bildschirmmenü"
+            },
+            "sourmenu": {
+                "name": "Quellenmenü"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Kontrascht"
             },
+            "fleshtone": {
+                "name": "Hautton"
+            },
+            "gain": {
+                "name": "Verstärkung"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Horizontali Trapezkorrektur"
             },
+            "hue": {
+                "name": "Farbtonkalibrierung"
+            },
             "keyst": {
                 "name": "Trapezkorrektur"
+            },
+            "lampcustom": {
+                "name": "Benutzerdefinierte Lichtleistung"
             },
             "micvol": {
                 "name": "Mikrofonlutstärchi"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Offset Rot"
             },
+            "saturation": {
+                "name": "Sättigung"
+            },
             "sharp": {
                 "name": "Schärfi"
+            },
+            "tint": {
+                "name": "Farbton"
             },
             "vkeystone": {
                 "name": "Vertikali Trapezkorrektur"
@@ -254,6 +280,17 @@
                     "re": "Tisch hine"
                 }
             },
+            "primcr": {
+                "name": "Primärfarbe",
+                "state": {
+                    "blue": "Blau",
+                    "cyan": "Cyan",
+                    "green": "Grün",
+                    "magenta": "Magenta",
+                    "red": "Rot",
+                    "yellow": "Gelb"
+                }
+            },
             "rr": {
                 "name": "Fernbedienigsempfänger",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Drehzahl Lüfter 3"
             },
-            "fleshtone": {
-                "name": "Hautton"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Verstärkung"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Farbtonkalibrierung"
-            },
-            "lampcustom": {
-                "name": "Benutzerdefinierte Lichtleistung"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Lampebetriebsziit"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "Lampe 2 Betriebsziit"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Bildschirmmenü",
-                "state": {
-                    "off": "Uus",
-                    "on": "Anne"
-                }
-            },
-            "primcr": {
-                "name": "Primärfarbe"
-            },
-            "saturation": {
-                "name": "Sättigung"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Quellenmenü",
-                "state": {
-                    "off": "Uus",
-                    "on": "Anne"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Farbton"
             },
             "tmp1": {
                 "name": "Innentemperatur"

@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Ekrana menuo"
+            },
+            "sourmenu": {
+                "name": "Fonta menuo"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Kontrasto"
             },
+            "fleshtone": {
+                "name": "Haŭtnuanco"
+            },
+            "gain": {
+                "name": "Amplifo"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Horizontala trapeza korekto"
             },
+            "hue": {
+                "name": "Kolortono"
+            },
             "keyst": {
                 "name": "Trapeza korekto"
+            },
+            "lampcustom": {
+                "name": "Propra lumnivelo"
             },
             "micvol": {
                 "name": "Mikrofona laŭteco"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Ruĝa deŝovo"
             },
+            "saturation": {
+                "name": "Satureco"
+            },
             "sharp": {
                 "name": "Akreco"
+            },
+            "tint": {
+                "name": "Nuanco"
             },
             "vkeystone": {
                 "name": "Vertikala trapeza korekto"
@@ -254,6 +280,17 @@
                     "re": "Tablo malantaŭe"
                 }
             },
+            "primcr": {
+                "name": "Ĉefa koloro",
+                "state": {
+                    "blue": "Blua",
+                    "cyan": "Cejana",
+                    "green": "Verda",
+                    "magenta": "Maĝenta",
+                    "red": "Ruĝa",
+                    "yellow": "Flava"
+                }
+            },
             "rr": {
                 "name": "Ricevilo de teleregilo",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Rapido de ventumilo 3"
             },
-            "fleshtone": {
-                "name": "Haŭtnuanco"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Amplifo"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Kolortono"
-            },
-            "lampcustom": {
-                "name": "Propra lumnivelo"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Lampa tempo"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "Tempo de lampo 2"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Ekrana menuo",
-                "state": {
-                    "off": "Malŝaltita",
-                    "on": "Ŝaltita"
-                }
-            },
-            "primcr": {
-                "name": "Ĉefa koloro"
-            },
-            "saturation": {
-                "name": "Satureco"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Fonta menuo",
-                "state": {
-                    "off": "Malŝaltita",
-                    "on": "Ŝaltita"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Nuanco"
             },
             "tmp1": {
                 "name": "Interna temperaturo"

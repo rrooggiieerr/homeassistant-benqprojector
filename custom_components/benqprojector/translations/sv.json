@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Skärmmeny"
+            },
+            "sourmenu": {
+                "name": "Källmeny"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Kontrast"
             },
+            "fleshtone": {
+                "name": "Hudton"
+            },
+            "gain": {
+                "name": "Förstärkning"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Horisontell keystone-korrigering"
             },
+            "hue": {
+                "name": "Färgnyans"
+            },
             "keyst": {
                 "name": "Keystone-korrigering"
+            },
+            "lampcustom": {
+                "name": "Anpassad ljusnivå"
             },
             "micvol": {
                 "name": "Mikrofonvolym"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Röd förskjutning"
             },
+            "saturation": {
+                "name": "Mättnad"
+            },
             "sharp": {
                 "name": "Skärpa"
+            },
+            "tint": {
+                "name": "Färgton"
             },
             "vkeystone": {
                 "name": "Vertikal keystone-korrigering"
@@ -254,6 +280,17 @@
                     "re": "Bord bak"
                 }
             },
+            "primcr": {
+                "name": "Primärfärg",
+                "state": {
+                    "blue": "Blå",
+                    "cyan": "Cyan",
+                    "green": "Grön",
+                    "magenta": "Magenta",
+                    "red": "Röd",
+                    "yellow": "Gul"
+                }
+            },
             "rr": {
                 "name": "Fjärrkontrollmottagare",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Fläkthastighet 3"
             },
-            "fleshtone": {
-                "name": "Hudton"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Förstärkning"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Färgnyans"
-            },
-            "lampcustom": {
-                "name": "Anpassad ljusnivå"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Lamptid"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "Lampa 2-tid"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Skärmmeny",
-                "state": {
-                    "off": "Av",
-                    "on": "På"
-                }
-            },
-            "primcr": {
-                "name": "Primärfärg"
-            },
-            "saturation": {
-                "name": "Mättnad"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Källmeny",
-                "state": {
-                    "off": "Av",
-                    "on": "På"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Färgton"
             },
             "tmp1": {
                 "name": "Intern temperatur"

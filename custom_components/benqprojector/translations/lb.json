@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Bildschiermmenü"
+            },
+            "sourmenu": {
+                "name": "Quellemenü"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Kontrast"
             },
+            "fleshtone": {
+                "name": "Hauttoun"
+            },
+            "gain": {
+                "name": "Verstäerkung"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Horizontal Trapezkorrektur"
             },
+            "hue": {
+                "name": "Faarfnuance"
+            },
             "keyst": {
                 "name": "Trapezkorrektur"
+            },
+            "lampcustom": {
+                "name": "Benotzerdefinéiert Liichtstäerkt"
             },
             "micvol": {
                 "name": "Mikrofonsvolumen"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Offset Rout"
             },
+            "saturation": {
+                "name": "Sättegung"
+            },
             "sharp": {
                 "name": "Schäerft"
+            },
+            "tint": {
+                "name": "Faarftoun"
             },
             "vkeystone": {
                 "name": "Vertikal Trapezkorrektur"
@@ -254,6 +280,17 @@
                     "re": "Dësch hannen"
                 }
             },
+            "primcr": {
+                "name": "Primärfaarf",
+                "state": {
+                    "blue": "Blo",
+                    "cyan": "Cyan",
+                    "green": "Gréng",
+                    "magenta": "Magenta",
+                    "red": "Rout",
+                    "yellow": "Giel"
+                }
+            },
             "rr": {
                 "name": "Fernbedienungsempfänger",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Dréizuel vum Ventilator 3"
             },
-            "fleshtone": {
-                "name": "Hauttoun"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Verstäerkung"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Faarfnuance"
-            },
-            "lampcustom": {
-                "name": "Benotzerdefinéiert Liichtstäerkt"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Lampebetribszäit"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "Lamp 2 Betribszäit"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Bildschiermmenü",
-                "state": {
-                    "off": "Aus",
-                    "on": "Un"
-                }
-            },
-            "primcr": {
-                "name": "Primärfaarf"
-            },
-            "saturation": {
-                "name": "Sättegung"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Quellemenü",
-                "state": {
-                    "off": "Aus",
-                    "on": "Un"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Faarftoun"
             },
             "tmp1": {
                 "name": "Bannentemperatur"

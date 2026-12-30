@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Roghchlár ar an scáileán"
+            },
+            "sourmenu": {
+                "name": "Roghchlár foinsí"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Codarsnacht"
             },
+            "fleshtone": {
+                "name": "Ton craicinn"
+            },
+            "gain": {
+                "name": "Gnóthachan"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Ceartú traipéisiam cothrománach"
             },
+            "hue": {
+                "name": "Ton datha"
+            },
             "keyst": {
                 "name": "Ceartú traipéisiam"
+            },
+            "lampcustom": {
+                "name": "Leibhéal solais saincheaptha"
             },
             "micvol": {
                 "name": "Airde an mhicreafóin"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Fritháireamh dearg"
             },
+            "saturation": {
+                "name": "Sáithiú"
+            },
             "sharp": {
                 "name": "Géire"
+            },
+            "tint": {
+                "name": "Lí"
             },
             "vkeystone": {
                 "name": "Ceartú traipéisiam ingearach"
@@ -254,6 +280,17 @@
                     "re": "Bord cúil"
                 }
             },
+            "primcr": {
+                "name": "Bundath",
+                "state": {
+                    "blue": "Gorm",
+                    "cyan": "Cian",
+                    "green": "Glas",
+                    "magenta": "Maigeanta",
+                    "red": "Dearg",
+                    "yellow": "Buí"
+                }
+            },
             "rr": {
                 "name": "Glacadóir cianrialtáin",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Luas lucht leanúna 3"
             },
-            "fleshtone": {
-                "name": "Ton craicinn"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Gnóthachan"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Ton datha"
-            },
-            "lampcustom": {
-                "name": "Leibhéal solais saincheaptha"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Am lampa"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "Am lampa 2"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Roghchlár ar an scáileán",
-                "state": {
-                    "off": "As",
-                    "on": "Ar siúl"
-                }
-            },
-            "primcr": {
-                "name": "Bundath"
-            },
-            "saturation": {
-                "name": "Sáithiú"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Roghchlár foinsí",
-                "state": {
-                    "off": "As",
-                    "on": "Ar siúl"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Lí"
             },
             "tmp1": {
                 "name": "Teocht inmheánach"

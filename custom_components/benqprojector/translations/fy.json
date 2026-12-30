@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Skermmenu"
+            },
+            "sourmenu": {
+                "name": "Boarnemenu"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Kontrast"
             },
+            "fleshtone": {
+                "name": "Hûdskleur"
+            },
+            "gain": {
+                "name": "Fersterking"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Horizontale trapeziumkorreksje"
             },
+            "hue": {
+                "name": "Kleurtoan"
+            },
             "keyst": {
                 "name": "Trapeziumkorreksje"
+            },
+            "lampcustom": {
+                "name": "Oanpast ljochtnivo"
             },
             "micvol": {
                 "name": "Mikrofoanlûdsterkte"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Reade offset"
             },
+            "saturation": {
+                "name": "Sêding"
+            },
             "sharp": {
                 "name": "Skerpte"
+            },
+            "tint": {
+                "name": "Tint"
             },
             "vkeystone": {
                 "name": "Fertikale trapeziumkorreksje"
@@ -254,6 +280,17 @@
                     "re": "Tafel efter"
                 }
             },
+            "primcr": {
+                "name": "Primêre kleur",
+                "state": {
+                    "blue": "Blau",
+                    "cyan": "Syaan",
+                    "green": "Grien",
+                    "magenta": "Maginta",
+                    "red": "Read",
+                    "yellow": "Giel"
+                }
+            },
             "rr": {
                 "name": "Ûntfanger ôfstânsbetsjinning",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Faasje fan fentilator 3"
             },
-            "fleshtone": {
-                "name": "Hûdskleur"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Fersterking"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Kleurtoan"
-            },
-            "lampcustom": {
-                "name": "Oanpast ljochtnivo"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Lamptiid"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "Lamp 2-tiid"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Skermmenu",
-                "state": {
-                    "off": "Út",
-                    "on": "Oan"
-                }
-            },
-            "primcr": {
-                "name": "Primêre kleur"
-            },
-            "saturation": {
-                "name": "Sêding"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Boarnemenu",
-                "state": {
-                    "off": "Út",
-                    "on": "Oan"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Tint"
             },
             "tmp1": {
                 "name": "Ynterne temperatuer"

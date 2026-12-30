@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Menu layar"
+            },
+            "sourmenu": {
+                "name": "Menu sumber"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Kontras"
             },
+            "fleshtone": {
+                "name": "Warna kulit"
+            },
+            "gain": {
+                "name": "Penguatan"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Koreksi keystone horizontal"
             },
+            "hue": {
+                "name": "Rona"
+            },
             "keyst": {
                 "name": "Koreksi keystone"
+            },
+            "lampcustom": {
+                "name": "Tingkat cahaya khusus"
             },
             "micvol": {
                 "name": "Volume mikrofon"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Offset merah"
             },
+            "saturation": {
+                "name": "Saturasi"
+            },
             "sharp": {
                 "name": "Ketajaman"
+            },
+            "tint": {
+                "name": "Semburat"
             },
             "vkeystone": {
                 "name": "Koreksi keystone vertikal"
@@ -254,6 +280,17 @@
                     "re": "Meja belakang"
                 }
             },
+            "primcr": {
+                "name": "Warna primer",
+                "state": {
+                    "blue": "Biru",
+                    "cyan": "Sian",
+                    "green": "Hijau",
+                    "magenta": "Magenta",
+                    "red": "Merah",
+                    "yellow": "Kuning"
+                }
+            },
             "rr": {
                 "name": "Penerima remote",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Kecepatan kipas 3"
             },
-            "fleshtone": {
-                "name": "Warna kulit"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Penguatan"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Rona"
-            },
-            "lampcustom": {
-                "name": "Tingkat cahaya khusus"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Waktu lampu"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "Waktu lampu 2"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Menu layar",
-                "state": {
-                    "off": "Mati",
-                    "on": "Nyala"
-                }
-            },
-            "primcr": {
-                "name": "Warna primer"
-            },
-            "saturation": {
-                "name": "Saturasi"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Menu sumber",
-                "state": {
-                    "off": "Mati",
-                    "on": "Nyala"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Semburat"
             },
             "tmp1": {
                 "name": "Suhu internal"

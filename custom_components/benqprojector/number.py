@@ -5,7 +5,7 @@ import logging
 from benqprojector import BenQProjector
 from homeassistant.components.number import NumberEntity, NumberEntityDescription
 from homeassistant.config_entries import ConfigEntry
-from homeassistant.const import EntityCategory
+from homeassistant.const import PERCENTAGE, EntityCategory
 from homeassistant.core import HomeAssistant, callback
 from homeassistant.exceptions import HomeAssistantError
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
@@ -103,12 +103,79 @@ async def async_setup_entry(
             entity_category=EntityCategory.CONFIG,
             entity_registry_enabled_default=False,
         ),
-        # NumberEntityDescription(key="gamma", translation_key="gamma", native_min_value=1.6, native_max_value=2.8, native_step=0.1, entity_category=EntityCategory.CONFIG, entity_registry_enabled_default=False,),
         NumberEntityDescription(
             key="hdrbri",
             translation_key="hdrbri",
             native_min_value=-2,
             native_max_value=2,
+            entity_category=EntityCategory.CONFIG,
+            entity_registry_enabled_default=False,
+        ),
+    ]
+
+    # These settings accept a value directly instead of individual + and - commands.
+    value_descriptions = [
+        NumberEntityDescription(
+            key="tint",
+            translation_key="tint",
+            native_min_value=0,
+            native_max_value=100,
+            native_step=1,
+            entity_category=EntityCategory.CONFIG,
+            entity_registry_enabled_default=False,
+        ),
+        NumberEntityDescription(
+            key="fleshtone",
+            translation_key="fleshtone",
+            native_min_value=-5,
+            native_max_value=5,
+            native_step=1,
+            entity_category=EntityCategory.CONFIG,
+            entity_registry_enabled_default=False,
+        ),
+        NumberEntityDescription(
+            key="gamma",
+            translation_key="gamma",
+            native_min_value=1.8,
+            native_max_value=2.6,
+            native_step=0.1,
+            entity_category=EntityCategory.CONFIG,
+            entity_registry_enabled_default=False,
+        ),
+        NumberEntityDescription(
+            key="lampcustom",
+            translation_key="lampcustom",
+            native_min_value=70,
+            native_max_value=100,
+            native_step=1,
+            native_unit_of_measurement=PERCENTAGE,
+            entity_category=EntityCategory.CONFIG,
+            entity_registry_enabled_default=False,
+        ),
+        NumberEntityDescription(
+            key="hue",
+            translation_key="hue",
+            native_min_value=0,
+            native_max_value=400,
+            native_step=1,
+            entity_category=EntityCategory.CONFIG,
+            entity_registry_enabled_default=False,
+        ),
+        NumberEntityDescription(
+            key="saturation",
+            translation_key="saturation",
+            native_min_value=0,
+            native_max_value=400,
+            native_step=1,
+            entity_category=EntityCategory.CONFIG,
+            entity_registry_enabled_default=False,
+        ),
+        NumberEntityDescription(
+            key="gain",
+            translation_key="gain",
+            native_min_value=0,
+            native_max_value=400,
+            native_step=1,
             entity_category=EntityCategory.CONFIG,
             entity_registry_enabled_default=False,
         ),
@@ -120,13 +187,18 @@ async def async_setup_entry(
         if coordinator.supports_command(entity_description.key)
     ]
 
+    entities.extend(
+        BenQProjectorValueNumber(coordinator, config_entry.entry_id, description)
+        for description in value_descriptions
+        if coordinator.supports_command(description.key)
+    )
     async_add_entities(entities)
 
 
 class BenQProjectorNumber(BenQEntity, NumberEntity):
     """Base BenQ Projector Number."""
 
-    _attr_native_step = 1
+    entity_description: NumberEntityDescription
     _attr_native_value = None
 
     async def async_added_to_hass(self) -> None:
@@ -177,6 +249,11 @@ class BenQProjectorNumber(BenQEntity, NumberEntity):
 
         self.async_write_ha_state()
 
+    @property
+    def native_step(self) -> float:
+        """Use whole steps unless the projector supports fractional values."""
+        return self.entity_description.native_step or 1
+
     @handle_benq_action_errors("set_failed")
     async def async_set_native_value(self, value: float) -> bool:
         """Set the projector value for this number entity."""
@@ -200,7 +277,7 @@ class BenQProjectorNumber(BenQEntity, NumberEntity):
                 != "+"
             ):
                 break
-            self._attr_native_value += self._attr_native_step
+            self._attr_native_value += self.native_step
 
         while self._attr_native_value > value:
             if (
@@ -210,7 +287,40 @@ class BenQProjectorNumber(BenQEntity, NumberEntity):
                 != "-"
             ):
                 break
-            self._attr_native_value -= self._attr_native_step
+            self._attr_native_value -= self.native_step
 
         # The projector refused a step when the value isn't reached
         return self._attr_native_value == value
+
+
+class BenQProjectorValueNumber(BenQProjectorNumber):
+    """Projector setting that accepts a numeric value directly."""
+
+    @handle_benq_action_errors("set_failed")
+    async def async_set_native_value(self, value: float) -> bool:
+        """Send a single command and keep the previous state if it is refused."""
+        if self.coordinator.power_status != BenQProjector.POWERSTATUS_ON:
+            self._attr_available = False
+            return True
+
+        key = self.entity_description.key
+        if key == "gamma":
+            # The numeric gamma choices skip 1.9.
+            if value == 1.9 or round(value, 1) != value:
+                return False
+            action = f"{value:.1f}"
+        else:
+            if value != int(value):
+                return False
+            action = str(int(value))
+
+        response = await self.coordinator.async_send_command(key, action)
+        if response is None:
+            return False
+        try:
+            if float(response) != value:
+                return False
+        except ValueError:
+            return False
+        self._attr_native_value = value
+        return True

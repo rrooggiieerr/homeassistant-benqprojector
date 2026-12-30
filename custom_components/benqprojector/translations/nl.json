@@ -38,6 +38,14 @@
         }
     },
     "entity": {
+        "binary_sensor": {
+            "menu": {
+                "name": "Schermmenu"
+            },
+            "sourmenu": {
+                "name": "Bronmenu"
+            }
+        },
         "media_player": {
             "projector": {
                 "state_attributes": {
@@ -87,6 +95,12 @@
             "con": {
                 "name": "Contrast"
             },
+            "fleshtone": {
+                "name": "Huidskleur"
+            },
+            "gain": {
+                "name": "Versterking"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +116,14 @@
             "hkeystone": {
                 "name": "Horizontale Keystone"
             },
+            "hue": {
+                "name": "Kleurtoon"
+            },
             "keyst": {
                 "name": "Trapeziumcorrectie"
+            },
+            "lampcustom": {
+                "name": "Aangepast lichtniveau"
             },
             "micvol": {
                 "name": "Microfoonvolume"
@@ -114,8 +134,14 @@
             "roffset": {
                 "name": "Rood Compenastie"
             },
+            "saturation": {
+                "name": "Verzadiging"
+            },
             "sharp": {
                 "name": "Scherpte"
+            },
+            "tint": {
+                "name": "Tint"
             },
             "vkeystone": {
                 "name": "Verticale Keystone"
@@ -254,6 +280,17 @@
                     "re": "Tafel Achter"
                 }
             },
+            "primcr": {
+                "name": "Primaire kleur",
+                "state": {
+                    "blue": "Blauw",
+                    "cyan": "Cyaan",
+                    "green": "Groen",
+                    "magenta": "Magenta",
+                    "red": "Rood",
+                    "yellow": "Geel"
+                }
+            },
             "rr": {
                 "name": "Ontvanger afstandsbediening",
                 "state": {
@@ -278,27 +315,6 @@
             "fan3": {
                 "name": "Toerental ventilator 3"
             },
-            "fleshtone": {
-                "name": "Huidskleur"
-            },
-            "formatfwversion": {
-                "name": "Firmware Formatter"
-            },
-            "gain": {
-                "name": "Versterking"
-            },
-            "gamma": {
-                "name": "Gamma"
-            },
-            "hue": {
-                "name": "Kleurtoon"
-            },
-            "lampcustom": {
-                "name": "Aangepast lichtniveau"
-            },
-            "lanfwversion": {
-                "name": "Firmware LAN"
-            },
             "ltim": {
                 "name": "Lamp Tijd"
             },
@@ -307,38 +323,6 @@
             },
             "ltim2": {
                 "name": "Lamp 2 Tijd"
-            },
-            "mcufwversion": {
-                "name": "Firmware MCU"
-            },
-            "menu": {
-                "name": "Schermmenu",
-                "state": {
-                    "off": "Uit",
-                    "on": "Aan"
-                }
-            },
-            "primcr": {
-                "name": "Primaire kleur"
-            },
-            "saturation": {
-                "name": "Verzadiging"
-            },
-            "scalerfwversion": {
-                "name": "Firmware Scaler"
-            },
-            "sourmenu": {
-                "name": "Bronmenu",
-                "state": {
-                    "off": "Uit",
-                    "on": "Aan"
-                }
-            },
-            "sysfwversion": {
-                "name": "Firmware System"
-            },
-            "tint": {
-                "name": "Tint"
             },
             "tmp1": {
                 "name": "Interne temperatuur"

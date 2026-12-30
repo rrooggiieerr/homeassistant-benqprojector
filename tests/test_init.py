@@ -369,6 +369,29 @@ async def test_migrate_entity_unique_id_in_use(
 # Coordinator
 
 
+@pytest.mark.usefixtures("mock_projector_class")
+async def test_device_firmware(
+    hass: HomeAssistant,
+    mock_config_entry: MockConfigEntry,
+    mock_projector: MagicMock,
+    device_registry: dr.DeviceRegistry,
+) -> None:
+    """The device registry receives system firmware even after entity setup."""
+    mock_projector.supports_command.side_effect = lambda key: (
+        key in {"sysfwversion", "mcufwversion"}
+    )
+    await setup_integration(hass, mock_config_entry)
+    mock_projector.add_listener.assert_any_call(command="sysfwversion")
+    mock_projector.add_listener.assert_any_call(command="mcufwversion")
+    await push_update(hass, mock_projector, "sysfwversion", "v0.0.52")
+    await push_update(hass, mock_projector, "mcufwversion", "v2")
+    assert mock_config_entry.runtime_data.device_info.sw_version == "v0.0.52"
+    device = device_registry.async_get_device_by_identifier(
+        (DOMAIN, mock_config_entry.entry_id), mock_config_entry.entry_id
+    )
+    assert device.sw_version == "v0.0.52"
+
+
 @pytest.mark.usefixtures("mock_projector_class", "mock_no_platforms")
 async def test_coordinator(
     hass: HomeAssistant, mock_config_entry: MockConfigEntry, mock_projector: MagicMock
