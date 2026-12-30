@@ -7,6 +7,11 @@ on: [workflow_dispatch]
 permissions:
   contents: read
 
+# Cancel the run of an earlier push to the same pull request
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: true
+
 jobs:
   build:
     name: Run tests
@@ -27,6 +32,10 @@ jobs:
         uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.python-version }}
+      - name: Set up uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          enable-cache: false
       - name: Install dependencies
         run: |
           if [ "$HOME_ASSISTANT" = "minimum" ]; then
@@ -34,13 +43,13 @@ jobs:
           else
             set --
           fi
-          pip install -r requirements.txt -r requirements_test.txt "$@"
+          uv pip install --system -r requirements.txt -r requirements_test.txt "$@"
           # Use the library versions of the installed Home Assistant release, the
           # same way Home Assistant installs packages with its constraints file.
           constraints=$(python -c 'import homeassistant, pathlib; print(pathlib.Path(homeassistant.__file__).parent / "package_constraints.txt")')
-          pip install -r requirements.txt -r requirements_test.txt "$@" --constraint "$constraints"
+          uv pip install --system -r requirements.txt -r requirements_test.txt "$@" --constraint "$constraints"
       - name: Install pytest-action dependencies
-        run: pip install pytest-md pytest-emoji
+        run: uv pip install --system pytest-md pytest-emoji
       - uses: pavelzw/pytest-action@v2
         with:
           # Fails when the test coverage is below fail_under in pyproject.toml

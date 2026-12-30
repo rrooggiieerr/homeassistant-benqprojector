@@ -204,10 +204,37 @@ async def test_update(
 async def test_turn_off(
     hass: HomeAssistant, entity_id: str, mock_projector: MagicMock
 ) -> None:
-    """Test turning the projector off."""
+    """Test turning the projector off, it's unavailable until it has cooled down."""
+
+    async def turn_off() -> bool:
+        mock_projector.power_status = BenQProjector.POWERSTATUS_POWERINGOFF
+        return True
+
+    mock_projector.turn_off.side_effect = turn_off
     await _call(hass, SERVICE_TURN_OFF, entity_id)
 
     mock_projector.turn_off.assert_awaited_once()
+    assert hass.states.get(entity_id).state == STATE_UNAVAILABLE
+
+    mock_projector.power_status = BenQProjector.POWERSTATUS_OFF
+    await push_update(hass, mock_projector, "pow", BenQProjector.POWERSTATUS_OFF)
+
+    assert hass.states.get(entity_id).state == STATE_OFF
+
+
+@pytest.mark.usefixtures("mock_projector_class")
+async def test_turn_off_when_off(
+    hass: HomeAssistant, mock_config_entry: MockConfigEntry, mock_projector: MagicMock
+) -> None:
+    """Test the media player stays available when the projector is already off."""
+    mock_projector.power_status = BenQProjector.POWERSTATUS_OFF
+    await setup_integration(hass, mock_config_entry)
+    entity_id = get_entity_id(hass, MEDIA_PLAYER_DOMAIN, mock_config_entry, "projector")
+
+    await _call(hass, SERVICE_TURN_OFF, entity_id)
+
+    mock_projector.turn_off.assert_awaited_once()
+    assert hass.states.get(entity_id).state == STATE_OFF
 
 
 @pytest.mark.usefixtures("mock_projector_class")
