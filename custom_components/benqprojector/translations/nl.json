@@ -95,12 +95,6 @@
             "con": {
                 "name": "Contrast"
             },
-            "fleshtone": {
-                "name": "Huidskleur"
-            },
-            "gain": {
-                "name": "Versterking"
-            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -116,14 +110,8 @@
             "hkeystone": {
                 "name": "Horizontale Keystone"
             },
-            "hue": {
-                "name": "Kleurtoon"
-            },
             "keyst": {
                 "name": "Trapeziumcorrectie"
-            },
-            "lampcustom": {
-                "name": "Aangepast lichtniveau"
             },
             "micvol": {
                 "name": "Microfoonvolume"
@@ -134,14 +122,8 @@
             "roffset": {
                 "name": "Rood Compenastie"
             },
-            "saturation": {
-                "name": "Verzadiging"
-            },
             "sharp": {
                 "name": "Scherpte"
-            },
-            "tint": {
-                "name": "Tint"
             },
             "vkeystone": {
                 "name": "Verticale Keystone"
@@ -278,17 +260,6 @@
                     "ft": "Tafel Voor",
                     "rc": "Plafond Achter",
                     "re": "Tafel Achter"
-                }
-            },
-            "primcr": {
-                "name": "Primaire kleur",
-                "state": {
-                    "blue": "Blauw",
-                    "cyan": "Cyaan",
-                    "green": "Groen",
-                    "magenta": "Magenta",
-                    "red": "Rood",
-                    "yellow": "Geel"
                 }
             },
             "rr": {

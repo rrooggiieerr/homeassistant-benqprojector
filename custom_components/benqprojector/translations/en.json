@@ -95,12 +95,6 @@
             "con": {
                 "name": "Contrast"
             },
-            "fleshtone": {
-                "name": "Flesh tone"
-            },
-            "gain": {
-                "name": "Calibration gain"
-            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -116,14 +110,8 @@
             "hkeystone": {
                 "name": "Horizontal Keystone"
             },
-            "hue": {
-                "name": "Calibration hue"
-            },
             "keyst": {
                 "name": "Keystone"
-            },
-            "lampcustom": {
-                "name": "Custom light level"
             },
             "micvol": {
                 "name": "Microphone Volume"
@@ -134,14 +122,8 @@
             "roffset": {
                 "name": "Red Offset"
             },
-            "saturation": {
-                "name": "Calibration saturation"
-            },
             "sharp": {
                 "name": "Sharpness"
-            },
-            "tint": {
-                "name": "Tint"
             },
             "vkeystone": {
                 "name": "Vertical Keystone"
@@ -278,17 +260,6 @@
                     "ft": "Front Table",
                     "rc": "Rear Ceiling",
                     "re": "Rear Table"
-                }
-            },
-            "primcr": {
-                "name": "Primary calibration color",
-                "state": {
-                    "blue": "Blue",
-                    "cyan": "Cyan",
-                    "green": "Green",
-                    "magenta": "Magenta",
-                    "red": "Red",
-                    "yellow": "Yellow"
                 }
             },
             "rr": {

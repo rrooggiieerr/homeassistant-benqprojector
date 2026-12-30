@@ -95,12 +95,6 @@
             "con": {
                 "name": "Kontrastea"
             },
-            "fleshtone": {
-                "name": "Azal-tonua"
-            },
-            "gain": {
-                "name": "Irabazia"
-            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -116,14 +110,8 @@
             "hkeystone": {
                 "name": "Zuzenketa trapezoidal horizontala"
             },
-            "hue": {
-                "name": "Kolore-tonua"
-            },
             "keyst": {
                 "name": "Zuzenketa trapezoidala"
-            },
-            "lampcustom": {
-                "name": "Argi-maila pertsonalizatua"
             },
             "micvol": {
                 "name": "Mikrofonoaren bolumena"
@@ -134,14 +122,8 @@
             "roffset": {
                 "name": "Gorriaren desplazamendua"
             },
-            "saturation": {
-                "name": "Asetasuna"
-            },
             "sharp": {
                 "name": "Zorroztasuna"
-            },
-            "tint": {
-                "name": "Ñabardura"
             },
             "vkeystone": {
                 "name": "Zuzenketa trapezoidal bertikala"
@@ -278,17 +260,6 @@
                     "ft": "Mahaia aurrean",
                     "rc": "Sabaia atzean",
                     "re": "Mahaia atzean"
-                }
-            },
-            "primcr": {
-                "name": "Kolore primarioa",
-                "state": {
-                    "blue": "Urdina",
-                    "cyan": "Ziana",
-                    "green": "Berdea",
-                    "magenta": "Magenta",
-                    "red": "Gorria",
-                    "yellow": "Horia"
                 }
             },
             "rr": {

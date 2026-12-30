@@ -95,12 +95,6 @@
             "con": {
                 "name": "Kontrast"
             },
-            "fleshtone": {
-                "name": "Hûdskleur"
-            },
-            "gain": {
-                "name": "Fersterking"
-            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -116,14 +110,8 @@
             "hkeystone": {
                 "name": "Horizontale trapeziumkorreksje"
             },
-            "hue": {
-                "name": "Kleurtoan"
-            },
             "keyst": {
                 "name": "Trapeziumkorreksje"
-            },
-            "lampcustom": {
-                "name": "Oanpast ljochtnivo"
             },
             "micvol": {
                 "name": "Mikrofoanlûdsterkte"
@@ -134,14 +122,8 @@
             "roffset": {
                 "name": "Reade offset"
             },
-            "saturation": {
-                "name": "Sêding"
-            },
             "sharp": {
                 "name": "Skerpte"
-            },
-            "tint": {
-                "name": "Tint"
             },
             "vkeystone": {
                 "name": "Fertikale trapeziumkorreksje"
@@ -278,17 +260,6 @@
                     "ft": "Tafel foar",
                     "rc": "Plafond efter",
                     "re": "Tafel efter"
-                }
-            },
-            "primcr": {
-                "name": "Primêre kleur",
-                "state": {
-                    "blue": "Blau",
-                    "cyan": "Syaan",
-                    "green": "Grien",
-                    "magenta": "Maginta",
-                    "red": "Read",
-                    "yellow": "Giel"
                 }
             },
             "rr": {

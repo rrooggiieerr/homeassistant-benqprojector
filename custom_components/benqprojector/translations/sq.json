@@ -95,12 +95,6 @@
             "con": {
                 "name": "Kontrasti"
             },
-            "fleshtone": {
-                "name": "Toni i lëkurës"
-            },
-            "gain": {
-                "name": "Përforcimi"
-            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -116,14 +110,8 @@
             "hkeystone": {
                 "name": "Korrigjimi horizontal i trapezit"
             },
-            "hue": {
-                "name": "Toni i ngjyrës"
-            },
             "keyst": {
                 "name": "Korrigjimi i trapezit"
-            },
-            "lampcustom": {
-                "name": "Niveli i personalizuar i dritës"
             },
             "micvol": {
                 "name": "Volumi i mikrofonit"
@@ -134,14 +122,8 @@
             "roffset": {
                 "name": "Zhvendosja e të kuqes"
             },
-            "saturation": {
-                "name": "Ngopja"
-            },
             "sharp": {
                 "name": "Mprehtësia"
-            },
-            "tint": {
-                "name": "Nuanca"
             },
             "vkeystone": {
                 "name": "Korrigjimi vertikal i trapezit"
@@ -278,17 +260,6 @@
                     "ft": "Tavolinë para",
                     "rc": "Tavan pas",
                     "re": "Tavolinë pas"
-                }
-            },
-            "primcr": {
-                "name": "Ngjyra kryesore",
-                "state": {
-                    "blue": "Blu",
-                    "cyan": "Cian",
-                    "green": "E gjelbër",
-                    "magenta": "Magenta",
-                    "red": "E kuqe",
-                    "yellow": "E verdhë"
                 }
             },
             "rr": {

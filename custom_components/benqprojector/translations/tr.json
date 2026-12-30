@@ -95,12 +95,6 @@
             "con": {
                 "name": "Kontrast"
             },
-            "fleshtone": {
-                "name": "Cilt tonu"
-            },
-            "gain": {
-                "name": "Kazanç"
-            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -116,14 +110,8 @@
             "hkeystone": {
                 "name": "Yatay keystone düzeltmesi"
             },
-            "hue": {
-                "name": "Kalibrasyon tonu"
-            },
             "keyst": {
                 "name": "Keystone düzeltmesi"
-            },
-            "lampcustom": {
-                "name": "Özel ışık seviyesi"
             },
             "micvol": {
                 "name": "Mikrofon ses seviyesi"
@@ -134,14 +122,8 @@
             "roffset": {
                 "name": "Kırmızı ofseti"
             },
-            "saturation": {
-                "name": "Doygunluk"
-            },
             "sharp": {
                 "name": "Keskinlik"
-            },
-            "tint": {
-                "name": "Renk tonu"
             },
             "vkeystone": {
                 "name": "Dikey keystone düzeltmesi"
@@ -278,17 +260,6 @@
                     "ft": "Ön masa",
                     "rc": "Arka tavan",
                     "re": "Arka masa"
-                }
-            },
-            "primcr": {
-                "name": "Ana renk",
-                "state": {
-                    "blue": "Mavi",
-                    "cyan": "Camgöbeği",
-                    "green": "Yeşil",
-                    "magenta": "Macenta",
-                    "red": "Kırmızı",
-                    "yellow": "Sarı"
                 }
             },
             "rr": {

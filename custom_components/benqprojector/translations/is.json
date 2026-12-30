@@ -95,12 +95,6 @@
             "con": {
                 "name": "Birtuskil"
             },
-            "fleshtone": {
-                "name": "Húðlitur"
-            },
-            "gain": {
-                "name": "Mögnun"
-            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -116,14 +110,8 @@
             "hkeystone": {
                 "name": "Lárétt trapisuleiðrétting"
             },
-            "hue": {
-                "name": "Litatónn"
-            },
             "keyst": {
                 "name": "Trapisuleiðrétting"
-            },
-            "lampcustom": {
-                "name": "Sérsniðið ljósstig"
             },
             "micvol": {
                 "name": "Hljóðstyrkur hljóðnema"
@@ -134,14 +122,8 @@
             "roffset": {
                 "name": "Rauð hliðrun"
             },
-            "saturation": {
-                "name": "Mettun"
-            },
             "sharp": {
                 "name": "Skerpa"
-            },
-            "tint": {
-                "name": "Litblær"
             },
             "vkeystone": {
                 "name": "Lóðrétt trapisuleiðrétting"
@@ -278,17 +260,6 @@
                     "ft": "Borð að framan",
                     "rc": "Loft að aftan",
                     "re": "Borð að aftan"
-                }
-            },
-            "primcr": {
-                "name": "Frumlitur",
-                "state": {
-                    "blue": "Blár",
-                    "cyan": "Blágrænn",
-                    "green": "Grænn",
-                    "magenta": "Purpurarauður",
-                    "red": "Rauður",
-                    "yellow": "Gulur"
                 }
             },
             "rr": {

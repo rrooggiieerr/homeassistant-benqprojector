@@ -95,12 +95,6 @@
             "con": {
                 "name": "Kontrast"
             },
-            "fleshtone": {
-                "name": "Odcień skóry"
-            },
-            "gain": {
-                "name": "Wzmocnienie"
-            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -116,14 +110,8 @@
             "hkeystone": {
                 "name": "Pozioma korekcja trapezu"
             },
-            "hue": {
-                "name": "Odcień kalibracji"
-            },
             "keyst": {
                 "name": "Korekcja trapezu"
-            },
-            "lampcustom": {
-                "name": "Niestandardowy poziom światła"
             },
             "micvol": {
                 "name": "Głośność mikrofonu"
@@ -134,14 +122,8 @@
             "roffset": {
                 "name": "Przesunięcie czerwonego"
             },
-            "saturation": {
-                "name": "Nasycenie"
-            },
             "sharp": {
                 "name": "Ostrość"
-            },
-            "tint": {
-                "name": "Odcień"
             },
             "vkeystone": {
                 "name": "Pionowa korekcja trapezu"
@@ -278,17 +260,6 @@
                     "ft": "Stół z przodu",
                     "rc": "Sufit z tyłu",
                     "re": "Stół z tyłu"
-                }
-            },
-            "primcr": {
-                "name": "Kolor podstawowy",
-                "state": {
-                    "blue": "Niebieski",
-                    "cyan": "Cyjan",
-                    "green": "Zielony",
-                    "magenta": "Magenta",
-                    "red": "Czerwony",
-                    "yellow": "Żółty"
                 }
             },
             "rr": {

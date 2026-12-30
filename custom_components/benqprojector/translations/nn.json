@@ -95,12 +95,6 @@
             "con": {
                 "name": "Kontrast"
             },
-            "fleshtone": {
-                "name": "Hudtone"
-            },
-            "gain": {
-                "name": "Forsterking"
-            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -116,14 +110,8 @@
             "hkeystone": {
                 "name": "Horisontal trapeskorrigering"
             },
-            "hue": {
-                "name": "Fargenyanse"
-            },
             "keyst": {
                 "name": "Trapeskorrigering"
-            },
-            "lampcustom": {
-                "name": "Tilpassa lysnivå"
             },
             "micvol": {
                 "name": "Mikrofonvolum"
@@ -134,14 +122,8 @@
             "roffset": {
                 "name": "Raud forskyving"
             },
-            "saturation": {
-                "name": "Metting"
-            },
             "sharp": {
                 "name": "Skarpleik"
-            },
-            "tint": {
-                "name": "Fargetone"
             },
             "vkeystone": {
                 "name": "Vertikal trapeskorrigering"
@@ -278,17 +260,6 @@
                     "ft": "Bord framme",
                     "rc": "Tak bak",
                     "re": "Bord bak"
-                }
-            },
-            "primcr": {
-                "name": "Primærfarge",
-                "state": {
-                    "blue": "Blå",
-                    "cyan": "Cyan",
-                    "green": "Grøn",
-                    "magenta": "Magenta",
-                    "red": "Raud",
-                    "yellow": "Gul"
                 }
             },
             "rr": {

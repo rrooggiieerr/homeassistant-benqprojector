@@ -95,12 +95,6 @@
             "con": {
                 "name": "Codarsnacht"
             },
-            "fleshtone": {
-                "name": "Ton craicinn"
-            },
-            "gain": {
-                "name": "Gnóthachan"
-            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -116,14 +110,8 @@
             "hkeystone": {
                 "name": "Ceartú traipéisiam cothrománach"
             },
-            "hue": {
-                "name": "Ton datha"
-            },
             "keyst": {
                 "name": "Ceartú traipéisiam"
-            },
-            "lampcustom": {
-                "name": "Leibhéal solais saincheaptha"
             },
             "micvol": {
                 "name": "Airde an mhicreafóin"
@@ -134,14 +122,8 @@
             "roffset": {
                 "name": "Fritháireamh dearg"
             },
-            "saturation": {
-                "name": "Sáithiú"
-            },
             "sharp": {
                 "name": "Géire"
-            },
-            "tint": {
-                "name": "Lí"
             },
             "vkeystone": {
                 "name": "Ceartú traipéisiam ingearach"
@@ -278,17 +260,6 @@
                     "ft": "Bord tosaigh",
                     "rc": "Síleáil chúil",
                     "re": "Bord cúil"
-                }
-            },
-            "primcr": {
-                "name": "Bundath",
-                "state": {
-                    "blue": "Gorm",
-                    "cyan": "Cian",
-                    "green": "Glas",
-                    "magenta": "Maigeanta",
-                    "red": "Dearg",
-                    "yellow": "Buí"
                 }
             },
             "rr": {

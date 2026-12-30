@@ -95,12 +95,6 @@
             "con": {
                 "name": "Kontrasti"
             },
-            "fleshtone": {
-                "name": "Ihonsävy"
-            },
-            "gain": {
-                "name": "Vahvistus"
-            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -116,14 +110,8 @@
             "hkeystone": {
                 "name": "Vaakasuora trapetsikorjaus"
             },
-            "hue": {
-                "name": "Värisävy"
-            },
             "keyst": {
                 "name": "Trapetsikorjaus"
-            },
-            "lampcustom": {
-                "name": "Mukautettu valotaso"
             },
             "micvol": {
                 "name": "Mikrofonin äänenvoimakkuus"
@@ -134,14 +122,8 @@
             "roffset": {
                 "name": "Punaisen siirtymä"
             },
-            "saturation": {
-                "name": "Värikylläisyys"
-            },
             "sharp": {
                 "name": "Terävyys"
-            },
-            "tint": {
-                "name": "Sävy"
             },
             "vkeystone": {
                 "name": "Pystysuora trapetsikorjaus"
@@ -278,17 +260,6 @@
                     "ft": "Pöytä edessä",
                     "rc": "Katto takana",
                     "re": "Pöytä takana"
-                }
-            },
-            "primcr": {
-                "name": "Pääväri",
-                "state": {
-                    "blue": "Sininen",
-                    "cyan": "Syaani",
-                    "green": "Vihreä",
-                    "magenta": "Magenta",
-                    "red": "Punainen",
-                    "yellow": "Keltainen"
                 }
             },
             "rr": {

@@ -60,24 +60,6 @@ async def _select(hass: HomeAssistant, entity_id: str, option: str) -> None:
 
 
 @pytest.mark.usefixtures("mock_projector_class")
-async def test_primary_color(
-    hass: HomeAssistant,
-    mock_config_entry: MockConfigEntry,
-    mock_projector: MagicMock,
-) -> None:
-    """Select the color to which hue, saturation and gain apply."""
-    mock_projector.supports_command.side_effect = lambda key: key == "primcr"
-    await setup_integration(hass, mock_config_entry)
-    color = get_entity_id(hass, SELECT_DOMAIN, mock_config_entry, "primcr")
-    await push_update(hass, mock_projector, "primcr", "red")
-    assert hass.states.get(color).state == "red"
-    mock_projector.send_command.return_value = "cyan"
-    await _select(hass, color, "cyan")
-    mock_projector.send_command.assert_awaited_once_with("primcr", "cyan")
-    assert hass.states.get(color).state == "cyan"
-
-
-@pytest.mark.usefixtures("mock_projector_class")
 async def test_entities(
     hass: HomeAssistant,
     entity_registry: er.EntityRegistry,

@@ -95,12 +95,6 @@
             "con": {
                 "name": "Kontrast"
             },
-            "fleshtone": {
-                "name": "Hudtone"
-            },
-            "gain": {
-                "name": "Forstærkning"
-            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -116,14 +110,8 @@
             "hkeystone": {
                 "name": "Vandret keystone-korrektion"
             },
-            "hue": {
-                "name": "Farvenuance"
-            },
             "keyst": {
                 "name": "Keystone-korrektion"
-            },
-            "lampcustom": {
-                "name": "Brugerdefineret lysniveau"
             },
             "micvol": {
                 "name": "Mikrofonlydstyrke"
@@ -134,14 +122,8 @@
             "roffset": {
                 "name": "Rød forskydning"
             },
-            "saturation": {
-                "name": "Mætning"
-            },
             "sharp": {
                 "name": "Skarphed"
-            },
-            "tint": {
-                "name": "Farvetone"
             },
             "vkeystone": {
                 "name": "Lodret keystone-korrektion"
@@ -278,17 +260,6 @@
                     "ft": "Bord foran",
                     "rc": "Loft bagved",
                     "re": "Bord bagved"
-                }
-            },
-            "primcr": {
-                "name": "Primærfarve",
-                "state": {
-                    "blue": "Blå",
-                    "cyan": "Cyan",
-                    "green": "Grøn",
-                    "magenta": "Magenta",
-                    "red": "Rød",
-                    "yellow": "Gul"
                 }
             },
             "rr": {

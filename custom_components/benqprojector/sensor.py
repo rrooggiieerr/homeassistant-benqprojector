@@ -37,7 +37,44 @@ async def async_setup_entry(
     """Set up the BenQ Projector sensors."""
     coordinator: BenQProjectorCoordinator = config_entry.runtime_data
 
-    entity_descriptions = [
+    lamp_time_descriptions = []
+    if coordinator.supports_command("ltim2"):
+        lamp_time_descriptions.append(
+            SensorEntityDescription(
+                key="ltim",
+                translation_key="ltim1",
+                entity_category=EntityCategory.DIAGNOSTIC,
+                device_class=SensorDeviceClass.DURATION,
+                native_unit_of_measurement=UnitOfTime.HOURS,
+                state_class=SensorStateClass.TOTAL_INCREASING,
+                suggested_display_precision=0,
+            )
+        )
+        lamp_time_descriptions.append(
+            SensorEntityDescription(
+                key="ltim2",
+                translation_key="ltim2",
+                entity_category=EntityCategory.DIAGNOSTIC,
+                device_class=SensorDeviceClass.DURATION,
+                native_unit_of_measurement=UnitOfTime.HOURS,
+                state_class=SensorStateClass.TOTAL_INCREASING,
+                suggested_display_precision=0,
+            )
+        )
+    elif coordinator.supports_command("ltim"):
+        lamp_time_descriptions.append(
+            SensorEntityDescription(
+                key="ltim",
+                translation_key="ltim",
+                entity_category=EntityCategory.DIAGNOSTIC,
+                device_class=SensorDeviceClass.DURATION,
+                native_unit_of_measurement=UnitOfTime.HOURS,
+                state_class=SensorStateClass.TOTAL_INCREASING,
+                suggested_display_precision=0,
+            )
+        )
+
+    measurement_descriptions = [
         SensorEntityDescription(
             key="fan1",
             translation_key="fan1",
@@ -72,94 +109,107 @@ async def async_setup_entry(
             suggested_display_precision=1,
         ),
     ]
-    if coordinator.supports_command("ltim2"):
-        entity_descriptions.append(
-            SensorEntityDescription(
-                key="ltim",
-                translation_key="ltim1",
-                entity_category=EntityCategory.DIAGNOSTIC,
-                device_class=SensorDeviceClass.DURATION,
-                native_unit_of_measurement=UnitOfTime.HOURS,
-                state_class=SensorStateClass.TOTAL_INCREASING,
-                suggested_display_precision=0,
-            )
-        )
-        entity_descriptions.append(
-            SensorEntityDescription(
-                key="ltim2",
-                translation_key="ltim2",
-                entity_category=EntityCategory.DIAGNOSTIC,
-                device_class=SensorDeviceClass.DURATION,
-                native_unit_of_measurement=UnitOfTime.HOURS,
-                state_class=SensorStateClass.TOTAL_INCREASING,
-                suggested_display_precision=0,
-            )
-        )
-    elif coordinator.supports_command("ltim"):
-        entity_descriptions.append(
-            SensorEntityDescription(
-                key="ltim",
-                translation_key="ltim",
-                entity_category=EntityCategory.DIAGNOSTIC,
-                device_class=SensorDeviceClass.DURATION,
-                native_unit_of_measurement=UnitOfTime.HOURS,
-                state_class=SensorStateClass.TOTAL_INCREASING,
-                suggested_display_precision=0,
-            )
-        )
 
-    entities = []
-    for description in entity_descriptions:
-        if coordinator.supports_command(description.key):
-            sensor_class = (
-                BenQProjectorLampTimeSensor
-                if description.key in ("ltim", "ltim2")
-                else BenQProjectorMeasurementSensor
-            )
-            entities.append(
-                sensor_class(coordinator, config_entry.entry_id, description)
-            )
+    entities: list[BenQProjectorSensor] = [
+        BenQProjectorLampTimeSensor(
+            coordinator, config_entry.entry_id, entity_description
+        )
+        for entity_description in lamp_time_descriptions
+        if coordinator.supports_command(entity_description.key)
+    ]
+    entities.extend(
+        BenQProjectorMeasurementSensor(coordinator, config_entry.entry_id, description)
+        for description in measurement_descriptions
+        if coordinator.supports_command(description.key)
+    )
 
     async_add_entities(entities)
 
 
 class BenQProjectorSensor(BenQEntity, SensorEntity):
-    """Base BenQ Projector sensor."""
+    """Base BenQ Projector Sensor."""
+
+    _attr_native_value = None
 
     async def async_added_to_hass(self) -> None:
-        """Pick up a reading that arrived during platform setup."""
+        """Called when sensor is added to Home Assistant."""
         await super().async_added_to_hass()
-        key = self.entity_description.key
-        if key in self.coordinator.projector.values:
-            self._update_value(self.coordinator.projector.values[key])
 
-    def _update_value(self, value: str | float) -> None:
-        """Set the value reported by the projector."""
-        self._attr_native_value = value
-        self._attr_available = True
+        self._set_initial_value()
+        self.async_write_ha_state()
+
+    def _set_initial_value(self) -> None:
+        """Read the initial value from the latest coordinator update."""
+        if self.coordinator.data and (
+            native_value := self.coordinator.data.get(self.entity_description.key)
+        ):
+            self._attr_native_value = native_value
+            self._attr_available = True
+        else:
+            _LOGGER.debug("%s is not available", self.entity_description.key)
+            self._attr_available = False
 
     @callback
     def _handle_coordinator_update(self) -> None:
-        """Update only when this reading changes."""
-        key = self.entity_description.key
-        if key in self.coordinator.data:
-            self._update_value(self.coordinator.data[key])
+        """Handle updated data from the coordinator."""
+        if self.entity_description.key in self.coordinator.data:
+            self._attr_native_value = self.coordinator.data.get(
+                self.entity_description.key
+            )
+            self._attr_available = True
+        elif self.coordinator.power_status in [
+            BenQProjector.POWERSTATUS_POWERINGON,
+            BenQProjector.POWERSTATUS_ON,
+        ]:
+            self._attr_available = True
+        else:
+            self._attr_available = False
+
+        self.async_write_ha_state()
+
+
+class BenQProjectorLampTimeSensor(BenQProjectorSensor):
+    """BenQ Projector Lamp Time Sensor."""
+
+    @callback
+    def _handle_coordinator_update(self) -> None:
+        """Handle updated data from the coordinator."""
+        if self.entity_description.key in self.coordinator.data:
+            try:
+                self._attr_native_value = int(
+                    self.coordinator.data[self.entity_description.key]
+                )
+                self._attr_available = True
+            except ValueError:
+                _LOGGER.exception(
+                    "ValueError for %s = %s",
+                    self.entity_description.key,
+                    self.coordinator.data.get(self.entity_description.key),
+                )
+                self._attr_available = False
+
             self.async_write_ha_state()
 
 
 class BenQProjectorMeasurementSensor(BenQProjectorSensor):
     """Fan speed or temperature, available while the projector is running."""
 
+    def _set_initial_value(self) -> None:
+        """Pick up measurements received during setup, including zero RPM."""
+        if self.coordinator.power_status == BenQProjector.POWERSTATUS_ON:
+            key = self.entity_description.key
+            if key in self.coordinator.projector.values:
+                self._update_value(self.coordinator.projector.values[key])
+
     def _update_value(self, value: str | float) -> None:
         """Keep the last valid measurement until the projector turns off."""
-        if self.coordinator.power_status != BenQProjector.POWERSTATUS_ON:
-            return
         try:
             reading = float(value)
         except TypeError, ValueError:
             return
         if isfinite(reading):
-            super()._update_value(reading)
+            self._attr_native_value = reading
+            self._attr_available = True
 
     @callback
     def _handle_coordinator_update(self) -> None:
@@ -170,18 +220,7 @@ class BenQProjectorMeasurementSensor(BenQProjectorSensor):
                 self._attr_native_value = None
                 self.async_write_ha_state()
             return
-        super()._handle_coordinator_update()
-
-
-class BenQProjectorLampTimeSensor(BenQProjectorSensor):
-    """BenQ Projector lamp time sensor."""
-
-    def _update_value(self, value: str | float) -> None:
-        """Keep the lamp time available in standby."""
-        try:
-            super()._update_value(int(value))
-        except TypeError, ValueError:
-            _LOGGER.exception(
-                "Invalid lamp time for %s: %s", self.entity_description.key, value
-            )
-            self._attr_available = False
+        key = self.entity_description.key
+        if key in self.coordinator.data:
+            self._update_value(self.coordinator.data[key])
+            self.async_write_ha_state()

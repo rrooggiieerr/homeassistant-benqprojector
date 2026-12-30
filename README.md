@@ -196,15 +196,10 @@ Settings that are on or off, like **Blank**, **Freeze**, **Brilliant Color**, **
 ### Numbers
 
 Settings with a value, like **Brightness**, **Contrast**, **Color**, **Sharpness**, the keystone, the red, green, and blue gain and offset, **HDR Brightness**, and **Microphone Volume**.
-You can also enable **Tint**, **Flesh tone**, **Gamma** and **Custom light level** on supported models.
-On the W4000i and HT4550i, the numeric gamma options are 1.8 and 2.0 through 2.6 in steps of 0.1.
-Set the light source mode to Custom to use **Custom light level**.
 
 ### Selects
 
 Settings with a choice, like **Picture Mode**, **Aspect Ratio**, **Audio Source**, **Color Temperature**, **Lamp Mode**, **3D Sync**, **Projector Position**, and **Menu Position**.
-Choose a **Primary calibration color** before adjusting **Calibration hue**, **Calibration saturation** or **Calibration gain**.
-These settings affect the selected color in the current picture mode.
 
 ### Sensors
 

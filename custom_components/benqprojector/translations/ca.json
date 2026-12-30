@@ -95,12 +95,6 @@
             "con": {
                 "name": "Contrast"
             },
-            "fleshtone": {
-                "name": "To de pell"
-            },
-            "gain": {
-                "name": "Guany"
-            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -116,14 +110,8 @@
             "hkeystone": {
                 "name": "Correcció trapezoïdal horitzontal"
             },
-            "hue": {
-                "name": "To del color"
-            },
             "keyst": {
                 "name": "Correcció trapezoïdal"
-            },
-            "lampcustom": {
-                "name": "Nivell de llum personalitzat"
             },
             "micvol": {
                 "name": "Volum del micròfon"
@@ -134,14 +122,8 @@
             "roffset": {
                 "name": "Desplaçament de vermell"
             },
-            "saturation": {
-                "name": "Saturació"
-            },
             "sharp": {
                 "name": "Nitidesa"
-            },
-            "tint": {
-                "name": "Matís"
             },
             "vkeystone": {
                 "name": "Correcció trapezoïdal vertical"
@@ -278,17 +260,6 @@
                     "ft": "Taula davant",
                     "rc": "Sostre darrere",
                     "re": "Taula darrere"
-                }
-            },
-            "primcr": {
-                "name": "Color primari",
-                "state": {
-                    "blue": "Blau",
-                    "cyan": "Cian",
-                    "green": "Verd",
-                    "magenta": "Magenta",
-                    "red": "Vermell",
-                    "yellow": "Groc"
                 }
             },
             "rr": {

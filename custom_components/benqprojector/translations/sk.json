@@ -95,12 +95,6 @@
             "con": {
                 "name": "Kontrast"
             },
-            "fleshtone": {
-                "name": "Pleťový tón"
-            },
-            "gain": {
-                "name": "Zosilnenie"
-            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -116,14 +110,8 @@
             "hkeystone": {
                 "name": "Vodorovná korekcia lichobežníka"
             },
-            "hue": {
-                "name": "Odtieň kalibrácie"
-            },
             "keyst": {
                 "name": "Korekcia lichobežníka"
-            },
-            "lampcustom": {
-                "name": "Vlastná úroveň osvetlenia"
             },
             "micvol": {
                 "name": "Hlasitosť mikrofónu"
@@ -134,14 +122,8 @@
             "roffset": {
                 "name": "Posun červenej"
             },
-            "saturation": {
-                "name": "Sýtosť"
-            },
             "sharp": {
                 "name": "Ostrosť"
-            },
-            "tint": {
-                "name": "Odtieň"
             },
             "vkeystone": {
                 "name": "Zvislá korekcia lichobežníka"
@@ -278,17 +260,6 @@
                     "ft": "Stôl vpredu",
                     "rc": "Strop vzadu",
                     "re": "Stôl vzadu"
-                }
-            },
-            "primcr": {
-                "name": "Základná farba",
-                "state": {
-                    "blue": "Modrá",
-                    "cyan": "Azúrová",
-                    "green": "Zelená",
-                    "magenta": "Purpurová",
-                    "red": "Červená",
-                    "yellow": "Žltá"
                 }
             },
             "rr": {

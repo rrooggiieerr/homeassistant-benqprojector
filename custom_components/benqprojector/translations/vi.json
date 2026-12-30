@@ -95,12 +95,6 @@
             "con": {
                 "name": "Độ tương phản"
             },
-            "fleshtone": {
-                "name": "Tông màu da"
-            },
-            "gain": {
-                "name": "Độ khuếch đại"
-            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -116,14 +110,8 @@
             "hkeystone": {
                 "name": "Chỉnh hình thang ngang"
             },
-            "hue": {
-                "name": "Sắc màu"
-            },
             "keyst": {
                 "name": "Chỉnh hình thang"
-            },
-            "lampcustom": {
-                "name": "Mức sáng tùy chỉnh"
             },
             "micvol": {
                 "name": "Âm lượng micrô"
@@ -134,14 +122,8 @@
             "roffset": {
                 "name": "Độ lệch đỏ"
             },
-            "saturation": {
-                "name": "Độ bão hòa"
-            },
             "sharp": {
                 "name": "Độ sắc nét"
-            },
-            "tint": {
-                "name": "Sắc độ"
             },
             "vkeystone": {
                 "name": "Chỉnh hình thang dọc"
@@ -278,17 +260,6 @@
                     "ft": "Bàn phía trước",
                     "rc": "Trần phía sau",
                     "re": "Bàn phía sau"
-                }
-            },
-            "primcr": {
-                "name": "Màu chính",
-                "state": {
-                    "blue": "Xanh dương",
-                    "cyan": "Xanh lơ",
-                    "green": "Xanh lá",
-                    "magenta": "Đỏ tươi",
-                    "red": "Đỏ",
-                    "yellow": "Vàng"
                 }
             },
             "rr": {

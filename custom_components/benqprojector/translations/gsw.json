@@ -95,12 +95,6 @@
             "con": {
                 "name": "Kontrascht"
             },
-            "fleshtone": {
-                "name": "Hautton"
-            },
-            "gain": {
-                "name": "Verstärkung"
-            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -116,14 +110,8 @@
             "hkeystone": {
                 "name": "Horizontali Trapezkorrektur"
             },
-            "hue": {
-                "name": "Farbtonkalibrierung"
-            },
             "keyst": {
                 "name": "Trapezkorrektur"
-            },
-            "lampcustom": {
-                "name": "Benutzerdefinierte Lichtleistung"
             },
             "micvol": {
                 "name": "Mikrofonlutstärchi"
@@ -134,14 +122,8 @@
             "roffset": {
                 "name": "Offset Rot"
             },
-            "saturation": {
-                "name": "Sättigung"
-            },
             "sharp": {
                 "name": "Schärfi"
-            },
-            "tint": {
-                "name": "Farbton"
             },
             "vkeystone": {
                 "name": "Vertikali Trapezkorrektur"
@@ -278,17 +260,6 @@
                     "ft": "Tisch vorne",
                     "rc": "Decki hine",
                     "re": "Tisch hine"
-                }
-            },
-            "primcr": {
-                "name": "Primärfarbe",
-                "state": {
-                    "blue": "Blau",
-                    "cyan": "Cyan",
-                    "green": "Grün",
-                    "magenta": "Magenta",
-                    "red": "Rot",
-                    "yellow": "Gelb"
                 }
             },
             "rr": {

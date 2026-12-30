@@ -95,12 +95,6 @@
             "con": {
                 "name": "Kontrast"
             },
-            "fleshtone": {
-                "name": "Ton kože"
-            },
-            "gain": {
-                "name": "Pojačanje"
-            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -116,14 +110,8 @@
             "hkeystone": {
                 "name": "Vodoravna korekcija trapeza"
             },
-            "hue": {
-                "name": "Ton boje"
-            },
             "keyst": {
                 "name": "Korekcija trapeza"
-            },
-            "lampcustom": {
-                "name": "Prilagođeni nivo svjetla"
             },
             "micvol": {
                 "name": "Jačina zvuka mikrofona"
@@ -134,14 +122,8 @@
             "roffset": {
                 "name": "Pomak crvene"
             },
-            "saturation": {
-                "name": "Zasićenost"
-            },
             "sharp": {
                 "name": "Oštrina"
-            },
-            "tint": {
-                "name": "Nijansa"
             },
             "vkeystone": {
                 "name": "Okomita korekcija trapeza"
@@ -278,17 +260,6 @@
                     "ft": "Stol sprijeda",
                     "rc": "Strop straga",
                     "re": "Stol straga"
-                }
-            },
-            "primcr": {
-                "name": "Primarna boja",
-                "state": {
-                    "blue": "Plava",
-                    "cyan": "Cijan",
-                    "green": "Zelena",
-                    "magenta": "Magenta",
-                    "red": "Crvena",
-                    "yellow": "Žuta"
                 }
             },
             "rr": {

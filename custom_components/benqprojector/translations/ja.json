@@ -95,12 +95,6 @@
             "con": {
                 "name": "コントラスト"
             },
-            "fleshtone": {
-                "name": "肌色"
-            },
-            "gain": {
-                "name": "ゲイン"
-            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -116,14 +110,8 @@
             "hkeystone": {
                 "name": "水平台形補正"
             },
-            "hue": {
-                "name": "色相"
-            },
             "keyst": {
                 "name": "台形補正"
-            },
-            "lampcustom": {
-                "name": "カスタム光量"
             },
             "micvol": {
                 "name": "マイク音量"
@@ -134,14 +122,8 @@
             "roffset": {
                 "name": "赤オフセット"
             },
-            "saturation": {
-                "name": "彩度"
-            },
             "sharp": {
                 "name": "シャープネス"
-            },
-            "tint": {
-                "name": "色合い"
             },
             "vkeystone": {
                 "name": "垂直台形補正"
@@ -278,17 +260,6 @@
                     "ft": "床置き 前面",
                     "rc": "天井 背面",
                     "re": "床置き 背面"
-                }
-            },
-            "primcr": {
-                "name": "原色",
-                "state": {
-                    "blue": "青",
-                    "cyan": "シアン",
-                    "green": "緑",
-                    "magenta": "マゼンタ",
-                    "red": "赤",
-                    "yellow": "黄"
                 }
             },
             "rr": {

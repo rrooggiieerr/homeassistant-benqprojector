@@ -95,12 +95,6 @@
             "con": {
                 "name": "Kontras"
             },
-            "fleshtone": {
-                "name": "Velkleur"
-            },
-            "gain": {
-                "name": "Versterking"
-            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -116,14 +110,8 @@
             "hkeystone": {
                 "name": "Horisontale trapeesiumkorreksie"
             },
-            "hue": {
-                "name": "Kleurtoon"
-            },
             "keyst": {
                 "name": "Trapeesiumkorreksie"
-            },
-            "lampcustom": {
-                "name": "Pasgemaakte ligvlak"
             },
             "micvol": {
                 "name": "Mikrofoonvolume"
@@ -134,14 +122,8 @@
             "roffset": {
                 "name": "Rooi verskuiwing"
             },
-            "saturation": {
-                "name": "Versadiging"
-            },
             "sharp": {
                 "name": "Skerpte"
-            },
-            "tint": {
-                "name": "Tint"
             },
             "vkeystone": {
                 "name": "Vertikale trapeesiumkorreksie"
@@ -278,17 +260,6 @@
                     "ft": "Voor tafel",
                     "rc": "Agter plafon",
                     "re": "Agter tafel"
-                }
-            },
-            "primcr": {
-                "name": "Primêre kleur",
-                "state": {
-                    "blue": "Blou",
-                    "cyan": "Siaan",
-                    "green": "Groen",
-                    "magenta": "Magenta",
-                    "red": "Rooi",
-                    "yellow": "Geel"
                 }
             },
             "rr": {

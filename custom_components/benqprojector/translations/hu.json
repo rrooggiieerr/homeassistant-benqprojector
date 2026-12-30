@@ -95,12 +95,6 @@
             "con": {
                 "name": "Kontraszt"
             },
-            "fleshtone": {
-                "name": "Bőrtónus"
-            },
-            "gain": {
-                "name": "Erősítés"
-            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -116,14 +110,8 @@
             "hkeystone": {
                 "name": "Vízszintes trapézkorrekció"
             },
-            "hue": {
-                "name": "Színárnyalat"
-            },
             "keyst": {
                 "name": "Trapézkorrekció"
-            },
-            "lampcustom": {
-                "name": "Egyéni fényszint"
             },
             "micvol": {
                 "name": "Mikrofon hangereje"
@@ -134,14 +122,8 @@
             "roffset": {
                 "name": "Vörös eltolás"
             },
-            "saturation": {
-                "name": "Telítettség"
-            },
             "sharp": {
                 "name": "Élesség"
-            },
-            "tint": {
-                "name": "Árnyalat"
             },
             "vkeystone": {
                 "name": "Függőleges trapézkorrekció"
@@ -278,17 +260,6 @@
                     "ft": "Asztal elöl",
                     "rc": "Mennyezet hátul",
                     "re": "Asztal hátul"
-                }
-            },
-            "primcr": {
-                "name": "Elsődleges szín",
-                "state": {
-                    "blue": "Kék",
-                    "cyan": "Cián",
-                    "green": "Zöld",
-                    "magenta": "Bíbor",
-                    "red": "Piros",
-                    "yellow": "Sárga"
                 }
             },
             "rr": {

@@ -95,12 +95,6 @@
             "con": {
                 "name": "Contrasto"
             },
-            "fleshtone": {
-                "name": "Tonalità della pelle"
-            },
-            "gain": {
-                "name": "Guadagno"
-            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -116,14 +110,8 @@
             "hkeystone": {
                 "name": "Correzione trapezoidale orizzontale"
             },
-            "hue": {
-                "name": "Tonalità"
-            },
             "keyst": {
                 "name": "Correzione trapezoidale"
-            },
-            "lampcustom": {
-                "name": "Livello luce personalizzato"
             },
             "micvol": {
                 "name": "Volume del microfono"
@@ -134,14 +122,8 @@
             "roffset": {
                 "name": "Offset rosso"
             },
-            "saturation": {
-                "name": "Saturazione"
-            },
             "sharp": {
                 "name": "Nitidezza"
-            },
-            "tint": {
-                "name": "Tinta"
             },
             "vkeystone": {
                 "name": "Correzione trapezoidale verticale"
@@ -278,17 +260,6 @@
                     "ft": "Tavolo davanti",
                     "rc": "Soffitto dietro",
                     "re": "Tavolo dietro"
-                }
-            },
-            "primcr": {
-                "name": "Colore primario",
-                "state": {
-                    "blue": "Blu",
-                    "cyan": "Ciano",
-                    "green": "Verde",
-                    "magenta": "Magenta",
-                    "red": "Rosso",
-                    "yellow": "Giallo"
                 }
             },
             "rr": {

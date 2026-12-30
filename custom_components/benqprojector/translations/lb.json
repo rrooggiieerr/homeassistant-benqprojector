@@ -95,12 +95,6 @@
             "con": {
                 "name": "Kontrast"
             },
-            "fleshtone": {
-                "name": "Hauttoun"
-            },
-            "gain": {
-                "name": "Verstäerkung"
-            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -116,14 +110,8 @@
             "hkeystone": {
                 "name": "Horizontal Trapezkorrektur"
             },
-            "hue": {
-                "name": "Faarfnuance"
-            },
             "keyst": {
                 "name": "Trapezkorrektur"
-            },
-            "lampcustom": {
-                "name": "Benotzerdefinéiert Liichtstäerkt"
             },
             "micvol": {
                 "name": "Mikrofonsvolumen"
@@ -134,14 +122,8 @@
             "roffset": {
                 "name": "Offset Rout"
             },
-            "saturation": {
-                "name": "Sättegung"
-            },
             "sharp": {
                 "name": "Schäerft"
-            },
-            "tint": {
-                "name": "Faarftoun"
             },
             "vkeystone": {
                 "name": "Vertikal Trapezkorrektur"
@@ -278,17 +260,6 @@
                     "ft": "Dësch vir",
                     "rc": "Plafong hannen",
                     "re": "Dësch hannen"
-                }
-            },
-            "primcr": {
-                "name": "Primärfaarf",
-                "state": {
-                    "blue": "Blo",
-                    "cyan": "Cyan",
-                    "green": "Gréng",
-                    "magenta": "Magenta",
-                    "red": "Rout",
-                    "yellow": "Giel"
                 }
             },
             "rr": {

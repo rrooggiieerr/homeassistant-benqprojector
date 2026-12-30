@@ -74,13 +74,6 @@ async def async_setup_entry(
             options=coordinator.projector.menu_positions,
             entity_category=EntityCategory.CONFIG,
         ),
-        SelectEntityDescription(
-            key="primcr",
-            translation_key="primcr",
-            options=["red", "green", "blue", "cyan", "magenta", "yellow"],
-            entity_category=EntityCategory.CONFIG,
-            entity_registry_enabled_default=False,
-        ),
     ]
 
     entities = [

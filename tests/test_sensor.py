@@ -138,6 +138,32 @@ async def test_no_lamp_time(
 
 
 @pytest.mark.usefixtures("mock_projector_class")
+async def test_cached_readings_when_added(
+    hass: HomeAssistant,
+    platforms: list[Platform],
+    mock_config_entry: MockConfigEntry,
+    mock_projector: MagicMock,
+) -> None:
+    """Only measurements use cached readings after an unrelated update."""
+    mock_projector.supports_command.side_effect = lambda key: key in {"ltim", "fan1"}
+    mock_projector.values.update({"ltim": "1234", "fan1": "1507"})
+    await setup_platform_after_update(
+        hass,
+        mock_config_entry,
+        mock_projector,
+        platforms,
+        Platform.SENSOR,
+        "pow",
+        mock_projector.POWERSTATUS_ON,
+    )
+
+    lamp = get_entity_id(hass, SENSOR_DOMAIN, mock_config_entry, "ltim")
+    fan = get_entity_id(hass, SENSOR_DOMAIN, mock_config_entry, "fan1")
+    assert hass.states.get(lamp).state == STATE_UNAVAILABLE
+    assert float(hass.states.get(fan).state) == 1507
+
+
+@pytest.mark.usefixtures("mock_projector_class")
 async def test_telemetry(
     hass: HomeAssistant,
     mock_config_entry: MockConfigEntry,
@@ -146,7 +172,7 @@ async def test_telemetry(
 ) -> None:
     """Only fan speed and temperature are measurements, and zero is valid."""
     mock_projector.supports_command.side_effect = lambda key: (
-        key in {"fan1", "tmp1", "menu", "gain", "primcr", "sysfwversion"}
+        key in {"fan1", "tmp1", "menu", "sysfwversion"}
     )
     mock_projector.values["fan1"] = "0"
     await setup_integration(hass, mock_config_entry)

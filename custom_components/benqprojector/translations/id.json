@@ -95,12 +95,6 @@
             "con": {
                 "name": "Kontras"
             },
-            "fleshtone": {
-                "name": "Warna kulit"
-            },
-            "gain": {
-                "name": "Penguatan"
-            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -116,14 +110,8 @@
             "hkeystone": {
                 "name": "Koreksi keystone horizontal"
             },
-            "hue": {
-                "name": "Rona"
-            },
             "keyst": {
                 "name": "Koreksi keystone"
-            },
-            "lampcustom": {
-                "name": "Tingkat cahaya khusus"
             },
             "micvol": {
                 "name": "Volume mikrofon"
@@ -134,14 +122,8 @@
             "roffset": {
                 "name": "Offset merah"
             },
-            "saturation": {
-                "name": "Saturasi"
-            },
             "sharp": {
                 "name": "Ketajaman"
-            },
-            "tint": {
-                "name": "Semburat"
             },
             "vkeystone": {
                 "name": "Koreksi keystone vertikal"
@@ -278,17 +260,6 @@
                     "ft": "Meja depan",
                     "rc": "Langit-langit belakang",
                     "re": "Meja belakang"
-                }
-            },
-            "primcr": {
-                "name": "Warna primer",
-                "state": {
-                    "blue": "Biru",
-                    "cyan": "Sian",
-                    "green": "Hijau",
-                    "magenta": "Magenta",
-                    "red": "Merah",
-                    "yellow": "Kuning"
                 }
             },
             "rr": {

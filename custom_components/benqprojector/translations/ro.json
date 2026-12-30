@@ -95,12 +95,6 @@
             "con": {
                 "name": "Contrast"
             },
-            "fleshtone": {
-                "name": "Tonul pielii"
-            },
-            "gain": {
-                "name": "Amplificare"
-            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -116,14 +110,8 @@
             "hkeystone": {
                 "name": "Corecție trapez orizontală"
             },
-            "hue": {
-                "name": "Nuanță"
-            },
             "keyst": {
                 "name": "Corecție trapez"
-            },
-            "lampcustom": {
-                "name": "Nivel de lumină personalizat"
             },
             "micvol": {
                 "name": "Volum microfon"
@@ -134,14 +122,8 @@
             "roffset": {
                 "name": "Decalaj roșu"
             },
-            "saturation": {
-                "name": "Saturație"
-            },
             "sharp": {
                 "name": "Claritate"
-            },
-            "tint": {
-                "name": "Tentă"
             },
             "vkeystone": {
                 "name": "Corecție trapez verticală"
@@ -278,17 +260,6 @@
                     "ft": "Masă față",
                     "rc": "Tavan spate",
                     "re": "Masă spate"
-                }
-            },
-            "primcr": {
-                "name": "Culoare primară",
-                "state": {
-                    "blue": "Albastru",
-                    "cyan": "Cian",
-                    "green": "Verde",
-                    "magenta": "Magenta",
-                    "red": "Roșu",
-                    "yellow": "Galben"
                 }
             },
             "rr": {

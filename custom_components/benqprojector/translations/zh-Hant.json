@@ -95,12 +95,6 @@
             "con": {
                 "name": "對比"
             },
-            "fleshtone": {
-                "name": "膚色"
-            },
-            "gain": {
-                "name": "增益"
-            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -116,14 +110,8 @@
             "hkeystone": {
                 "name": "水平梯形校正"
             },
-            "hue": {
-                "name": "色相"
-            },
             "keyst": {
                 "name": "梯形校正"
-            },
-            "lampcustom": {
-                "name": "自訂光源亮度"
             },
             "micvol": {
                 "name": "麥克風音量"
@@ -134,14 +122,8 @@
             "roffset": {
                 "name": "紅色偏移"
             },
-            "saturation": {
-                "name": "飽和度"
-            },
             "sharp": {
                 "name": "銳利度"
-            },
-            "tint": {
-                "name": "色調"
             },
             "vkeystone": {
                 "name": "垂直梯形校正"
@@ -278,17 +260,6 @@
                     "ft": "正放前投",
                     "rc": "倒吊後投",
                     "re": "正放後投"
-                }
-            },
-            "primcr": {
-                "name": "原色",
-                "state": {
-                    "blue": "藍色",
-                    "cyan": "青色",
-                    "green": "綠色",
-                    "magenta": "洋紅色",
-                    "red": "紅色",
-                    "yellow": "黃色"
                 }
             },
             "rr": {

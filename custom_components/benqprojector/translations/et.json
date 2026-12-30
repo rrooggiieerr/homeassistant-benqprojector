@@ -95,12 +95,6 @@
             "con": {
                 "name": "Kontrast"
             },
-            "fleshtone": {
-                "name": "Nahatoon"
-            },
-            "gain": {
-                "name": "Võimendus"
-            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -116,14 +110,8 @@
             "hkeystone": {
                 "name": "Horisontaalne trapetsikorrektsioon"
             },
-            "hue": {
-                "name": "Värvivarjund"
-            },
             "keyst": {
                 "name": "Trapetsikorrektsioon"
-            },
-            "lampcustom": {
-                "name": "Kohandatud valgustase"
             },
             "micvol": {
                 "name": "Mikrofoni helitugevus"
@@ -134,14 +122,8 @@
             "roffset": {
                 "name": "Punase nihe"
             },
-            "saturation": {
-                "name": "Küllastus"
-            },
             "sharp": {
                 "name": "Teravus"
-            },
-            "tint": {
-                "name": "Värvitoon"
             },
             "vkeystone": {
                 "name": "Vertikaalne trapetsikorrektsioon"
@@ -278,17 +260,6 @@
                     "ft": "Laud ees",
                     "rc": "Lagi taga",
                     "re": "Laud taga"
-                }
-            },
-            "primcr": {
-                "name": "Põhivärv",
-                "state": {
-                    "blue": "Sinine",
-                    "cyan": "Tsüaan",
-                    "green": "Roheline",
-                    "magenta": "Magenta",
-                    "red": "Punane",
-                    "yellow": "Kollane"
                 }
             },
             "rr": {

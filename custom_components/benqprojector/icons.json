@@ -33,12 +33,6 @@
       "con": {
         "default": "mdi:contrast"
       },
-      "fleshtone": {
-        "default": "mdi:face-man"
-      },
-      "gain": {
-        "default": "mdi:tune"
-      },
       "gamma": {
         "default": "mdi:gamma"
       },
@@ -54,14 +48,8 @@
       "hkeystone": {
         "default": "mdi:arrow-expand-horizontal"
       },
-      "hue": {
-        "default": "mdi:palette"
-      },
       "keyst": {
         "default": "mdi:perspective-less"
-      },
-      "lampcustom": {
-        "default": "mdi:brightness-6"
       },
       "micvol": {
         "default": "mdi:microphone"
@@ -72,14 +60,8 @@
       "roffset": {
         "default": "mdi:tune-variant"
       },
-      "saturation": {
-        "default": "mdi:invert-colors"
-      },
       "sharp": {
         "default": "mdi:image-filter-center-focus"
-      },
-      "tint": {
-        "default": "mdi:palette-outline"
       },
       "vkeystone": {
         "default": "mdi:arrow-expand-vertical"
@@ -109,9 +91,6 @@
       },
       "pp": {
         "default": "mdi:screen-rotation"
-      },
-      "primcr": {
-        "default": "mdi:palette-swatch"
       },
       "rr": {
         "default": "mdi:remote"
